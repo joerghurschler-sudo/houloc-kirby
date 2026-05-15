@@ -3,7 +3,11 @@ preset: custom
 files:
   type: files
   label: Bilder
+  multiple: true
+  layout: cards
+  size: small
   info: "{{ file.dimensions }}"
+  caption: "{{ file.filename }}"
   uploads:
     parent: page
 fields:
