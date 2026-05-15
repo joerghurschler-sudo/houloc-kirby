@@ -28,18 +28,30 @@ Flyer: vhs-alexisguillier-08.jpg
 
 Gallery:
 
-- src: img/vhs-alexisguillier-02.jpg
-  caption:
-- src: img/vhs-alexisguillier-03.jpg
-  caption:
-- src: img/vhs-alexisguillier-04.jpg
-  caption:
-- src: img/vhs-alexisguillier-05.jpg
-  caption:
-- src: img/vhs-alexisguillier-06.jpg
-  caption:
-- src: img/vhs-alexisguillier-07.jpg
-  caption:
+-
+  image:
+    - img/vhs-alexisguillier-02.jpg
+  caption: 
+-
+  image:
+    - img/vhs-alexisguillier-03.jpg
+  caption: 
+-
+  image:
+    - img/vhs-alexisguillier-04.jpg
+  caption: 
+-
+  image:
+    - img/vhs-alexisguillier-05.jpg
+  caption: 
+-
+  image:
+    - img/vhs-alexisguillier-06.jpg
+  caption: 
+-
+  image:
+    - img/vhs-alexisguillier-07.jpg
+  caption: 
 
 ----
 

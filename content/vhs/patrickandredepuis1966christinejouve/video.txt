@@ -28,20 +28,34 @@ Flyer: vhs-patrickandredepuis1966christinejouve-16.jpg
 
 Gallery:
 
-- src: img/vhs-patrickandredepuis1966christinejouve-02.jpg
-  caption:
-- src: img/vhs-patrickandredepuis1966christinejouve-03.jpg
-  caption:
-- src: img/vhs-patrickandredepuis1966christinejouve-05.jpg
-  caption:
-- src: img/vhs-patrickandredepuis1966christinejouve-06.jpg
-  caption:
-- src: img/vhs-patrickandredepuis1966christinejouve-12.jpg
-  caption:
-- src: img/vhs-patrickandredepuis1966christinejouve-04.jpg
-  caption:
-- src: img/vhs-patrickandredepuis1966christinejouve-07.jpg
-  caption:
+-
+  image:
+    - img/vhs-patrickandredepuis1966christinejouve-02.jpg
+  caption: 
+-
+  image:
+    - img/vhs-patrickandredepuis1966christinejouve-03.jpg
+  caption: 
+-
+  image:
+    - img/vhs-patrickandredepuis1966christinejouve-05.jpg
+  caption: 
+-
+  image:
+    - img/vhs-patrickandredepuis1966christinejouve-06.jpg
+  caption: 
+-
+  image:
+    - img/vhs-patrickandredepuis1966christinejouve-12.jpg
+  caption: 
+-
+  image:
+    - img/vhs-patrickandredepuis1966christinejouve-04.jpg
+  caption: 
+-
+  image:
+    - img/vhs-patrickandredepuis1966christinejouve-07.jpg
+  caption: 
 
 ----
 

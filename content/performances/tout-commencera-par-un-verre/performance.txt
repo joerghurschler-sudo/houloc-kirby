@@ -28,20 +28,34 @@ Flyer: perf-tout-commencera-par-un-verre-02.jpg
 
 Gallery:
 
-- src: perf-tout-commencera-par-un-verre-01.jpg
-  caption:
-- src: perf-tout-commencera-par-un-verre-03.jpg
-  caption:
-- src: perf-tout-commencera-par-un-verre-04.jpg
-  caption:
-- src: perf-tout-commencera-par-un-verre-05.jpg
-  caption:
-- src: perf-tout-commencera-par-un-verre-06.jpg
-  caption:
-- src: perf-tout-commencera-par-un-verre-07.jpg
-  caption:
-- src: perf-tout-commencera-par-un-verre-08.jpg
-  caption:
+-
+  image:
+    - perf-tout-commencera-par-un-verre-01.jpg
+  caption: 
+-
+  image:
+    - perf-tout-commencera-par-un-verre-03.jpg
+  caption: 
+-
+  image:
+    - perf-tout-commencera-par-un-verre-04.jpg
+  caption: 
+-
+  image:
+    - perf-tout-commencera-par-un-verre-05.jpg
+  caption: 
+-
+  image:
+    - perf-tout-commencera-par-un-verre-06.jpg
+  caption: 
+-
+  image:
+    - perf-tout-commencera-par-un-verre-07.jpg
+  caption: 
+-
+  image:
+    - perf-tout-commencera-par-un-verre-08.jpg
+  caption: 
 
 ----
 

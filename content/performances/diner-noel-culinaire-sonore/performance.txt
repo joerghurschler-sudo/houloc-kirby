@@ -28,20 +28,34 @@ Flyer: perf-diner-noel-culinaire-sonore-01.avif
 
 Gallery:
 
-- src: perf-diner-noel-culinaire-sonore-02.avif
-  caption:
-- src: perf-diner-noel-culinaire-sonore-03.avif
-  caption:
-- src: perf-diner-noel-culinaire-sonore-04.avif
-  caption:
-- src: perf-diner-noel-culinaire-sonore-05.avif
-  caption:
-- src: perf-diner-noel-culinaire-sonore-06.avif
-  caption:
-- src: perf-diner-noel-culinaire-sonore-07.avif
-  caption:
-- src: perf-diner-noel-culinaire-sonore-08.avif
-  caption:
+-
+  image:
+    - perf-diner-noel-culinaire-sonore-02.avif
+  caption: 
+-
+  image:
+    - perf-diner-noel-culinaire-sonore-03.avif
+  caption: 
+-
+  image:
+    - perf-diner-noel-culinaire-sonore-04.avif
+  caption: 
+-
+  image:
+    - perf-diner-noel-culinaire-sonore-05.avif
+  caption: 
+-
+  image:
+    - perf-diner-noel-culinaire-sonore-06.avif
+  caption: 
+-
+  image:
+    - perf-diner-noel-culinaire-sonore-07.avif
+  caption: 
+-
+  image:
+    - perf-diner-noel-culinaire-sonore-08.avif
+  caption: 
 
 ----
 

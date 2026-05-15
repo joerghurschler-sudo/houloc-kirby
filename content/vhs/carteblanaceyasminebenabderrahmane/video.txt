@@ -28,22 +28,38 @@ Flyer: vhs-carteblanaceyasminebenabderrahmane-10.jpg
 
 Gallery:
 
-- src: img/vhs-carteblanaceyasminebenabderrahmane-02.jpg
-  caption:
-- src: img/vhs-carteblanaceyasminebenabderrahmane-04.jpg
-  caption:
-- src: img/vhs-carteblanaceyasminebenabderrahmane-05.jpg
-  caption:
-- src: img/vhs-carteblanaceyasminebenabderrahmane-06.jpg
-  caption:
-- src: img/vhs-carteblanaceyasminebenabderrahmane-07.jpg
-  caption:
-- src: img/vhs-carteblanaceyasminebenabderrahmane-08.jpg
-  caption:
-- src: img/vhs-carteblanaceyasminebenabderrahmane-09.jpg
-  caption:
-- src: img/vhs-carteblanaceyasminebenabderrahmane-01.jpg
-  caption:
+-
+  image:
+    - img/vhs-carteblanaceyasminebenabderrahmane-02.jpg
+  caption: 
+-
+  image:
+    - img/vhs-carteblanaceyasminebenabderrahmane-04.jpg
+  caption: 
+-
+  image:
+    - img/vhs-carteblanaceyasminebenabderrahmane-05.jpg
+  caption: 
+-
+  image:
+    - img/vhs-carteblanaceyasminebenabderrahmane-06.jpg
+  caption: 
+-
+  image:
+    - img/vhs-carteblanaceyasminebenabderrahmane-07.jpg
+  caption: 
+-
+  image:
+    - img/vhs-carteblanaceyasminebenabderrahmane-08.jpg
+  caption: 
+-
+  image:
+    - img/vhs-carteblanaceyasminebenabderrahmane-09.jpg
+  caption: 
+-
+  image:
+    - img/vhs-carteblanaceyasminebenabderrahmane-01.jpg
+  caption: 
 
 ----
 

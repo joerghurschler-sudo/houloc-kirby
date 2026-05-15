@@ -28,18 +28,30 @@ Flyer: vhs-sarahsrage-01.jpg
 
 Gallery:
 
-- src: img/vhs-sarahsrage-02.jpg
-  caption:
-- src: img/vhs-sarahsrage-03.jpg
-  caption:
-- src: img/vhs-sarahsrage-04.jpg
-  caption:
-- src: img/vhs-sarahsrage-05.jpg
-  caption:
-- src: img/vhs-sarahsrage-06.jpg
-  caption:
-- src: img/vhs-sarahsrage-07.jpg
-  caption:
+-
+  image:
+    - img/vhs-sarahsrage-02.jpg
+  caption: 
+-
+  image:
+    - img/vhs-sarahsrage-03.jpg
+  caption: 
+-
+  image:
+    - img/vhs-sarahsrage-04.jpg
+  caption: 
+-
+  image:
+    - img/vhs-sarahsrage-05.jpg
+  caption: 
+-
+  image:
+    - img/vhs-sarahsrage-06.jpg
+  caption: 
+-
+  image:
+    - img/vhs-sarahsrage-07.jpg
+  caption: 
 
 ----
 

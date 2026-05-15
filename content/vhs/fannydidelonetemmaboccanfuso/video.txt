@@ -28,14 +28,22 @@ Flyer: vhs-fannydidelonetemmaboccanfuso-01.jpg
 
 Gallery:
 
-- src: img/vhs-fannydidelonetemmaboccanfuso-02.jpg
-  caption:
-- src: img/vhs-fannydidelonetemmaboccanfuso-03.jpg
-  caption:
-- src: img/vhs-fannydidelonetemmaboccanfuso-04.jpg
-  caption:
-- src: img/vhs-fannydidelonetemmaboccanfuso-05.jpg
-  caption:
+-
+  image:
+    - img/vhs-fannydidelonetemmaboccanfuso-02.jpg
+  caption: 
+-
+  image:
+    - img/vhs-fannydidelonetemmaboccanfuso-03.jpg
+  caption: 
+-
+  image:
+    - img/vhs-fannydidelonetemmaboccanfuso-04.jpg
+  caption: 
+-
+  image:
+    - img/vhs-fannydidelonetemmaboccanfuso-05.jpg
+  caption: 
 
 ----
 

@@ -28,16 +28,26 @@ Flyer: perf-diner-noel-2024-01.jpg
 
 Gallery:
 
-- src: perf-diner-noel-2024-05.jpg
-  caption:
-- src: perf-diner-noel-2024-02.jpg
-  caption:
-- src: perf-diner-noel-2024-03.jpg
-  caption:
-- src: perf-diner-noel-2024-04.jpg
-  caption:
-- src: perf-diner-noel-2024-06.jpg
-  caption:
+-
+  image:
+    - perf-diner-noel-2024-05.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2024-02.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2024-03.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2024-04.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2024-06.jpg
+  caption: 
 
 ----
 

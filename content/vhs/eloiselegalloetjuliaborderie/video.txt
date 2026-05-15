@@ -28,18 +28,30 @@ Flyer: vhs-eloiselegalloetjuliaborderie-07.jpg
 
 Gallery:
 
-- src: img/vhs-eloiselegalloetjuliaborderie-02.jpg
-  caption:
-- src: img/vhs-eloiselegalloetjuliaborderie-03.jpg
-  caption:
-- src: img/vhs-eloiselegalloetjuliaborderie-04.jpg
-  caption:
-- src: img/vhs-eloiselegalloetjuliaborderie-05.jpg
-  caption:
-- src: img/vhs-eloiselegalloetjuliaborderie-06.jpg
-  caption:
-- src: img/vhs-eloiselegalloetjuliaborderie-01.jpg
-  caption:
+-
+  image:
+    - img/vhs-eloiselegalloetjuliaborderie-02.jpg
+  caption: 
+-
+  image:
+    - img/vhs-eloiselegalloetjuliaborderie-03.jpg
+  caption: 
+-
+  image:
+    - img/vhs-eloiselegalloetjuliaborderie-04.jpg
+  caption: 
+-
+  image:
+    - img/vhs-eloiselegalloetjuliaborderie-05.jpg
+  caption: 
+-
+  image:
+    - img/vhs-eloiselegalloetjuliaborderie-06.jpg
+  caption: 
+-
+  image:
+    - img/vhs-eloiselegalloetjuliaborderie-01.jpg
+  caption: 
 
 ----
 

@@ -28,24 +28,42 @@ Flyer: perf-raccords-soleil-nord-est-02.avif
 
 Gallery:
 
-- src: perf-raccords-soleil-nord-est-03.avif
-  caption:
-- src: perf-raccords-soleil-nord-est-04.avif
-  caption:
-- src: perf-raccords-soleil-nord-est-05.avif
-  caption:
-- src: perf-raccords-soleil-nord-est-06.avif
-  caption:
-- src: perf-raccords-soleil-nord-est-07.avif
-  caption:
-- src: perf-raccords-soleil-nord-est-08.avif
-  caption:
-- src: perf-raccords-soleil-nord-est-09.avif
-  caption:
-- src: perf-raccords-soleil-nord-est-10.avif
-  caption:
-- src: perf-raccords-soleil-nord-est-11.avif
-  caption:
+-
+  image:
+    - perf-raccords-soleil-nord-est-03.avif
+  caption: 
+-
+  image:
+    - perf-raccords-soleil-nord-est-04.avif
+  caption: 
+-
+  image:
+    - perf-raccords-soleil-nord-est-05.avif
+  caption: 
+-
+  image:
+    - perf-raccords-soleil-nord-est-06.avif
+  caption: 
+-
+  image:
+    - perf-raccords-soleil-nord-est-07.avif
+  caption: 
+-
+  image:
+    - perf-raccords-soleil-nord-est-08.avif
+  caption: 
+-
+  image:
+    - perf-raccords-soleil-nord-est-09.avif
+  caption: 
+-
+  image:
+    - perf-raccords-soleil-nord-est-10.avif
+  caption: 
+-
+  image:
+    - perf-raccords-soleil-nord-est-11.avif
+  caption: 
 
 ----
 

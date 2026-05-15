@@ -28,12 +28,18 @@ Flyer: vhs-annecharlottefinel-04.jpg
 
 Gallery:
 
-- src: img/vhs-annecharlottefinel-02.jpg
-  caption:
-- src: img/vhs-annecharlottefinel-01.jpg
-  caption:
-- src: img/vhs-annecharlottefinel-03.jpg
-  caption:
+-
+  image:
+    - img/vhs-annecharlottefinel-02.jpg
+  caption: 
+-
+  image:
+    - img/vhs-annecharlottefinel-01.jpg
+  caption: 
+-
+  image:
+    - img/vhs-annecharlottefinel-03.jpg
+  caption: 
 
 ----
 

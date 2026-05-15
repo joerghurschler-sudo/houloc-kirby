@@ -28,14 +28,22 @@ Flyer: perf-capharnaum-01.avif
 
 Gallery:
 
-- src: perf-capharnaum-02.avif
-  caption:
-- src: perf-capharnaum-03.avif
-  caption:
-- src: perf-capharnaum-04.avif
-  caption:
-- src: perf-capharnaum-05.avif
-  caption:
+-
+  image:
+    - perf-capharnaum-02.avif
+  caption: 
+-
+  image:
+    - perf-capharnaum-03.avif
+  caption: 
+-
+  image:
+    - perf-capharnaum-04.avif
+  caption: 
+-
+  image:
+    - perf-capharnaum-05.avif
+  caption: 
 
 ----
 

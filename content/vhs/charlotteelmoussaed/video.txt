@@ -28,12 +28,18 @@ Flyer: vhs-charlotteelmoussaed-02.jpg
 
 Gallery:
 
-- src: img/vhs-charlotteelmoussaed-01.jpg
-  caption:
-- src: img/vhs-charlotteelmoussaed-03.jpg
-  caption:
-- src: img/vhs-charlotteelmoussaed-04.jpg
-  caption:
+-
+  image:
+    - img/vhs-charlotteelmoussaed-01.jpg
+  caption: 
+-
+  image:
+    - img/vhs-charlotteelmoussaed-03.jpg
+  caption: 
+-
+  image:
+    - img/vhs-charlotteelmoussaed-04.jpg
+  caption: 
 
 ----
 
