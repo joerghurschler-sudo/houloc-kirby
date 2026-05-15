@@ -12,29 +12,27 @@ $galleryFiles = [];
 
 if ($hasGallery) {
     // Use gallery structure for ordering (Panel reorder)
-    // Check if a specific flyer is set via the flyer files field
     $explicitFlyer = null;
     $flyerField = $page->flyer();
     if ($flyerField) {
-        try {
-            $explicitFlyer = $flyerField->toFile();
-        } catch (\Exception $e) {
-            $explicitFlyer = null;
-        }
+        try { $explicitFlyer = $flyerField->toFile(); } catch (\Exception $e) { $explicitFlyer = null; }
     }
     
-    $flyerSet = false;
+    // If explicit flyer set, use it
+    if ($explicitFlyer) {
+        $flyerFile = $explicitFlyer;
+    }
+    
+    $flyerSet = $flyerFile ? true : false;
     foreach ($galleryStruct as $item) {
         $file = $item->image()->toFile();
         if (!$file) continue;
         $ext = strtolower(pathinfo($file->filename(), PATHINFO_EXTENSION));
         if (!in_array($ext, ['jpg','jpeg','png','gif','webp','avif'])) continue;
         
-        // If explicit flyer is set and this matches, it's the flyer
-        // Otherwise, first image is the flyer
-        $isFlyer = $explicitFlyer && $file->filename() === $explicitFlyer->filename();
+        if ($explicitFlyer && $file->filename() === $explicitFlyer->filename()) continue;
         
-        if (!$flyerSet && ($isFlyer || !$explicitFlyer)) {
+        if (!$flyerSet) {
             $flyerFile = $file;
             $flyerSet = true;
         } else {

@@ -126,18 +126,22 @@ function buildArchiveData($page) {
             }
         }
         
-        $flyerSet = false;
+        // If explicit flyer set but not in gallery, add it as first item
+        if ($explicitFlyer) {
+            $flyerUrl = $explicitFlyer->url();
+        }
+        
+        $flyerSet = $flyerUrl ? true : false;
         foreach ($galleryStruct as $item) {
             $file = $item->image()->toFile();
             if (!$file) continue;
             $ext = strtolower(pathinfo($file->filename(), PATHINFO_EXTENSION));
             if (!in_array($ext, ['jpg','jpeg','png','gif','webp','avif'])) continue;
             
-            // If explicit flyer is set and this matches, it's the flyer
-            // Otherwise, first image is the flyer
-            $isFlyer = $explicitFlyer && $file->filename() === $explicitFlyer->filename();
+            // Skip if this is the explicit flyer (already set above)
+            if ($explicitFlyer && $file->filename() === $explicitFlyer->filename()) continue;
             
-            if (!$flyerSet && ($isFlyer || !$explicitFlyer)) {
+            if (!$flyerSet) {
                 $flyerUrl = $file->url();
                 $flyerSet = true;
             } else {
