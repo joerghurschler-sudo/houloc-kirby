@@ -27,3 +27,34 @@ Flyer: img/expo-les-aspirateurs-flyer.jpg
 ----
 
 Uuid: xmtu8evhophxv6fr
+----
+Gallery:
+
+-
+  image:
+    - expo-les-aspirateurs-flyer.jpg
+  caption: 
+-
+  image:
+    - expo-lesaspirateurs-02.jpg
+  caption: 
+-
+  image:
+    - expo-lesaspirateurs-03.jpg
+  caption: 
+-
+  image:
+    - expo-lesaspirateurs-04.jpg
+  caption: 
+-
+  image:
+    - expo-lesaspirateurs-05.jpg
+  caption: 
+-
+  image:
+    - expo-lesaspirateurs-06.jpg
+  caption: 
+-
+  image:
+    - expo-lesaspirateurs-07.jpg
+  caption: 

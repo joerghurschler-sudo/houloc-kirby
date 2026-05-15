@@ -27,3 +27,34 @@ Flyer: img/expo-j-aimerais-emporter-le-feu-flyer.jpg
 ----
 
 Uuid: eauaknp2jyx63gfz
+----
+Gallery:
+
+-
+  image:
+    - expo-j-aimerais-emporter-le-feu-flyer.jpg
+  caption: 
+-
+  image:
+    - expo-jaimerais-01.jpg
+  caption: 
+-
+  image:
+    - expo-jaimerais-02.jpg
+  caption: 
+-
+  image:
+    - expo-jaimerais-03.jpg
+  caption: 
+-
+  image:
+    - expo-jaimerais-04.jpg
+  caption: 
+-
+  image:
+    - expo-jaimerais-05.jpg
+  caption: 
+-
+  image:
+    - expo-jaimerais-06.jpg
+  caption: 

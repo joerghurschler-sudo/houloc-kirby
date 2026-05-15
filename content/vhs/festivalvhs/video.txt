@@ -27,3 +27,10 @@ Flyer: img/expo-festivalvhs-01.jpg
 ----
 
 Uuid: j2p0mwvblya91fdb
+----
+Gallery:
+
+-
+  image:
+    - expo-festivalvhs-01.jpg
+  caption: 

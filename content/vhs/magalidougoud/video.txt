@@ -27,3 +27,10 @@ Flyer: img/vhs-magalidougoud-01.jpg
 ----
 
 Uuid: so2a7qtvcwju9aes
+----
+Gallery:
+
+-
+  image:
+    - vhs-magalidougoud-01.jpg
+  caption: 

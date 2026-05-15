@@ -27,3 +27,10 @@ Flyer: img/vhs-samitrabelsi-01.jpg
 ----
 
 Uuid: c6ere6ybbvflzn85
+----
+Gallery:
+
+-
+  image:
+    - vhs-samitrabelsi-01.jpg
+  caption: 

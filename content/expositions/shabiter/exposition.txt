@@ -27,3 +27,38 @@ Flyer: img/expo-s-habiter-flyer.jpg
 ----
 
 Uuid: hpbxdolalcr2wxav
+----
+Gallery:
+
+-
+  image:
+    - expo-s-habiter-01.jpg
+  caption: 
+-
+  image:
+    - expo-s-habiter-02.jpg
+  caption: 
+-
+  image:
+    - expo-s-habiter-03.jpg
+  caption: 
+-
+  image:
+    - expo-s-habiter-04.jpg
+  caption: 
+-
+  image:
+    - expo-s-habiter-05.jpg
+  caption: 
+-
+  image:
+    - expo-s-habiter-06.jpg
+  caption: 
+-
+  image:
+    - expo-s-habiter-07.jpg
+  caption: 
+-
+  image:
+    - expo-s-habiter-flyer.jpg
+  caption: 

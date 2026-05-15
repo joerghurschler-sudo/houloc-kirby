@@ -107,40 +107,66 @@
 <script>
 window.kirbyArchiveData = <?php
 function buildArchiveData($page) {
-    $allFiles = $page->files()->sortBy('modified', 'desc');
-    // Try Kirby file field first, fall back to text field with basename
-    $flyerFile = null;
+    // Try gallery structure field first (Panel reorder support), fall back to page files
+    $galleryStruct = $page->gallery()->toStructure();
     $flyerUrl = '';
     $images = [];
+    $hasGallery = $galleryStruct && $galleryStruct->count() > 0;
     
-    $flyerField = $page->flyer();
-    if ($flyerField) {
-        try {
-            $flyerFile = $flyerField->toFile();
-        } catch (\Exception $e) {
-            $flyerFile = null;
-        }
-    }
-    if (!$flyerFile) {
-        $flyerVal = $page->flyer()->value();
-        if ($flyerVal) {
-            $flyerBasename = basename($flyerVal);
-            $flyerFile = $page->file($flyerBasename);
-        }
-    }
-    
-    foreach ($allFiles as $f) {
-        $ext = strtolower(pathinfo($f->filename(), PATHINFO_EXTENSION));
-        if (in_array($ext, ['jpg','jpeg','png','gif','webp','avif'])) {
-            if ($flyerFile && $f->filename() === $flyerFile->filename()) {
-                $flyerUrl = $f->url();
-            } elseif (!$flyerFile && !$flyerUrl) {
-                $flyerUrl = $f->url();    // First image = fallback flyer
+    if ($hasGallery) {
+        // Use gallery structure for ordering and captions
+        $flyerSet = false;
+        foreach ($galleryStruct as $item) {
+            $file = $item->image()->toFile();
+            if (!$file) continue;
+            $ext = strtolower(pathinfo($file->filename(), PATHINFO_EXTENSION));
+            if (!in_array($ext, ['jpg','jpeg','png','gif','webp','avif'])) continue;
+            
+            if (!$flyerSet) {
+                $flyerUrl = $file->url();
+                $flyerSet = true;
             } else {
                 $images[] = [
-                    'src' => $f->url(),
-                    'caption' => (string) $f->caption()->value()
+                    'src' => $file->url(),
+                    'caption' => (string) $item->caption()->value()
                 ];
+            }
+        }
+    } else {
+        // Fall back: use all page files, first = flyer
+        $allFiles = $page->files()->sortBy('modified', 'desc');
+        $flyerFile = null;
+        
+        // Try Kirby file field first, fall back to text field with basename
+        $flyerField = $page->flyer();
+        if ($flyerField) {
+            try {
+                $flyerFile = $flyerField->toFile();
+            } catch (\Exception $e) {
+                $flyerFile = null;
+            }
+        }
+        if (!$flyerFile) {
+            $flyerVal = $page->flyer()->value();
+            if ($flyerVal) {
+                $flyerBasename = basename($flyerVal);
+                $flyerFile = $page->file($flyerBasename);
+            }
+        }
+        
+        foreach ($allFiles as $f) {
+            $ext = strtolower(pathinfo($f->filename(), PATHINFO_EXTENSION));
+            if (in_array($ext, ['jpg','jpeg','png','gif','webp','avif'])) {
+                if ($flyerFile && $f->filename() === $flyerFile->filename()) {
+                    $flyerUrl = $f->url();
+                } elseif (!$flyerFile && !$flyerUrl) {
+                    $flyerUrl = $f->url();
+                } else {
+                    $images[] = [
+                        'src' => $f->url(),
+                        'caption' => (string) $f->caption()->value()
+                    ];
+                }
             }
         }
     }

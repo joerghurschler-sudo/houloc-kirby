@@ -27,3 +27,10 @@ Flyer: img/vhs-mehdibesnainou-01.jpg
 ----
 
 Uuid: z9ayrqpbjcju5dl3
+----
+Gallery:
+
+-
+  image:
+    - vhs-mehdibesnainou-01.jpg
+  caption: 

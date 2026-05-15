@@ -12,3 +12,10 @@ Text: <div style='margin-bottom: 12px;'>À la suite du partage d'une résidence-
 ----
 Flyer: img/expo-une-lune-de-carbone-flyer.jpg
 ----
+----
+Gallery:
+
+-
+  image:
+    - expo-une-lune-de-carbone-flyer.jpg
+  caption: 

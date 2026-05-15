@@ -27,3 +27,34 @@ Flyer: img/expo-journees-patrimoine-2024-flyer.jpeg
 ----
 
 Uuid: vhnp2dlsisfyo0es
+----
+Gallery:
+
+-
+  image:
+    - expo-journees-02.jpg
+  caption: 
+-
+  image:
+    - expo-journees-03.jpg
+  caption: 
+-
+  image:
+    - expo-journees-04.jpg
+  caption: 
+-
+  image:
+    - expo-journees-05.jpg
+  caption: 
+-
+  image:
+    - expo-journees-06.jpg
+  caption: 
+-
+  image:
+    - expo-journees-07.jpg
+  caption: 
+-
+  image:
+    - expo-journees-patrimoine-2024-flyer.jpeg
+  caption: 

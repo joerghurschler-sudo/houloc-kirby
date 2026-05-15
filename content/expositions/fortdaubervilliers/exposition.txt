@@ -27,3 +27,58 @@ Flyer: img/Fort-daubervilliers_2.jpg
 ----
 
 Uuid: ou9mgoo5zicdzcje
+----
+Gallery:
+
+-
+  image:
+    - Fort-daubervilliers_1.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_2.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_3.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_4.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_5.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_9.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_10.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_12.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_13.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_14.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_h_6.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_h_7.jpg
+  caption: 
+-
+  image:
+    - Fort-daubervilliers_h_8.jpg
+  caption: 

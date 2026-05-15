@@ -27,3 +27,26 @@ Flyer: img/Quand-mettre-un-s-a-quatre_2.jpg
 ----
 
 Uuid: mzxg4qdbsqjvzzhk
+----
+Gallery:
+
+-
+  image:
+    - Quand-mettre-un-s-a-quatre_1.jpg
+  caption: 
+-
+  image:
+    - Quand-mettre-un-s-a-quatre_2.jpg
+  caption: 
+-
+  image:
+    - Quand-mettre-un-s-a-quatre_3.jpg
+  caption: 
+-
+  image:
+    - Quand-mettre-un-s-a-quatre_4.jpg
+  caption: 
+-
+  image:
+    - Quand-mettre-un-s-a-quatre_5.jpg
+  caption: 

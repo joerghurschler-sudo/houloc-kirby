@@ -27,3 +27,10 @@ Flyer: img/vhs-sacharey-01.jpg
 ----
 
 Uuid: vasgy78i406olrv8
+----
+Gallery:
+
+-
+  image:
+    - vhs-sacharey-01.jpg
+  caption: 

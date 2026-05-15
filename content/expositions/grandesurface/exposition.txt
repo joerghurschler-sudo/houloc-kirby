@@ -27,3 +27,38 @@ Flyer: img/expo-grandesurface-08.jpg
 ----
 
 Uuid: hxwq85zrlc2f0kvl
+----
+Gallery:
+
+-
+  image:
+    - expo-grandesurface-01.jpg
+  caption: 
+-
+  image:
+    - expo-grandesurface-02.jpg
+  caption: 
+-
+  image:
+    - expo-grandesurface-03.jpg
+  caption: 
+-
+  image:
+    - expo-grandesurface-04.jpg
+  caption: 
+-
+  image:
+    - expo-grandesurface-05.jpg
+  caption: 
+-
+  image:
+    - expo-grandesurface-06.jpg
+  caption: 
+-
+  image:
+    - expo-grandesurface-07.jpg
+  caption: 
+-
+  image:
+    - expo-grandesurface-08.jpg
+  caption: 

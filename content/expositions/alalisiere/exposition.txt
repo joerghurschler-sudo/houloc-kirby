@@ -27,3 +27,10 @@ Flyer: img/expo-a-la-lisiere-01.png
 ----
 
 Uuid: povo2vxmiipalang
+----
+Gallery:
+
+-
+  image:
+    - expo-a-la-lisiere-01.png
+  caption: 

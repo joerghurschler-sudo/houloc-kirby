@@ -27,3 +27,26 @@ Flyer: img/expo-poursuit-of-pleasure-flyer.png
 ----
 
 Uuid: twmlfj4ks3dfzwsh
+----
+Gallery:
+
+-
+  image:
+    - expo-poursuit-of-pleasure-flyer.png
+  caption: 
+-
+  image:
+    - expo-poursuitofpleasure-01.jpg
+  caption: 
+-
+  image:
+    - expo-poursuitofpleasure-02.jpg
+  caption: 
+-
+  image:
+    - expo-poursuitofpleasure-03.jpg
+  caption: 
+-
+  image:
+    - expo-poursuitofpleasure-04.jpg
+  caption: 

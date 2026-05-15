@@ -27,3 +27,70 @@ Flyer: img/expo-mues-flyer.jpg
 ----
 
 Uuid: qbckkh0p3mcigsu6
+----
+Gallery:
+
+-
+  image:
+    - expo-mues-01.jpg
+  caption: 
+-
+  image:
+    - expo-mues-02.jpg
+  caption: 
+-
+  image:
+    - expo-mues-03.jpg
+  caption: 
+-
+  image:
+    - expo-mues-04.jpg
+  caption: 
+-
+  image:
+    - expo-mues-05.jpg
+  caption: 
+-
+  image:
+    - expo-mues-06.jpg
+  caption: 
+-
+  image:
+    - expo-mues-07.jpg
+  caption: 
+-
+  image:
+    - expo-mues-08.jpg
+  caption: 
+-
+  image:
+    - expo-mues-09.jpg
+  caption: 
+-
+  image:
+    - expo-mues-10.jpg
+  caption: 
+-
+  image:
+    - expo-mues-11.jpg
+  caption: 
+-
+  image:
+    - expo-mues-12.jpg
+  caption: 
+-
+  image:
+    - expo-mues-13.jpg
+  caption: 
+-
+  image:
+    - expo-mues-14.jpg
+  caption: 
+-
+  image:
+    - expo-mues-15.jpg
+  caption: 
+-
+  image:
+    - expo-mues-flyer.jpg
+  caption: 

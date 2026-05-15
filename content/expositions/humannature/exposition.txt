@@ -27,3 +27,26 @@ Flyer: img/Human-nature_1.jpg
 ----
 
 Uuid: f9tyuupmyd6o4ebi
+----
+Gallery:
+
+-
+  image:
+    - Human-nature_1.jpg
+  caption: 
+-
+  image:
+    - Human-nature_2.jpg
+  caption: 
+-
+  image:
+    - Human-nature_3.jpg
+  caption: 
+-
+  image:
+    - Human-nature_5.jpg
+  caption: 
+-
+  image:
+    - Human-nature_h_4.jpg
+  caption: 

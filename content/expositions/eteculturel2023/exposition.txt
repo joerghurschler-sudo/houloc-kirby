@@ -27,3 +27,14 @@ Flyer: img/expo-ete-culturel-2023-flyer.jpg
 ----
 
 Uuid: r3cwexh1oa34hnth
+----
+Gallery:
+
+-
+  image:
+    - expo-ete-culturel-2023-flyer.jpg
+  caption: 
+-
+  image:
+    - expo-eteculturel2023-02.jpg
+  caption: 

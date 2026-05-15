@@ -27,3 +27,38 @@ Flyer: img/Equinox-sunrise_h_2.jpg
 ----
 
 Uuid: dxypkmb0jgrbwg4x
+----
+Gallery:
+
+-
+  image:
+    - Equinox-sunrise_1.jpg
+  caption: 
+-
+  image:
+    - Equinox-sunrise_3.jpg
+  caption: 
+-
+  image:
+    - Equinox-sunrise_4.jpg
+  caption: 
+-
+  image:
+    - Equinox-sunrise_5.jpg
+  caption: 
+-
+  image:
+    - Equinox-sunrise_6.jpg
+  caption: 
+-
+  image:
+    - Equinox-sunrise_8.jpg
+  caption: 
+-
+  image:
+    - Equinox-sunrise_h_2.jpg
+  caption: 
+-
+  image:
+    - Equinox-sunrise_h_7.jpg
+  caption: 

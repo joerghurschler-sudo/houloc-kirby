@@ -27,3 +27,10 @@ Flyer: img/vhs-arnauddezoteux-01.jpg
 ----
 
 Uuid: t2pwhoysxi7bo0wq
+----
+Gallery:
+
+-
+  image:
+    - vhs-arnauddezoteux-01.jpg
+  caption: 
