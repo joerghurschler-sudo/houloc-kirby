@@ -30,31 +30,31 @@ Gallery:
 
 -
   image:
-    - img/vhs-patrickandredepuis1966christinejouve-02.jpg
+    - vhs-patrickandredepuis1966christinejouve-02.jpg
   caption: 
 -
   image:
-    - img/vhs-patrickandredepuis1966christinejouve-03.jpg
+    - vhs-patrickandredepuis1966christinejouve-03.jpg
   caption: 
 -
   image:
-    - img/vhs-patrickandredepuis1966christinejouve-05.jpg
+    - vhs-patrickandredepuis1966christinejouve-05.jpg
   caption: 
 -
   image:
-    - img/vhs-patrickandredepuis1966christinejouve-06.jpg
+    - vhs-patrickandredepuis1966christinejouve-06.jpg
   caption: 
 -
   image:
-    - img/vhs-patrickandredepuis1966christinejouve-12.jpg
+    - vhs-patrickandredepuis1966christinejouve-12.jpg
   caption: 
 -
   image:
-    - img/vhs-patrickandredepuis1966christinejouve-04.jpg
+    - vhs-patrickandredepuis1966christinejouve-04.jpg
   caption: 
 -
   image:
-    - img/vhs-patrickandredepuis1966christinejouve-07.jpg
+    - vhs-patrickandredepuis1966christinejouve-07.jpg
   caption: 
 
 ----

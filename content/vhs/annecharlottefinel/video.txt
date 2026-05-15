@@ -30,15 +30,15 @@ Gallery:
 
 -
   image:
-    - img/vhs-annecharlottefinel-02.jpg
+    - vhs-annecharlottefinel-02.jpg
   caption: 
 -
   image:
-    - img/vhs-annecharlottefinel-01.jpg
+    - vhs-annecharlottefinel-01.jpg
   caption: 
 -
   image:
-    - img/vhs-annecharlottefinel-03.jpg
+    - vhs-annecharlottefinel-03.jpg
   caption: 
 
 ----

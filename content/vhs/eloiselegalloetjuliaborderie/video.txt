@@ -30,27 +30,27 @@ Gallery:
 
 -
   image:
-    - img/vhs-eloiselegalloetjuliaborderie-02.jpg
+    - vhs-eloiselegalloetjuliaborderie-02.jpg
   caption: 
 -
   image:
-    - img/vhs-eloiselegalloetjuliaborderie-03.jpg
+    - vhs-eloiselegalloetjuliaborderie-03.jpg
   caption: 
 -
   image:
-    - img/vhs-eloiselegalloetjuliaborderie-04.jpg
+    - vhs-eloiselegalloetjuliaborderie-04.jpg
   caption: 
 -
   image:
-    - img/vhs-eloiselegalloetjuliaborderie-05.jpg
+    - vhs-eloiselegalloetjuliaborderie-05.jpg
   caption: 
 -
   image:
-    - img/vhs-eloiselegalloetjuliaborderie-06.jpg
+    - vhs-eloiselegalloetjuliaborderie-06.jpg
   caption: 
 -
   image:
-    - img/vhs-eloiselegalloetjuliaborderie-01.jpg
+    - vhs-eloiselegalloetjuliaborderie-01.jpg
   caption: 
 
 ----

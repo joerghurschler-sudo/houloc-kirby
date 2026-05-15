@@ -30,27 +30,27 @@ Gallery:
 
 -
   image:
-    - img/vhs-alexisguillier-02.jpg
+    - vhs-alexisguillier-02.jpg
   caption: 
 -
   image:
-    - img/vhs-alexisguillier-03.jpg
+    - vhs-alexisguillier-03.jpg
   caption: 
 -
   image:
-    - img/vhs-alexisguillier-04.jpg
+    - vhs-alexisguillier-04.jpg
   caption: 
 -
   image:
-    - img/vhs-alexisguillier-05.jpg
+    - vhs-alexisguillier-05.jpg
   caption: 
 -
   image:
-    - img/vhs-alexisguillier-06.jpg
+    - vhs-alexisguillier-06.jpg
   caption: 
 -
   image:
-    - img/vhs-alexisguillier-07.jpg
+    - vhs-alexisguillier-07.jpg
   caption: 
 
 ----

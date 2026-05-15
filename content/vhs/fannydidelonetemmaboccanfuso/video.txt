@@ -30,19 +30,19 @@ Gallery:
 
 -
   image:
-    - img/vhs-fannydidelonetemmaboccanfuso-02.jpg
+    - vhs-fannydidelonetemmaboccanfuso-02.jpg
   caption: 
 -
   image:
-    - img/vhs-fannydidelonetemmaboccanfuso-03.jpg
+    - vhs-fannydidelonetemmaboccanfuso-03.jpg
   caption: 
 -
   image:
-    - img/vhs-fannydidelonetemmaboccanfuso-04.jpg
+    - vhs-fannydidelonetemmaboccanfuso-04.jpg
   caption: 
 -
   image:
-    - img/vhs-fannydidelonetemmaboccanfuso-05.jpg
+    - vhs-fannydidelonetemmaboccanfuso-05.jpg
   caption: 
 
 ----

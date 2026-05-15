@@ -30,27 +30,27 @@ Gallery:
 
 -
   image:
-    - img/vhs-sarahsrage-02.jpg
+    - vhs-sarahsrage-02.jpg
   caption: 
 -
   image:
-    - img/vhs-sarahsrage-03.jpg
+    - vhs-sarahsrage-03.jpg
   caption: 
 -
   image:
-    - img/vhs-sarahsrage-04.jpg
+    - vhs-sarahsrage-04.jpg
   caption: 
 -
   image:
-    - img/vhs-sarahsrage-05.jpg
+    - vhs-sarahsrage-05.jpg
   caption: 
 -
   image:
-    - img/vhs-sarahsrage-06.jpg
+    - vhs-sarahsrage-06.jpg
   caption: 
 -
   image:
-    - img/vhs-sarahsrage-07.jpg
+    - vhs-sarahsrage-07.jpg
   caption: 
 
 ----

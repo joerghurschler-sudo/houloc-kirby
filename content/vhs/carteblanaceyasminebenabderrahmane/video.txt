@@ -30,35 +30,35 @@ Gallery:
 
 -
   image:
-    - img/vhs-carteblanaceyasminebenabderrahmane-02.jpg
+    - vhs-carteblanaceyasminebenabderrahmane-02.jpg
   caption: 
 -
   image:
-    - img/vhs-carteblanaceyasminebenabderrahmane-04.jpg
+    - vhs-carteblanaceyasminebenabderrahmane-04.jpg
   caption: 
 -
   image:
-    - img/vhs-carteblanaceyasminebenabderrahmane-05.jpg
+    - vhs-carteblanaceyasminebenabderrahmane-05.jpg
   caption: 
 -
   image:
-    - img/vhs-carteblanaceyasminebenabderrahmane-06.jpg
+    - vhs-carteblanaceyasminebenabderrahmane-06.jpg
   caption: 
 -
   image:
-    - img/vhs-carteblanaceyasminebenabderrahmane-07.jpg
+    - vhs-carteblanaceyasminebenabderrahmane-07.jpg
   caption: 
 -
   image:
-    - img/vhs-carteblanaceyasminebenabderrahmane-08.jpg
+    - vhs-carteblanaceyasminebenabderrahmane-08.jpg
   caption: 
 -
   image:
-    - img/vhs-carteblanaceyasminebenabderrahmane-09.jpg
+    - vhs-carteblanaceyasminebenabderrahmane-09.jpg
   caption: 
 -
   image:
-    - img/vhs-carteblanaceyasminebenabderrahmane-01.jpg
+    - vhs-carteblanaceyasminebenabderrahmane-01.jpg
   caption: 
 
 ----

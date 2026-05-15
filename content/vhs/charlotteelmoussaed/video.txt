@@ -30,15 +30,15 @@ Gallery:
 
 -
   image:
-    - img/vhs-charlotteelmoussaed-01.jpg
+    - vhs-charlotteelmoussaed-01.jpg
   caption: 
 -
   image:
-    - img/vhs-charlotteelmoussaed-03.jpg
+    - vhs-charlotteelmoussaed-03.jpg
   caption: 
 -
   image:
-    - img/vhs-charlotteelmoussaed-04.jpg
+    - vhs-charlotteelmoussaed-04.jpg
   caption: 
 
 ----

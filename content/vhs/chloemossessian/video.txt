@@ -30,23 +30,23 @@ Gallery:
 
 -
   image:
-    - img/vhs-chloemossessian-06.jpg
+    - vhs-chloemossessian-06.jpg
   caption: 
 -
   image:
-    - img/vhs-chloemossessian-02.jpg
+    - vhs-chloemossessian-02.jpg
   caption: 
 -
   image:
-    - img/vhs-chloemossessian-04.jpg
+    - vhs-chloemossessian-04.jpg
   caption: 
 -
   image:
-    - img/vhs-chloemossessian-05.jpg
+    - vhs-chloemossessian-05.jpg
   caption: 
 -
   image:
-    - img/vhs-chloemossessian-01.jpg
+    - vhs-chloemossessian-01.jpg
   caption: 
 
 ----
