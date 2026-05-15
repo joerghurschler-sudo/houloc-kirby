@@ -1,15 +1,5 @@
 title: Exposition
 preset: custom
-files:
-  type: files
-  label: Bilder
-  multiple: true
-  layout: cards
-  size: small
-  info: "{{ file.dimensions }}"
-  caption: "{{ file.filename }}"
-  uploads:
-    parent: page
 fields:
   title:
     label: Title
@@ -26,3 +16,15 @@ fields:
   text:
     label: Text (HTML allowed)
     type: textarea
+  gallery:
+    label: Bilder
+    type: structure
+    fields:
+      image:
+        label: Bild
+        type: files
+        max: 1
+        query: page.images
+      caption:
+        label: Legende
+        type: text
