@@ -1,0 +1,14 @@
+Title: HTML Test OK
+Slug: nohtmltest
+Info: Test info
+Description: <div>Hello world</div>
+
+----
+
+Text: Test text
+
+----
+
+Flyer: test.jpg
+
+----

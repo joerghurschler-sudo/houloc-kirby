@@ -1,0 +1,14 @@
+Title: No Attr Test
+Slug: noattr
+Info: Test info
+Description: <div>Hello world</div>
+
+----
+
+Text: Test text
+
+----
+
+Flyer: test.jpg
+
+----

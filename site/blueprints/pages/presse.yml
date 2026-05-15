@@ -1,0 +1,28 @@
+title: Presse
+preset: custom
+fields:
+  title:
+    label: Title
+    type: text
+  subtitle:
+    label: Subtitle
+    type: text
+  articles:
+    label: Articles
+    type: structure
+    fields:
+      title:
+        label: Article Title
+        type: text
+      auteur:
+        label: Auteur
+        type: text
+      date:
+        label: Date
+        type: text
+      description:
+        label: Description
+        type: textarea
+      link:
+        label: Link URL
+        type: url

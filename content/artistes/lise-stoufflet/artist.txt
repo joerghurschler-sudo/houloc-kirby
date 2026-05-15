@@ -1,0 +1,38 @@
+Title: Lise Stoufflet
+
+----
+
+Gallery:
+
+-
+  image:
+    - Lise-Stoufflet-1.jpg
+  caption:
+-
+  image:
+    - Lise-Stoufflet-2.jpg
+  caption:
+-
+  image:
+    - Lise-Stoufflet-3.jpg
+  caption:
+-
+  image:
+    - Lise-Stoufflet-4.jpg
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>La peinture de <strong>Lise Stoufflet</strong> prend pour sujets des situations à cheval entre le réel et le fantastique. Cet entre-deux, qui est, précisément, l'apanage du conte, justifie une figuration narrative d'autant plus dérangeante et décalée que le traitement est simple et ancré dans un réel spatio-temporel par le biais d'une forme d'illustration.</div><div style='margin-bottom: 12px;'>Les traits sont nets, presque aseptisés, et les corps des personnages sont lisses comme ceux de pantins. Si bien que chaque élément est placé sous un signe générique – une femme, un homme, une main, un château, une maison, un lac – dans une douce schématisation qui laisse la scène ouverte à un possible réagencement.</div><div style='margin-bottom: 12px;'>Aucun détail superflu ne vient brouiller la lisibilité de l'œuvre et l'absence de caractérisation engendre une standardisation des figures, comme des emblèmes ou des poupées. Dans cette affirmation des formes, s'alimente l'étrangeté des compositions.</div><div style='margin-bottom: 12px; font-style: italic;'>C'est au sein même de la narration, offerte à la vue, que le bât blesse.</div><div style='margin-top: 12px; font-style: italic;'>— Elora Weill-Engerer</div>
+
+----
+
+Website: https://www.lisestoufflet.com/
+
+----
+
+Instagram: https://www.instagram.com/lisestoufflet/
+
+----
+
+Uuid: 0o7dke36tsvt5pjw

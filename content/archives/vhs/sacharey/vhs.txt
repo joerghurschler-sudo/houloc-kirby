@@ -1,0 +1,13 @@
+Title: SACHA REY
+----
+Eventdate: 2023-05-26
+----
+Slug: sacharey
+----
+Info: 26 mai 2023
+----
+Description:
+----
+Text: <div style='margin-bottom: 12px;'>À l'occasion de la reprise des soirées VHS au Houloc, nous recevrons l'artiste Sacha Rey qui a répondu à notre proposition en invitant à son tour l'artiste Anthedemos.</div><div style='margin-bottom: 12px;'>Cette soirée permettra la projection de deux oeuvres vidéo : <i>But I'm a Cheerleader</i> réalisée par Sacha Rey en 2023, ainsi que de <i>Erebo Rose</i>, réalisée par Anthedemos en 2023 également. Il s'en suivra une discussion ouverte entre les artistes et le public.</div><div style='margin-top: 40px; margin-bottom: 12px; font-weight: bold; text-decoration: underline;'>BUT I'M A CHEERLEADER</div><div style='margin-bottom: 12px;'>Cette installation vidéo documentaire a pour ambition de comparer les différents statuts et modes de rémunération dans le secteur culturel, qui pourraient accroître les violences systémiques. Je propose à des travailleur·euse·x·s de l’art d’incarner un·e·x cheerleader et de témoigner au sujet de ses conditions de travail tout en faisant une pratique sportive de son choix. Les pratiques sportives et/ou l’utilisation des arts performatifs sont ainsi employés comme moyen « d’empowerment » d’expériences minoritaires afin de résister à l’objectification des corps.</div><div style='margin-bottom: 12px;'>J’utilise la méthode de travail que je nomme « danse documentaire » pour représenter des corps marginalisés à partir de leurs savoirs corporels. Aussi, ce dispositif filmique me permet de faire un parallèle entre le secteur culturel et le milieu sportif professionnel où les questions de compétition, de performance, d’épuisement des corps-sujets sont présentes. Les participant·e·x·s du film se donnent ainsi pour mission de s’auto encourager et de créer un espace de résistance face secteur culturel hautement compétitif.<br><br>Au travers de la figure de la cheerleader, je souhaite également m’éloigner des représentations cis-hétéro-patriarcales qui lui sont bien souvent assignées. Le titre est en référence à la comédie lesbienne « But I’m a Cheerleader » de Jamie Babbit sortie en 1999.</div>
+----
+Flyer: img/vhs-sacharey-01.jpg

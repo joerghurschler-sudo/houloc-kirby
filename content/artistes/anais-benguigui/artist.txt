@@ -1,0 +1,26 @@
+Title: Anaïs Benguigui
+
+----
+
+Gallery:
+
+-
+  image:
+    - Anais-Benguigui_1.avif
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'><strong>Anaïs Benguigui</strong> est une artiste peintre basée à Paris. Diplômée des <strong>Beaux-Arts de Paris</strong> et formée en philosophie à la <strong>Sorbonne</strong>, elle développe une pratique picturale qui explore l'identité comme un processus de transformation continue, façonné par les relations, la mémoire et les héritages.</div><div style='margin-bottom: 12px;'>À partir de photographies issues de son environnement proche, elle réalise des peintures figuratives de grand format qui interrogent les moments de transition psychique et relationnelle.</div>
+
+----
+
+Website: https://www.anaisbenguigui.com
+
+----
+
+Instagram: https://www.instagram.com/anaisbenguigui/
+
+----
+
+Uuid: asmejwn6k7hfnfpi

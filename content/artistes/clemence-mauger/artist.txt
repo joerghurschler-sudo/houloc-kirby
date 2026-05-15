@@ -1,0 +1,34 @@
+Title: Clémence Mauger
+
+----
+
+Gallery:
+
+-
+  image:
+    - Clemence-Mauger-1.jpg
+  caption: Space Flower, 2023
+-
+  image:
+    - Clemence-Mauger-2.jpg
+  caption: Moon pods (1) & (2), 2022
+-
+  image:
+    - Clemence-Mauger-3.jpg
+  caption: Hubble bubble, 2021
+-
+  image:
+    - Clemence-Mauger-4.jpg
+  caption: Rainy Milky Way (détail), 2020
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>L'indétermination plane à tous les niveaux dans le travail pictural de <strong>Clémence Mauger</strong>, et dans le choix des motifs d'abord qui peuvent autant évoquer l'infiniment grand que l'infiniment petit.</div><div style='margin-bottom: 12px;'>Il est notamment nourri d'une imagerie de pointe qui reproduit des éléments imperceptibles à l'oeil nu - comme celles du télescope Hubble ou des microscopes à ondes électriques. Ces images, créées dans le cadre de la recherche scientifique, sont le résultat de la traduction d'informations, souvent non photographiques. En jouant d'ambiguité avec des évocations de cette imagerie scientifique «implacable », le doute plane sur l'origine de ces formes et leur processus de fabrication.</div><div style='margin-bottom: 12px;'>A l'origine, il y a l'intérêt pour les végétaux croisés au quotidien. La contemplation des plantes la nuit, placées sous les lumières artificielles de la ville, a amené Clémence Mauger à photographier et s'inspirer d'une végétation hallucinée, semblant jaillir du béton comme des sortes d'apparitions. La fascination pour la rareté de ces êtres vivants en milieu urbain l'a orientée dans une réflexion à l'opposé d'une nature brute ou sauvage.</div><div style='margin-bottom: 12px;'>Ainsi, elle mixe des motifs de végétaux en plan resserré avec des couleurs acidulées, ou en noir et blanc, et avec un traitement pictural vaporeux. La fine couche de pigments déposée est mise en lumière par le fond du tableau, lisse et lumineux grâce à la préparation à la poudre de marbre. La liquidité et la légèreté de la peinture ainsi que l'absorption minérale du support parlent intrinsèquement de porosité et d'interconnexions environnementales.</div><div style='margin-bottom: 12px;'>Dans les grands écarts d'échelle des références convoquées, la tentation est d'établir des points de comparaison avec des choses connues, mais Clémence Mauger entends pourtant maintenir le doute. Les images fluos des nébuleuses stellaires ou celles acidulées des lames de verre de laboratoire ouvrent un champ de rencontres infinies, aussi mystérieux dans leur confection que dans leur représentation.</div><div style='margin-bottom: 4px; text-decoration: underline; font-weight: bold;'>Biographie :</div><div style='margin-bottom: 12px;'><strong>Clémence Mauger</strong> est née en 1991 à Roubaix. Après un master d'arts plastiques à Paris 1 et un DNSEP à la <strong>Villa Arson</strong> à Nice, elle a été sélectionnée pour le <strong>prix Emerige</strong> en 2020. Elle a présenté deux expositions personnelles au centre d'art <strong>Les églises</strong> à Chelles et à <strong>La Serre</strong> à Saint-Etienne. Trois de ses peintures ont été acquises par le <strong>Frac Auvergne</strong> et deux d'entre elles ont été exposées lors de l'exposition <i>Beautés</i> au FRAC en 2023. Son travail a été aussi présenté au <strong>musée de l'Orangerie</strong> en 2025 lors de l'exposition « Dans le flou, une autre vision de l'art de 1945 à nos jours », qui a ensuite migré au <strong>CaixaForum</strong> à Madrid (« Desen focado, otra visión del arte ») et finalement au <strong>CaixaForum</strong> de Barcelone (printemps 2026).</div><div style='margin-bottom: 12px;'>Clémence Mauger aime adapter sa pratique aux espaces offerts, en créant de grands formats sur mesure ou in situ, comme à Saint-Etienne pour <strong>Le Mur</strong> (2025) et dans le Morbihan pour <strong>L'art dans les chapelles</strong> (été 2026).</div>
+
+----
+
+Instagram: https://www.instagram.com/clemencemau/
+
+----
+
+Uuid: icfhpzwonbvsegnb

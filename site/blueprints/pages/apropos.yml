@@ -1,0 +1,14 @@
+title: À Propos
+preset: custom
+fields:
+  title:
+    label: Title
+    type: text
+  cover:
+    label: Cover Image
+    type: files
+    max: 1
+    query: page.images
+  text:
+    label: Text (| für Absätze)
+    type: textarea

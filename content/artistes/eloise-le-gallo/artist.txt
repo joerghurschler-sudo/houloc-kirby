@@ -1,0 +1,42 @@
+Title: Eloïse Le Gallo
+
+----
+
+Gallery:
+
+-
+  image:
+    - Eloise-Le-Gallo_Julia Borderie_Bleu_silico_2022.jpeg
+  caption: Bleu Silico, Eloïse Le Gallo & Julia Borderie, 2022, film 16 mm et HD 16'
+-
+  image:
+    - Eloise-Le-Gallo_Julia Borderie_Remontage_Lithostase et Tachychronie_2024_©FredMargueron.jpeg
+  caption: "Remontage : Lithostase et Tachychronie, Eloïse Le Gallo & Julia Borderie, 2024, films 16 mm numérisés, 11'55 et 9'"
+-
+  image:
+    - Eloise-Le-Gallo_Julia Borderie_Æquo_2023.jpeg
+  caption: ÆQUO, Eloïse Le Gallo & Julia Borderie, 2023, film 16 mm et 3D, 20'
+-
+  image:
+    - Eloise-Le-Gallo_Julia Borderie_Troisieme_main_2021_©Nicolas Brasseur.jpeg
+  caption: La troisième main, Eloïse Le Gallo & Julia Borderie, 2021, Verre, métal, plâtre, 120 x 30 x 40 cm
+-
+  image:
+    - Eloise-Le-Gallo_Julia Borderie_yec_silex_2021_©RachaelWoodson.jpeg
+  caption: Yec silex, 2021, Silex, 22,5 x 28 x 7 cm
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>Diplômée des <strong>Beaux-Arts de Paris</strong> en 2013, <strong>Eloïse Le Gallo</strong> travaille en duo avec <strong>Julia Borderie</strong> depuis 2016. Artistes-réalisatrices nées en 1989, elles font de l'expérience de l'altérité une condition de la création artistique. Sur un mode exploratoire, elles s'intéressent à l'interaction profonde que l'eau entretient avec les territoires, de la source à l'océan.</div><div style='margin-bottom: 12px;'>Dans une approche documentaire poétique, l'œil de la caméra opère en catalyseur de rencontre, tout en questionnant les gestes humains qui façonnent matières et territoires. Au cœur d'un maillage de disciplines (artisanat, géologie, chimie, biologie marine), leur travail se développe à la croisée de la sculpture et du cinéma.</div><div style='margin-bottom: 12px;'>Elles sont diplômées du <strong>Fresnoy - Studio national des arts contemporains</strong> en duo en 2023. Récemment, leur recherche porte sur les complémentarités entre forme savante et forme sensible via des collaborations avec des scientifiques.</div><div style='margin-bottom: 4px; text-decoration: underline; font-weight: bold;'>Recherche et publications :</div><div style='margin-bottom: 12px;'>En parallèle, <strong>Eloïse Le Gallo</strong> développe depuis 2012 une recherche sur l'artiste <strong>HC Westermann</strong>. Elle a publié les articles <i>Horace Clifford Westermann, une mécanique de l'idée</i> dans <strong>ArtPress</strong> (février 2019) et <i>Horace Clifford Westermann : si l'homme était une idée !</i> dans les <strong>Cahiers du Musée National d'Art Moderne</strong> (Hiver 2019/2020).</div>
+
+----
+
+Website: http://www.eloiselegallo.com/index.html
+
+----
+
+Instagram: https://www.instagram.com/borderielegallo/
+
+----
+
+Uuid: zkjqlmcykmxerrz6

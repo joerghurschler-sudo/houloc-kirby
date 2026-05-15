@@ -1,0 +1,19 @@
+Title: Gallery Test
+----
+Slug: gallery2
+----
+Info: Test info
+----
+Description: Test
+----
+Text: Test
+----
+Flyer: test.jpg
+----
+gallery:
+  - src: img/test1.jpg
+    caption: Caption 1
+  - src: img/test2.jpg
+    caption: Caption 2
+  - src: img/test3.jpg
+    caption: Caption 3

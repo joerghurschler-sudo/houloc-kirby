@@ -1,0 +1,38 @@
+Title: Agathe Dos Santos
+
+----
+
+Gallery:
+
+-
+  image:
+    - Agathe-dos-santos-1.jpeg
+  caption: 2025
+-
+  image:
+    - Agathe-dos-santos-2.jpg
+  caption: La reine, 2023
+-
+  image:
+    - Agathe-dos-santos-3.jpeg
+  caption: Le Fluide, 2023
+-
+  image:
+    - Agathe-dos-santos-4.jpeg
+  caption: Vase alchimique, 2025
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>Diplômée des <strong>Beaux-Arts de Paris</strong> en 2019, j'axe ma recherche plastique autour de la survivance des images. Dernièrement j'ai réalisé une série de gravures sur bois décorées au feutre posca, où chaque tirage est l'occasion de repenser l'oeuvre, de changer la narration et les couleurs.</div><div style='margin-bottom: 12px;'>Les scènes que je représente sont issues de collages, où j'associe des figures de la peinture préraphaélite à celles de mannequins du défilé <i>Horn of Plenty</i> d'<strong>Alexander Mcqueen</strong>. Ces visages fardés aux couleurs pop et saturées, sont ceux de personnages ambigus et fluides.</div><div style='margin-bottom: 12px;'>La production de ces « femmes en série » me permet d'imaginer une multitude de personnages au travers desquels je projette certains de mes fantasmes. Reines, magiciennes, chimères, celles-ci deviennent des figures protectrices, comme des icônes ou des ex-votos.</div>
+
+----
+
+Website: https://agathedossantos.com
+
+----
+
+Instagram: https://www.instagram.com/dossantosagathe/
+
+----
+
+Uuid: gwiplnyb8fmbrwfp

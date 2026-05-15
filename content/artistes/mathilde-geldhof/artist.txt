@@ -1,0 +1,38 @@
+Title: Mathilde Geldhof
+
+----
+
+Gallery:
+
+-
+  image:
+    - Mathilde-Geldhof-1.jpg
+  caption:
+-
+  image:
+    - Mathilde-Geldhof-2.jpg
+  caption:
+-
+  image:
+    - Mathilde-Geldhof-3.jpg
+  caption:
+-
+  image:
+    - Mathilde-Geldhof-4.jpg
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>« Plutôt que d'explorer l'exotique, la photographe plasticienne investit l'endotique à la recherche d'une situation, d'une lumière ou d'une sensation produisant un décalage dans l'apparente familiarité des choses. Que ce soit par l'image seule, l'assemblage ou l'accrochage, elle confère au commun un pouvoir expressif proche du principe d'étrangéisation. À travers des gestes simples, mais précis, Mathilde Geldhof met en abyme notre regard et nous conjure d'arrêter notre fuite en avant, de ralentir, de prendre le temps, de redécouvrir la substance des choses. »</div>
+
+----
+
+Uuid:
+
+----
+
+Website: https://mathildegeldhof.com/
+
+----
+
+Instagram: https://www.instagram.com/mathildegeldhof/

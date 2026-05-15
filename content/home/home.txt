@@ -1,0 +1,39 @@
+Title: Home
+
+----
+
+Showeventbox: true
+
+----
+
+Eventlabel: Prochainement
+
+----
+
+Eventtitle:
+
+----
+
+Eventdate:
+
+----
+
+Eventtext:
+
+----
+
+Eventimage:
+
+----
+
+Eventlieu:
+
+----
+
+Eventvernissage:
+
+----
+
+Uuid: cmhdafdqm5i4taa1
+
+----

@@ -1,0 +1,8 @@
+Title: Gallery Test 12
+----
+Info: Test info
+----
+gallery:
+  - src: img/test1.jpg
+  - src: img/test2.jpg
+  - src: img/test3.jpg

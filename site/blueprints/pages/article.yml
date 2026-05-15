@@ -1,0 +1,29 @@
+title: Presse-Artikel
+preset: custom
+fields:
+  title:
+    label: Title
+    type: text
+  publication:
+    label: Publication
+    type: text
+  date:
+    label: Date
+    type: text
+  cover:
+    label: Cover Image
+    type: files
+    max: 1
+    query: page.images
+  description:
+    label: Description
+    type: textarea
+  linkText:
+    label: Link Text
+    type: text
+  linkUrl:
+    label: Link URL
+    type: text
+  isPdf:
+    label: Is PDF Link?
+    type: toggle

@@ -1,0 +1,25 @@
+Title: CHLOÉ MOSSESSIAN
+----
+Eventdate: 2019-08-23
+----
+Slug: chloemossessian
+----
+Info: 23 août 2019
+----
+Description:
+----
+Text: <div style='margin-bottom: 12px;'>Deux films seront projetés l’un à la suite de l’autre. Ils sont réalisés avec trente ans d’écart, mais peuvent se regarder en miroir tant ils se reflètent et se font écho. Se reflètent car tous deux sont des odes à la lumière, à ses éclats et à ses variations. Se font écho comme des respirations parfois lentes ou saccadées, les plans se succèdent, accompagnés d’un rythme qui traduit la musicalité de cette danse du soleil, que l’on peut contempler dans la nature, l’architecture ou au quotidien.</div><div style='margin-bottom: 12px;'>Pour commencer, un court-métrage d’architecture sur le Couvent de la Tourette, <i>Ce Corps Imaginaire</i>, réalisé en 1988 par <strong>Claude Mossessian</strong>. « L’architecture, c’est le jeu savant, correct et magnifique, des formes sous la lumière, n’est ce pas ? » disait Le Corbusier. Une formule que l’architecte décline à merveille pour un usage spirituel et contemplatif dans cette oeuvre qu’il réalise pour une communauté religieuse.</div><div style='margin-bottom: 12px;'>Un bâtiment composé uniquement de béton brut, et de lumière. Claude Mossessian y passe une semaine au printemps 1988, et filme les mouvements, parfois imperceptibles, de la traversée du soleil au fil de la journée sur les surfaces planes ou en relief, de béton ou de verre.</div><div style='margin-top: 40px; margin-bottom: 12px;'>Puis, le film/installation <i>Concert for the Sun</i>, travail à quatre mains de <strong>Chloé Mossessian et Henry Mittnacht</strong>, où l’écriture des images a été créée en simultané avec la composition musicale. La narration du film contient des images d’archives filmées par Claude et Laurence Mossessian dans les années 1980, ainsi que des « photographies en mouvement » filmées par Chloé Mossessian dans l’alternance de la lumière solaire et lunaire.</div><div style='margin-bottom: 12px;'>Évitant l’usage des mots, le film tente de composer une impression visuelle et musicale sur le passé et le présent, et explore le langage du Soleil comme un instrument de linéarité, comme un rappel lumineux de ce qui est éphémère, chaotique et informe : la nature de notre être.</div><div style='margin-top: 40px; margin-bottom: 12px;'><strong>Chloé Mossessian</strong> est artiste vidéaste diplômée des Beaux-Arts de Paris. <strong>Henry Mittnacht</strong> est compositeur et scénariste. En parallèle de leurs pratiques individuelles, ils forment un duo d’auteurs-réalisateurs.</div><div style='margin-bottom: 12px;'><strong>Claude Mossessian</strong> est réalisateur de portraits d’artistes et de films d’expositions.</div><div style='margin-bottom: 12px;'><strong>Mathilde Ayoub</strong>, chercheuse en art contemporain et commissaire d’exposition, est actuellement en résidence au Couvent de la Tourette.</div>
+----
+Flyer: img/vhs-chloemossessian-03.jpg
+----
+Gallery:
+- src: img/vhs-chloemossessian-06.jpg
+  caption:
+- src: img/vhs-chloemossessian-02.jpg
+  caption:
+- src: img/vhs-chloemossessian-04.jpg
+  caption:
+- src: img/vhs-chloemossessian-05.jpg
+  caption:
+- src: img/vhs-chloemossessian-01.jpg
+  caption:

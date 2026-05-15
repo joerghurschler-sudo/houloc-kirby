@@ -1,0 +1,16 @@
+title: Test Nested
+fields:
+  title:
+    type: text
+  items:
+    type: structure
+    fields:
+      name:
+        type: text
+      images:
+        type: structure
+        fields:
+          src:
+            type: text
+          caption:
+            type: text

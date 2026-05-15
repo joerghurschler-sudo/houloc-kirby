@@ -1,0 +1,14 @@
+Title: J'AIMERAIS EMPORTER LE FEU
+----
+Eventdate: 2024-10-11
+----
+Slug: jaimeraisemporterlefeu
+----
+Info: Exposition du 11 au 16 octobre 2024
+----
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Debby Barthoux, Kristofer Hart et Guilhem Roubichou</span></div><div><b>COMMISSARIAT :</b> <span class='archive-artist-name'>Debby Barthoux et Guilhem Roubichou</span></div>
+----
+Text: Ce projet d'exposition nomade aborde les thèmes de l'errance, de la latence, mais aussi du feu dans sa symbolique de destruction et de renaissance. Comme un vestige rescapé des flammes, ce travail prend la forme d'une scénographie de l'après, où la peinture devient objet, et où l'objet semble figé dans son état de destruction. Le spectateur est invité à se déplacer dans cette scénographie de ruine, où un événement vient d'avoir lieu, presque discrètement, sans aucun regard. Cette pièce tend à évoluer, et à accumuler divers objets trouvés dans les lieux où elle sera installée. En travaillant les notions de disparition, d'absence et de présence du corps, souvent suggérées dans les œuvres de Guilhem, et Kristofer, les peintures de Debby représentent physiquement l'humain, presque devenu spectre, tout en le suggérant à travers un regard, ou une bouche, fondu dans des représentations de flammes et dans les émanations de fumée et de cendre.
+----
+Flyer: img/expo-j-aimerais-emporter-le-feu-flyer.jpg
+----

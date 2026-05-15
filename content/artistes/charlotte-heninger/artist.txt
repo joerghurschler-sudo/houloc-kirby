@@ -1,0 +1,42 @@
+Title: Charlotte Heninger
+
+----
+
+Gallery:
+
+-
+  image:
+    - Charlotte-Heninger-1.jpg
+  caption:
+-
+  image:
+    - Charlotte-Heninger-2.jpg
+  caption:
+-
+  image:
+    - Charlotte-Heninger-3.jpg
+  caption:
+-
+  image:
+    - Charlotte-Heninger-4.jpg
+  caption:
+-
+  image:
+    - Charlotte-Heninger-5.jpg
+  caption:
+-
+  image:
+    - Charlotte-Heninger-6.JPG
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'><strong>Charlotte Heninger</strong> met en scène de nouvelles potentialités d'interaction entre les espèces passées, présentes et futures dans des paysages fictifs comme des cartes postales d'un monde qui n'existe pas encore. Son travail propose une vision sur nos intériorités, les espèces, les genres : un animisme futuriste.</div><div style='margin-bottom: 12px;'>Les dispositifs d'installation de l'artiste font écho aux strates de mémoire qui se sédimentent — dans le cerveau et dans les sols. Cette démarche lui permet d'explorer la manière dont les symboles se transmettent sans forcément se perpétuer par la parole ou l'écrit. Nos salives, leurs sèves, incarnent l'apparition et l'épuisement des organismes.</div><div style='margin-bottom: 12px;'>Quelles sont les limites de nos règnes ? Sommes-nous immortel·le·s, en perpétuelle réactivation ? Des fluides nous maintiennent en vie – car c'est justement bien de vivant dont il s'agit ici. Des cycles qui nous dépassent entrent en résonance, les jaillissements et les disparitions sont fluctuant·e·s.</div>
+
+----
+
+Instagram: https://www.instagram.com/charlotteheninger/
+
+----
+
+Uuid: 9ft82rlj0r5t4cz5

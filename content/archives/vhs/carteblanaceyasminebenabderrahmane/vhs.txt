@@ -1,0 +1,31 @@
+Title: CARTE BLANCHE - YASMINA BENABDERRAHMANE
+----
+Eventdate: 2020-10-09
+----
+Slug: carteblanaceyasminebenabderrahmane
+----
+Info: 9 octobre 2020
+----
+Description: <div style='margin-bottom: 12px;'>Elsa Brès, Kate Krolle, Thibaud Le Maguer et Faye Mullen ainsi qu'Ana Bordenave, chercheuse spécialisée en art contemporain, qui animera cette soirée.</div>
+----
+Text: <div style='margin-bottom: 12px;'>Nous recevrons <strong>Yasmina Benabderrahmane</strong> qui a répondu à notre proposition de soirée carte blanche en invitant à son tour plusieurs artistes : Elsa Brès, Kate Krolle, Thibaud Le Maguer et Faye Mullen ainsi qu'<strong>Ana Bordenave</strong>, chercheuse spécialisée en art contemporain, qui animera cette soirée.</div><div style='margin-bottom: 4px; text-decoration: underline; font-weight: bold;'>Programme :</div><div style='margin-bottom: 12px; padding-left: 10px; border-left: 1px solid #eee;'>• <i>To be veiled</i> de Faye Mullen (2008)<br>• <i>Mascarade</i> de Yasmina Benabderrahmane (2008)<br>• <i>Love Canal</i> de Elsa Brès (2018)<br>• <i>Demascara</i> de Yasmina Benabderrahmane (2008)<br>• <i>I was lying in the darkness</i> de Kate Krolle (2017)<br>• <i>La Renardière</i> de Yasmina Benabderrahmane (2016)<br>• <i>2 #2</i> de Thibaud Le Maguer (Performance)<br><strong>Discussion menée par Ana Bordenave</strong></div><div style='margin-bottom: 12px;'>L’ensemble des œuvres de cette séance de projection se rejoignent dans leurs manières de composer les corps en lien avec le reste des éléments à l’image (paysages et éléments, temps et récit). Dans les films, si le corps semble toujours central dans l’image, il est souvent lointain, décomposé ou dispersé, il se soustrait à toute pulsion scopique et identification du public.</div><div style='margin-bottom: 12px;'>S’il est le point de départ de l’action et le lieu d’une individualité, il se fait chambre d’écho d’une histoire partagée, si ce n’est sociale. Dans la boucle filmique de Faye Mullen, nous percevons une nouvelle correspondance entre le voile, le corps, le vent et le paysage. Avec Elsa Brès, la roche nous apparaît partager l’individualité de la voix narratrice, au même titre que les mains et les pieds du marcheur.</div><div style='margin-bottom: 12px;'>L’expérience des corps à l’écran, aussi proches qu’ils puissent nous sembler, reste bien différente de celle d’un corps performant, même lorsque celui-ci joue des éléments et des matières qu’il utilise comme ce sera le cas avec Thibaud Le Maguer (2#2). À l’écran, il se compose avec chaque élément qui l’entoure, le vent et la roche, les récits et la gestuelle.</div><div style='margin-bottom: 12px; font-style: italic; text-align: center;'>« Est-ce que le corps est là avant l’image, ou est-ce c’est l’image qui ne va pas cesser de l’ouvrir ? » — Nicole Brenez</div><div style='margin-bottom: 12px; font-size: 0.9em;'>La programmation résulte des affinités artistiques et personnelles entre les artistes, tou.te.s ancien.ne.s étudiant.e.s du Fresnoy.</div><div style='font-weight: bold;'>Ana Bordenave</div>
+----
+Flyer: img/vhs-carteblanaceyasminebenabderrahmane-10.jpg
+----
+Gallery:
+- src: img/vhs-carteblanaceyasminebenabderrahmane-02.jpg
+  caption:
+- src: img/vhs-carteblanaceyasminebenabderrahmane-04.jpg
+  caption:
+- src: img/vhs-carteblanaceyasminebenabderrahmane-05.jpg
+  caption:
+- src: img/vhs-carteblanaceyasminebenabderrahmane-06.jpg
+  caption:
+- src: img/vhs-carteblanaceyasminebenabderrahmane-07.jpg
+  caption:
+- src: img/vhs-carteblanaceyasminebenabderrahmane-08.jpg
+  caption:
+- src: img/vhs-carteblanaceyasminebenabderrahmane-09.jpg
+  caption:
+- src: img/vhs-carteblanaceyasminebenabderrahmane-01.jpg
+  caption:

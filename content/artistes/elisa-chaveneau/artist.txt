@@ -1,0 +1,34 @@
+Title: Elisa Chaveneau
+
+----
+
+Gallery:
+
+-
+  image:
+    - Elisa-Chaveneau_1.avif
+  caption:
+-
+  image:
+    - Elisa-Chaveneau_2.avif
+  caption:
+-
+  image:
+    - Elisa-Chaveneau_3.avif
+  caption:
+-
+  image:
+    - Elisa-Chaveneau_4.avif
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'><strong>Elisa Chaveneau</strong> est née en 2000 à Châtellerault. Elle vit et travaille à Paris. Artiste plasticienne, elle est diplômée du DNSEP MAGMA (Art & Géomatériaux) aux <strong>Beaux-Arts du Mans</strong> et d'un master en Recherche et Création - Écologie des arts et des médias à l'<strong>Université Paris-Vincennes</strong>.</div><div style='margin-bottom: 12px;'>Elle développe dans sa pratique artistique une cohabitation sensible autour des relations inter-espèces, entre les humains et les non-humains. Elle interroge nos relations et notre capacité à coexister avec les vivants autres qu'humains à travers des sculptures et des installations, mais aussi par le dessin ou le son.</div><div style='margin-bottom: 12px;'>Ses recherches se fondent sur l'idée d'une crise de la sensibilité, c'est-à-dire une perte de lien avec les formes de vies autres qu'humaines, invisibles, rendues muettes par nos systèmes productivistes.</div><div style='margin-bottom: 12px;'>Elle a exposé au <strong>Musée d'Art Moderne de Paris</strong> (<i>Les Flammes</i>, 2021), au <strong>Centre Céramique Contemporaine de La Borne</strong> (<i>Digital Soba</i>), à la <strong>Biennale Internationale Design de Saint-Étienne</strong> (<i>Le monde Sinon rien</i>, 2022) et au <strong>Jardinier de Montrouge</strong> en 2025.</div><div style='margin-bottom: 12px;'>Récemment, elle a exposé à Paris au <strong>Wonder</strong> (<i>Summer Body</i>) et au <strong>Micro Centre d'Art de L'éprouvette</strong> (<i>Terra Strata</i>), aux côtés de <strong>Noémie Vincent-Maudry</strong> avec qui elle a co-fondé le studio <strong>Nom'É</strong> en 2025.</div>
+
+----
+
+Instagram: https://www.instagram.com/elisachaveneau/
+
+----
+
+Uuid: soww777tlvvkxpzn

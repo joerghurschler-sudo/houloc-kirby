@@ -1,0 +1,42 @@
+Title: Laure Tiberghien
+
+----
+
+Gallery:
+
+-
+  image:
+    - Laure-Tiberghien_1.avif
+  caption: 499 #2
+-
+  image:
+    - Laure-Tiberghien_2.avif
+  caption: Citrate
+-
+  image:
+    - Laure-Tiberghien_3.avif
+  caption: Gradation #11
+-
+  image:
+    - Laure-Tiberghien_4.avif
+  caption: Lithique #10
+-
+  image:
+    - Laure-Tiberghien_5.avif
+  caption: MOONS
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>Il n'est pas rare, à propos des photographies sans appareil de <strong>Laure Tiberghien</strong>, de faire référence aux peintures de <strong>Mark Rothko</strong> ou de <strong>Barnett Newman</strong>. Les œuvres de l'artiste, le plus souvent composées d'aplats colorés et de bandes ou lignes vibratoires, trouvent de fait des échos formels convaincants auprès de ces deux figures majeures de l'histoire de l'art américain.</div><div style='margin-bottom: 12px;'>Pour autant, il semble que son œuvre aurait à gagner à se défaire au moins temporairement de cette possible généalogie. D'abord parce que la question de l'abstraction n'est sans doute pas de celles qui comptent vraiment pour <strong>Laure Tiberghien</strong>. Sans pour autant vouloir renouer avec un quelconque désir de représentation, elle signale que les enjeux sont ailleurs.</div><div style='margin-bottom: 12px;'>L'artiste insiste sur les gestes qui président à ses images. Si elle évoque volontiers la dimension physique, voire chorégraphique du travail en laboratoire – « ce qui donne cet aspect vaporeux à l'image », explique-t-elle, « c'est le fait que je sois toujours en train de bouger » – elle souligne aussi l'incidence forte du type de support sur le rendu (sa brillance ou sa matité, son chatoiement), et la part de hasard inhérente au processus qu'elle aime guetter et amplifier.</div><div style='margin-bottom: 12px;'>Le papier photographique n'est pas seulement pour <strong>Laure Tiberghien</strong> le lieu où la lumière agit, mais aussi celui où se matérialise le contact de l'image avec le monde : l'air qui l'oxyde est aussi celui que nous respirons, et nous partageons cet invisible commun.</div><div style='margin-bottom: 12px;'>C'est aussi une logique ready-made qui guide <strong>Laure Tiberghien</strong> lorsqu'elle récupère d'anciens papiers citrates qu'elle laisse progressivement brunir à la lumière. Ces petits rectangles de feuille sensible, en apparence modestes, sont parmi ses pièces les plus directes et les plus explicites.</div><div style='margin-bottom: 12px;'>Ils tracent une autre voie que celle des références d'artistes peintres ou photographes, qui est celle du travail de la lumière, de sa traduction dans la matière photochimique soumise à l'écoulement du temps – notion considérée comme décisive par l'artiste. Les images de <strong>Laure Tiberghien</strong>, de ce point de vue, sont des matrices temporelles. Elles génèrent des zones colorées plus ou moins intenses résultant d'une certaine durée, des sorts de « couleurs-temps ».</div><div style='margin-bottom: 12px;'>Fruit du hasard mais aussi des collectes de l'artiste, matière changeante soumise à variations, résultat conjoint d'un support, d'un geste et d'une action lumineuse, ce que donne à voir l'œuvre n'est autre que la consistance même du temps.</div><div style='margin-top: 12px; font-style: italic;'>— Nathalie Delbard</div>
+
+----
+
+Website: https://www.lauretiberghien.com/
+
+----
+
+Instagram: https://www.instagram.com/lauretiberghien/
+
+----
+
+Uuid: mly6zjqvotlg2owl

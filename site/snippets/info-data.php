@@ -1,0 +1,100 @@
+<?php
+// Build infoData from Kirby subpages (info/apropos, info/partenaires, info/presse)
+// This snippet is included in header.php so window.infoData is available on all pages.
+$infoPage = $kirby->page('info');
+$partenairesPage = $kirby->page('info/partenaires');
+$aproposPage = $kirby->page('info/apropos');
+$pressePage = $kirby->page('info/presse');
+$newsletterAction = $infoPage ? $infoPage->newsletterAction()->or('') : '';
+
+$infoData = [];
+
+if ($aproposPage) {
+    $aproposTitle = $aproposPage->title()->or('À PROPOS')->value();
+    $aproposContent = '';
+    if ($aproposPage->cover()->isNotEmpty()) {
+        $aproposContent .= "<img src=\"{$site->url()}/media/img/{$aproposPage->cover()->value()}\" style=\"width:100%; border-radius: 20px; margin-top: 20px; margin-bottom:20px;\">";
+    }
+    $lines = $aproposPage->text()->split('|');
+    foreach ($lines as $line) {
+        $aproposContent .= "<p style=\"font-size: 1.2rem; line-height: 1.7; text-align: justify; hyphens: auto;\">" . html($line) . "</p>";
+    }
+    $infoData['apropos'] = ['title' => $aproposTitle, 'content' => $aproposContent];
+}
+
+if ($partenairesPage) {
+    $partenairesContent = "<div style=\"display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 30px;\">";
+    foreach ($partenairesPage->children() as $p) {
+        if ($p->logo()->isNotEmpty()) {
+            $logoFile = html($p->logo()->value());
+            $partenairesContent .= "<div style=\"display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;\">";
+            $partenairesContent .= "<img src=\"{$site->url()}/media/img/{$logoFile}\" alt=\"Partenaire\" style=\"max-width: 100%; max-height: 80px; object-fit: contain;\">";
+            $partenairesContent .= "</div>";
+        }
+    }
+    $partenairesContent .= "</div>";
+    $infoData['partenaires'] = ['title' => 'PARTENAIRES', 'content' => $partenairesContent];
+}
+
+if ($pressePage) {
+    $presseArticles = $pressePage->children()->map(function ($a) {
+    $dateParts = explode('/', $a->date()->or('01/01/1970'));
+    $timestamp = mktime(0, 0, 0, (int)$dateParts[1], (int)$dateParts[0], (int)$dateParts[2]);
+    return ['article' => $a, 'timestamp' => $timestamp];
+})->sortBy('timestamp', 'desc')->pluck('article');
+
+$presseContent = "<div class=\"presse-container\" style=\"display: flex; flex-direction: column; gap: 40px;\">";
+foreach ($presseArticles as $a) {
+        if ($a->title()->isNotEmpty()) {
+            $presseContent .= "<div class=\"presse-item\" style=\"display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;\">";
+            if ($a->cover()->isNotEmpty()) {
+                $presseContent .= "<img src=\"{$site->url()}/media/img/{$a->cover()->value()}\" style=\"width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;\">";
+            }
+            $presseContent .= "<div style=\"flex: 1;\">";
+            $presseContent .= "<h3 style=\"font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;\">" . esc($a->title()) . "</h3>";
+            $presseContent .= "<small style=\"color: #666;\">" . esc($a->publication()) . "</small>";
+            if ($a->description()->isNotEmpty()) {
+                $presseContent .= "<p style=\"margin-top: 12px; font-size: .95rem; line-height: 1.7; text-align: justify; hyphens: auto;\">" . esc($a->description()) . "</p>";
+            }
+            if ($a->linkUrl()->isNotEmpty()) {
+                $linkText = $a->linkText()->isNotEmpty() ? esc($a->linkText()) : esc($a->linkUrl());
+                $presseContent .= "<a href=\"" . esc($a->linkUrl()) . "\" target=\"_blank\" style=\"color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;\">" . $linkText . "</a>";
+            }
+            $presseContent .= "</div></div>";
+        }
+    }
+    $presseContent .= "</div>";
+    $infoData['presse'] = ['title' => 'PRESSE', 'content' => $presseContent];
+}
+
+$newsletterContent = '<form action="' . esc($newsletterAction) . '"
+      method="post"
+      id="mc-embedded-subscribe-form"
+      name="mc-embedded-subscribe-form"
+      target="_blank"
+      style="display:flex; flex-direction:column; gap:15px;">
+
+            <input type="text" name="FNAME" id="mce-FNAME" placeholder="NAME" style="padding:10px; border:2px solid black; font-family: inherit;">
+
+            <input type="email" name="EMAIL" id="mce-EMAIL" placeholder="EMAIL" required style="padding:10px; border:2px solid black; font-family: inherit;">
+
+            <div style="position: absolute; left: -5000px;" aria-hidden="true">
+                <input type="text" name="b_e83fb1aca63e44cad455f534b_acb9de1311" tabindex="-1" value="">
+            </div>
+
+            <label style="font-size: 12px; display: flex; gap: 10px; align-items: center; cursor: pointer;">
+                <input type="checkbox" name="AGREE" required style="cursor: pointer;">
+                <span>J\'accepte de recevoir votre newsletter</span>
+            </label>
+
+            <button type="submit" name="subscribe" id="mc-embedded-subscribe" style="background:black; color:white; padding:10px; cursor:pointer; border:none; font-weight:bold;">S\'ABONNER</button>
+
+            <div id="newsletter-message" style="margin-top: 10px; font-size: 14px; font-weight: bold; display: none; color: black;">
+                Merci ! Vous êtes inscrit.
+            </div>
+        </form>';
+$infoData['newsletter'] = ['title' => 'NEWSLETTER', 'content' => $newsletterContent];
+?>
+<script>
+window.infoData = <?= json_encode($infoData, JSON_UNESCAPED_UNICODE) ?>;
+</script>

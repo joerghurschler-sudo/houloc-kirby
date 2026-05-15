@@ -1,0 +1,40 @@
+title: Exposition
+preset: custom
+files:
+  type: files
+  label: Images
+  help: Upload images here for this exposition.
+fields:
+  title:
+    label: Title
+    type: text
+  slug:
+    label: Slug
+    type: text
+    readonly: true
+  info:
+    label: Info (date/event line)
+    type: text
+  eventdate:
+    label: Event Date (ISO - for sorting)
+    type: text
+    width: 1/3
+  description:
+    label: Description (HTML - Artists/Commissaires)
+    type: textarea
+  text:
+    label: Text (long description, HTML allowed)
+    type: textarea
+  flyer:
+    label: Flyer Image
+    type: text
+  gallery:
+    label: Gallery Images
+    type: structure
+    fields:
+      src:
+        label: Image Filename
+        type: text
+      caption:
+        label: Caption
+        type: text

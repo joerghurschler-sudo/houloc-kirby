@@ -1,0 +1,43 @@
+Title: Joerg Hurschler
+
+----
+
+Gallery:
+
+-
+  image:
+    - Joerg-Hurschler-1.jpg
+  caption:
+-
+
+  image:
+    - Joerg-Hurschler-5.jpg
+  caption: Entités numérique - Variante x0.01z, 2022
+-
+  image:
+    - Joerg-Hurschler_Schwarm.avif
+  caption: Schwarm, 2023
+-
+  image:
+    - Joerg-Hurschler_State-Zero.avif
+  caption: The aesthetics of state zero - Body 0.1, 2025
+-
+  image:
+    - Joerg-Hurschler-Deadworld-Protocol-still.avif
+  caption: Deadworld Protocol, 2025
+
+----
+
+Bio: <div style='margin-bottom: 12px;'><strong>Joerg Hurschler</strong> est un artiste visuel travaillant dans les nouveaux médias, mêlant cinéma, animation et esthétique du jeu vidéo pour explorer comment les systèmes de pouvoir façonnent l'espace, la perception, l'identité et la vie quotidienne.</div><div style='margin-bottom: 12px;'>Il est titulaire d'un Master of Arts en cinéma de la <strong>Haute École d'art et de design de Lucerne</strong> (Suis se) et de l'<strong>Université Hongik</strong> à Séoul, en Corée du Sud.</div>
+
+----
+
+Website: https://www.joerghurschler.com
+
+----
+
+Instagram: https://www.instagram.com/joergoninsta
+
+----
+
+Uuid: ondpv5mrackl5nl4

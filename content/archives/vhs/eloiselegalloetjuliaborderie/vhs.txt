@@ -1,0 +1,27 @@
+Title: ELOÏSE LE GALLO ET JULIA BORDERIE
+----
+Eventdate: 2020-09-25
+----
+Slug: eloiselegalloetjuliaborderie
+----
+Info: 25 septembre 2020
+----
+Description:
+----
+Text: <div style='margin-bottom: 12px;'>Depuis 2016, <strong>Julia Borderie & Eloïse Le Gallo</strong>, artistes françaises nées en 1989, mettent au centre de leur démarche la rencontre, en ancrant leur processus créatif dans une approche documentaire poétique. Les formes surgissent de l'interaction avec les personnes rencontrées dans des contextes spécifiques.</div><div style='margin-bottom: 12px;'>Le sens se construit dans la plasticité des créations comme une mémoire sensible des rencontres humaines. Ce projet de recherche prend diverses formes (expositions, films, performances, antenne radio), incluant de multiples collaborations.</div><div style='margin-bottom: 12px;'>Dans leurs films, différentes échelles, strates du paysages et nature d'images se mêlent. La géologie observée et transformée communique avec ceux qui l'habitent. Comme une épopée cyclique sans début ni fin, <i>Sources</i> suit les pérégrinations de gourdes en céramiques dans les paysages ardéchois, signes du trajet de l’eau des sommets jusqu'aux vallées. Les bassins versants sont ainsi auscultés suivant les lignes de l’eau et des routes, au fil des saisons et des rencontres.</div><div>Ces façons de faire qui soulèvent des questions de collaboration, d'altérité, d'interaction et de symbiose entreront en dialogue avec le travail photographique et les questionnements de <strong>Pascale Gadon Gonzalez</strong> s'articulant autour des modes d'organisation du vivant.</div>
+----
+Flyer: img/vhs-eloiselegalloetjuliaborderie-07.jpg
+----
+Gallery:
+- src: img/vhs-eloiselegalloetjuliaborderie-02.jpg
+  caption:
+- src: img/vhs-eloiselegalloetjuliaborderie-03.jpg
+  caption:
+- src: img/vhs-eloiselegalloetjuliaborderie-04.jpg
+  caption:
+- src: img/vhs-eloiselegalloetjuliaborderie-05.jpg
+  caption:
+- src: img/vhs-eloiselegalloetjuliaborderie-06.jpg
+  caption:
+- src: img/vhs-eloiselegalloetjuliaborderie-01.jpg
+  caption:

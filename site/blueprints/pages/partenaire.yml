@@ -1,0 +1,14 @@
+title: Partenaire
+preset: custom
+fields:
+  title:
+    label: Name
+    type: text
+  logo:
+    label: Logo
+    type: files
+    max: 1
+    query: page.images
+  link:
+    label: Website URL
+    type: url

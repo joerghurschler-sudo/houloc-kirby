@@ -1,0 +1,131 @@
+<?php snippet('header') ?>
+<div class="page-wrapper">
+    <header id="box-top" class="shape">
+        <h1>Le<br>Houloc</h1>
+        <p class="subtitle"><?= $site->description() ?></p>
+    </header>
+
+    <?php if ($page->eventTitle()->isNotEmpty() && $page->showEventBox()->toBool()): ?>
+    <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
+        <h3 class="uppercase-label"><?= $page->eventLabel()->or('Prochainement') ?></h3>
+        <h2 itemprop="name"><?= $page->eventTitle() ?></h2>
+        <p><time itemprop="startDate" datetime="<?= $page->eventDate() ?>"><?= $page->eventDate()->toDate('d F Y') ?></time></p>
+        <div class="morph-container">
+            <span class="morph-text"><span>p</span><span>l</span><span>u</span><span>s</span><span>&nbsp;</span><span>d</span><span>'</span><span>i</span><span>n</span><span>f</span><span>o</span><span>r</span><span>m</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span><span>s</span></span>
+        </div>
+        <meta itemprop="location" content="Le Houloc, 18 Rue Jules Ferry, 93120 La Courneuve">
+        <meta itemprop="organizer" content="Le Houloc">
+    </article>
+    <?php endif ?>
+
+    <section id="box-mid" class="shape">
+        <nav>
+            <ul>
+                <li><a href="<?= $site->url() ?>/artistes">Artistes</a></li>
+                <li><a href="<?= $site->url() ?>/archives">Archives</a></li>
+                <li><a href="<?= $site->url() ?>/info">Infos</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <footer id="box-bottom" class="shape">
+        <div class="footer-info">
+            <div class="google-maps">
+                <a href="https://maps.app.goo.gl/RqLSPvRZpQ97soY88" target="_blank" aria-label="Google-maps">
+                    <img src="<?= $site->url() ?>/media/img/map-icon.svg" alt="Map">
+                </a>
+                <p>Le Houloc<br>18 Rue Jules Ferry<br>93120 La Courneuve</p>
+            </div>
+            <div class="mail">
+                <a href="mailto:le.houloc@gmail.com" aria-label="Mail">
+                    <img src="<?= $site->url() ?>/media/img/mail-icon.svg" alt="Mail">
+                </a>
+                <a href="mailto:le.houloc@gmail.com">le.houloc@gmail.com</a>
+            </div>
+        </div>
+        <div class="icon-list">
+            <a href="https://maps.app.goo.gl/RqLSPvRZpQ97soY88" target="_blank"><img src="<?= $site->url() ?>/media/img/map-icon.svg" alt="Map"></a>
+            <a href="https://www.instagram.com/le.houloc/" target="_blank"><img src="<?= $site->url() ?>/media/img/instagram-icon.svg" alt="Instagram"></a>
+            <a href="https://www.facebook.com/LeHouloc/" target="_blank"><img src="<?= $site->url() ?>/media/img/facebook-icon.svg" alt="Facebook"></a>
+            <a href="mailto:le.houloc@gmail.com"><img src="<?= $site->url() ?>/media/img/mail-icon.svg" alt="Mail"></a>
+        </div>
+    </footer>
+
+    <div id="green-dots">
+        <div class="socials">
+            <a href="https://www.instagram.com/le.houloc/" target="_blank" aria-label="Instagram">
+                <img src="<?= $site->url() ?>/media/img/instagram-icon.svg" alt="Instagram" style="width: 40px; height: 40px;">
+            </a>
+            <a href="https://www.facebook.com/LeHouloc/" target="_blank" aria-label="Facebook">
+                <img src="<?= $site->url() ?>/media/img/facebook-icon.svg" alt="Facebook" style="width: 40px; height: 40px;">
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="event-overlay">
+    <div class="artist-close-button">×</div>
+    <div class="overlay-content">
+        <div id="event-inner-content">
+        </div>
+    </div>
+</div>
+
+<?php
+// Determine correct image URL: prefer AVIF in media/img/, fallback to Kirby URL
+$eventImgUrl = '';
+$eventImgFile = $page->eventImage()->toFiles()->first();
+if ($eventImgFile) {
+    $base = pathinfo($eventImgFile->filename(), PATHINFO_FILENAME);
+    $avifFull = $kirby->roots()->index() . '/media/img/' . $base . '.avif';
+    if (file_exists($avifFull)) {
+        $eventImgUrl = rtrim($site->url(), '/') . '/media/img/' . $base . '.avif';
+    } else {
+        $eventImgUrl = $eventImgFile->url();
+    }
+}
+$eventJsonLd = '';
+if ($page->eventTitle()->isNotEmpty() && $page->showEventBox()->toBool()) {
+    $eventDate = $page->eventDate()->isNotEmpty() ? date('c', $page->eventDate()->toDate()) : date('c');
+    $eventJsonLd = json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'Event',
+        'name' => $page->eventTitle()->value(),
+        'description' => $page->eventText()->value() ?: 'Événement au Houloc',
+        'startDate' => $eventDate,
+        'endDate' => $eventDate,
+        'location' => [
+            '@type' => 'Place',
+            'name' => $page->eventLieu()->or('Le Houloc')->value(),
+            'address' => [
+                '@type' => 'PostalAddress',
+                'streetAddress' => '18 Rue Jules Ferry',
+                'addressLocality' => 'La Courneuve',
+                'postalCode' => '93120',
+                'addressCountry' => 'FR'
+            ]
+        ],
+        'organizer' => [
+            '@type' => 'Organization',
+            'name' => 'Le Houloc',
+            'url' => $site->url()
+        ],
+        'image' => $eventImgUrl ?: null
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+}
+?>
+
+<?= $eventJsonLd ? '<script type="application/ld+json">' . $eventJsonLd . '</script>' : '' ?>
+<script>
+window.kirbyEventData = {
+    title: "<?= addslashes($page->eventTitle()) ?>",
+    lieu: "<?= addslashes($page->eventLieu()->or('Le Houloc, La Courneuve')) ?>",
+    date: "<?= addslashes($page->eventDate()->toDate('d F Y')) ?>",
+    vernissage: "<?= addslashes($page->eventVernissage()) ?>",
+    image: "<?= addslashes($eventImgUrl) ?>",
+    text: "<?= addslashes($page->eventText()) ?>"
+};
+</script>
+<script src="<?= $site->url() ?>/media/script.js?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/script.js') ?>"></script>
+</body>
+</html>

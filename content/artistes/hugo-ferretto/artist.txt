@@ -1,0 +1,38 @@
+Title: Hugo Ferretto
+
+----
+
+Gallery:
+
+-
+  image:
+    - Hugo_Ferretto_1.jpg
+  caption:
+-
+  image:
+    - Hugo_Ferretto_2.JPG
+  caption:
+-
+  image:
+    - Hugo_Ferretto_3.jpg
+  caption:
+-
+  image:
+    - Hugo_Ferretto_4.jpg
+  caption:
+-
+  image:
+    - Hugo_Ferretto_5.jpg
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>En avançant dans ma recherche certaines questions reviennent constamment. La construction de la peinture place le regardeur. La construction perspective de la <strong>Renaissance</strong> le fait advenir comme unique sujet. Qu'en est-il s'il n'y a plus de représentation ? Si la peinture est abstraite ? Où se place le sujet de la peinture abstraite autant dans l'espace réel que sur la toile ?</div><div style='margin-bottom: 12px;'>Devant chaque tableau s'opère un jeu à trois variantes : ce qui est peint, sa position dans l'espace, la place que cela donne au regardeur. Pour faciliter la sensation de projection, j'ai d'abord peint des débuts d'espaces (sols, murs, plans), devenus ensuite des pans colorés et des formes géométriques, jusqu'au lieu coloré absolu : le <strong>monochrome</strong>.</div><div style='margin-bottom: 12px;'>La condition de regard m'intéresse plus que le sujet. Je fais dialoguer un monochrome, agissant comme point focal, et un schéma numérique qui paraphrase la situation de la peinture à une autre échelle. Qu'y a-t-il entre ces deux propositions ? Quel type d'espace ? Je peins des monochromes en pensant autant à <strong>De Chirico</strong> et à <strong>Bacon</strong> qu'à <strong>Malevitch</strong>.</div><div style='margin-bottom: 12px;'>L'importance réside dans la communication entre l'objet tableau et l'image. C'est pourquoi j'ai quitté le châssis pour peindre sur <strong>bois</strong>, permettant des arêtes plus nettes. Je laisse les tranches nues pour favoriser le jaillissement de la surface. Dernièrement, je m'attache à l'idée de <i>reflet</i> ou de <i>lumière</i>, venant troubler la nature du tableau, entre surface et profondeur.</div>
+
+----
+
+Instagram: https://www.instagram.com/hugo_ferretto/
+
+----
+
+Uuid: jovivpovu91ozxqf

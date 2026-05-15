@@ -1,0 +1,42 @@
+Title: Célia Coëtte
+
+----
+
+Gallery:
+
+-
+  image:
+    - Celia-Coette_Les Parques-2022.JPG
+  caption: Les Parques, 2022, installation murale, Thundercage - © Romain Vicari
+-
+  image:
+    - Celia-Coette_Dévoration-2022.jpg
+  caption: Dévoration, 2022, Performance avec biscuits de céramique - performance, 47 Résidence
+-
+  image:
+    - Celia-Coette_Our-Remaining-body-rate-2025.jpg
+  caption: Our Remaining body rate, 2025, Installation, Fondation Fiminco, © Manuel Abella
+-
+  image:
+    - Celia-Coette_Ce-que-nos-corps-ont-en-commun.jpg
+  caption: Ce que nos corps ont en commun (Une nuit sur ton épaule), Céramique, © Célia Coëtte
+-
+  image:
+    - Celia-Coette_Le-Vestiaire_2025.jpg
+  caption: Le Vestiaire, 2025, Fondation Fiminco © Célia Coëtte
+
+----
+
+Bio: <div style='margin-bottom: 12px;'><strong>Célia Coëtte</strong>, née en 1988 en région parisienne, est artiste plasticienne, diplômé des <strong>Beaux-Arts de Paris</strong> en 2016 avec les félicitations du jury. Dans une pratique pluridisciplinaire, tournée principalement vers la sculpture-installation et la performance, son travail évoque des rituels vernaculaires tels que la danse, la fête et le carnaval, tout en abordant en creux la surconsommation et l'épuisement des corps.</div><div style='margin-bottom: 12px;'>Elle a participé au <strong>63ème salon de Montrouge</strong> (2018) et a exposé dans des institutions comme la <strong>Maison des arts de Malakoff</strong> ou le <strong>Parc Saint Léger</strong>, ainsi que dans les galeries <strong>Laure Roynette</strong>, <strong>Isabelle Gounod</strong>, <strong>PCP</strong> ou <strong>Michel Journiac</strong>.</div><div style='margin-bottom: 12px;'>Elle a effectué des résidences à la <strong>Maison Artagon</strong> (2023), à la <strong>Fondation Fiminco</strong> (2025) et au <strong>centre Tignous</strong> (2026). Elle expose également au sein d'artist-run-spaces tels que <strong>DOC!</strong>, <strong>Zone Sensible</strong> ou <strong>le Houloc</strong>, et collabore avec des collectifs comme <strong>Ygrève</strong> ou <strong>Thundercage</strong>.</div><div style='margin-bottom: 12px;'>Depuis 2023, elle écrit et interprète des performances où elle explore les sujets de l'altérité, de l'empathie et du dépassement de soi, enrichis par sa formation en danse contemporaine.</div>
+
+----
+
+Website: https://celiacoette.com/
+
+----
+
+Instagram: https://www.instagram.com/celiacolette/
+
+----
+
+Uuid: r1wwo0v8j002piks

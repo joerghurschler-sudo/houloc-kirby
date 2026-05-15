@@ -1,0 +1,34 @@
+title: Artist
+preset: page
+
+fields:
+  title:
+    label: Name
+    type: text
+
+  bio:
+    label: Biography
+    type: textarea
+
+  website:
+    label: Website URL
+    type: url
+
+  instagram:
+    label: Instagram URL
+    type: url
+
+  gallery:
+    label: Gallery
+    type: structure
+
+    fields:
+      image:
+        label: Image
+        type: files
+        multiple: false
+        query: page.images
+
+      caption:
+        label: Caption
+        type: text

@@ -1,0 +1,14 @@
+Title: Simple Test
+Slug: simple
+Info: Simple info
+Description: Simple description
+
+----
+
+Text: Simple text
+
+----
+
+Flyer: simple.jpg
+
+----

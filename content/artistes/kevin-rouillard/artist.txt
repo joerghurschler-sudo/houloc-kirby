@@ -1,0 +1,34 @@
+Title: Kevin Rouillard
+
+----
+
+Gallery:
+
+-
+  image:
+    - Kevin-Rouillard_1.avif
+  caption:
+-
+  image:
+    - Kevin-Rouillard_2.avif
+  caption:
+-
+  image:
+    - Kevin-Rouillard_3.avif
+  caption:
+-
+  image:
+    - Kevin-Rouillard_4.avif
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'><strong>Kevin Rouillard</strong> crée des installations et des sculptures murales à partir de bidons qu'il aplatit en les martelant, ou de plaques en métal soudées ensemble. Imposantes et austères, ses pièces s'appuient sur la logique du recyclage : il récupère des matériaux destinés à être transformés – bidons, plaques métalliques – pour les classer, les organiser, les soumettre à un procédé qui les amenuise et les soustrait à la circulation des biens.</div><div style='margin-bottom: 12px;'>Ce geste de soustraction nous invite à une pause dans la logique de consommation.</div><div style='margin-bottom: 12px;'>Son choix de matériaux se fait sans hiérarchie : aucune pièce n'est privilégiée par rapport à une autre, toutes deviennent égales et neutres, purifiées de leur contexte. Même les traces accidentelles – fragments de logo ou bouts d'étiquette – perdent leur signification. En dehors de toute narrativité, ses pièces créent une zone de contemplation pure.</div><div style='margin-bottom: 12px;'>Cette vision résulte d'une indifférence pour l'objet en tant qu'objet. L'œuvre de <strong>Kevin</strong> résiste à toute catégorisation : ready-made, sculpture, peinture minimaliste ou Color Field ? Elle entre dans un interstice terminologique pour inventer une nouvelle identité : « tôle, choc ».</div><div>Les traces de geste – enfoncements, blessures, cicatrices de soudure – communiquent à ses œuvres un aspect humain, une fragilité qui atténue leur aspect guerrier. L'œuvre devient un xylophone silencieux, une symphonie qui s'écoule dans l'espace.</div>
+
+----
+
+Instagram: https://www.instagram.com/kevinrouillard/
+
+----
+
+Uuid: crgcw0eqnzkitppm

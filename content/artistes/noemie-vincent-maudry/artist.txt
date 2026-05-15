@@ -1,0 +1,27 @@
+Title: Noémie Vincent Maudry
+
+----
+
+Gallery:
+
+-
+  image:
+    - Noemie-Vincent-Maudry_1.avif
+  caption:
+-
+  image:
+    - Noemie-Vincent-Maudry_2.avif
+  caption:
+-
+  image:
+    - Noemie-Vincent-Maudry_3.avif
+  caption:
+
+----
+Bio: <div style='margin-bottom: 12px;'><strong>Noémie Vincent Maudry</strong>, artiste designeuse, née en 2001 en Bourgogne, est diplômée des <strong>Beaux-Arts du Mans</strong> en Design et Territoire en 2024 autour d'un travail sur des relations sensibles entre les êtres humains et leur environnement, notamment à travers l'attention portée aux plantes adventices, souvent réduites au statut de «mauvaises herbes».</div><div style='margin-bottom: 12px;'>Ces végétaux, présents dans les interstices de nos quotidiens, questionnent les frontières entre wanted et unwanted, contrôle et abandon, nature et culture, en mettant en lumière leur résilience et leur capacité à s'adapter dans des environnements contraints.</div><div style='margin-bottom: 12px;'>Par des installations, des interventions et des créations in situ, elle propose une approche sensorielle du paysage, cherchant à renouer avec une attention lente et profonde au vivant.</div>
+
+----
+Instagram: https://www.instagram.com/noemie.eon.vm/
+
+----
+Uuid:

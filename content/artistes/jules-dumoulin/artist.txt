@@ -1,0 +1,38 @@
+Title: Jules Dumoulin
+
+----
+
+Gallery:
+
+-
+  image:
+    - Jules-Dumoulin_1.avif
+  caption:
+-
+  image:
+    - Jules-Dumoulin_2.avif
+  caption:
+-
+  image:
+    - Jules-Dumoulin_3.avif
+  caption:
+-
+  image:
+    - Jules-Dumoulin_4.avif
+  caption:
+-
+  image:
+    - Jules-Dumoulin_5.avif
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>Diplômé de la <strong>Villa Arson</strong> en 2018, ma pratique se déploie dans le champ de la sculpture et de l'installation, particulièrement dans l'usage des techniques de <strong>moulage</strong>.</div><div style='margin-bottom: 12px;'>À la suite d'un grave accident de la route en 2015, j'ai ressenti le besoin, pour me ré-éduquer et pour me vider la tête, de marcher. J'ai arpenté de long en large la ville de Nice et toutes celles que je visitais. Lors de ces dérivées, mon attention s'arrêtait exclusivement sur des parties de véhicules cassés, des bribes déformées d'objets mécaniques. Ces objets me trouvaient, en quelque sorte. Ces fragments, je les ai accumulés, et, dans l'idée de les « rendre œuvre », je les ai soclés : je leur ai construit pour eux des supports de métal.</div><div style='margin-bottom: 12px;'>La <strong>Villa Arson</strong> terminée, j'ai rapporté à Paris uniquement la partie « objet trouvé » qui composait mes sculptures. J'ai commencé à les mouler puis à les reproduire en <strong>cire</strong> que je teignait de pigments et de pastels fondus.</div><div style='margin-bottom: 12px;'>La <strong>cire</strong> m'a laissée, d'une part, une forme de « droit à l'erreur » — je pouvais refondre ce qui ne me convenait pas, travailler ma technique de <strong>moulage</strong>, et l'affiner vers un geste plus simple centré sur la couleur, dans une démarche picturale. La <strong>sérialisation</strong> s'est établie comme un élément central de ma pratique. Je produis un minimum de formes nouvelles, je re-moule ainsi plutôt mes sculptures et j'en scanne certaines pour les imprimer en <strong>3D</strong> et jouer avec leur échelle, leurs matériaux.</div><div style='margin-bottom: 12px;'>Ainsi, mon travail s'est progressivement constitué autour des notions de <strong>sobriété</strong> et de <strong>réemploi</strong> empruntées à la pensée écologique, visant à tendre vers une remise en circulation perpétuelle des objets que je crée. Je trouve intéressant par ce protocole de fragiliser la valeur d'unicité de l'œuvre d'art ainsi que celle du geste artistique à l'heure où la notion de <strong>productivité</strong> est sérieusement remise en question.</div>
+
+----
+
+Instagram: https://www.instagram.com/julesdumoulin/
+
+----
+
+Uuid: aqwztwb1kh3raa8a

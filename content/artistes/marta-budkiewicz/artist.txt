@@ -1,0 +1,34 @@
+Title: Marta Budkiewicz
+
+----
+
+Gallery:
+
+-
+  image:
+    - Marta-Budkiewicz_Pattern_dessinausol.avif
+  caption: Pattern, dessin au sol, craie blanche, vue exposition Intervalles, Angle Art Contemporain, Saint-Paul Trois Châteaux
+-
+  image:
+    - Marta-Budkiewicz_Oracles-predictions.JPG
+  caption: Oracles et prédictions n°8, 2025, vue de l'exposition Nymphs just wannahave fun, Le Houloc 2025
+-
+  image:
+    - Marta-Budkiewicz_dessin_serieminiscences.jpg
+  caption: Dessin série Reminiscences, 100x73cm
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>Diplômée des <strong>Beaux-Arts de Paris</strong>, dans l'atelier de <strong>Giuseppe Penone</strong>, mon travail de plasticienne s'ancre souvent dans des souvenirs personnels. J'y explore les traces infimes, les bruits à la lisière du silence, afin d'interroger le rapport au temps et à la mémoire.</div><div style='margin-bottom: 12px;'>Issue d'une formation musicale approfondie en piano, j'intègre dans ma pratique des médiums variés tels que le dessin, la vidéo, le son et l'installation. J'y tisse des liens entre ces différentes approches et les façons d'appréhender ce qui est observé.</div><div style='margin-bottom: 12px;'>Mon travail cherche également à suspendre et à revenir vers ce qui a été, ce qui ne peut être saisi que par fragments dispersés : les perceptions sensibles, les souvenirs, ces instants fragiles et fugaces qui laissent des empreintes, faisant dialoguer réalité, mémoire et expérience vécue.</div>
+
+----
+
+Website: https://www.martabudkiewicz.com/
+
+----
+
+Instagram: https://www.instagram.com/marta.budkiewicz/
+
+----
+
+Uuid: skhyvlmgkjhpwweb

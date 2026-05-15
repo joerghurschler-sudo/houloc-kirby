@@ -1,0 +1,14 @@
+Title: CLOUD
+----
+Eventdate: 2023-06-02
+----
+Slug: cloud
+----
+Info: Exposition du 2 au 6 juin 2023
+----
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Capsule collectif</span></div>
+----
+Text: Pour cette exposition, Capsule Collectif propose Cloud, une installation pensée en environnement. Composée de plusieurs modules et de vidéoprojections, elle sera un écosystème dont chaque partie sera interdépendante. Une structure centrale abritera les différentes pièces sculpturales, écrans et autres dispositifs, comme les éléments vivants de ce paysage. Dans l'espace de l'installation, les murs deviendront un panorama. Des images projetées sur l'entièreté des murs transformeront l'espace clos en un monde ouvert. Cloud suggère l'état à venir de notre planète, en adoptant un point de vue décentré qui veut aller au-delà du monde humain. Le vivant se mélange aux matériaux industriels et techniques. Les œuvres du collectif sont les formes de ce monde post-humain. Des objets qui se sont développés sans fonctions, et qui malgré tout s'évertuent à diffuser de faibles signaux lumineux et sonores, comme des échos lointains. Cloud cherche l'arborescence d'une évolution future et les chemins inconnus que prendra le vivant.
+----
+Flyer: img/expo-cloud-01.jpg
+----

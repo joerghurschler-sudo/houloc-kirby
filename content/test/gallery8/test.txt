@@ -1,0 +1,5 @@
+Title: Gallery Test 8
+----
+gallery:
+  - src: img/test1.jpg
+    caption: Caption 1

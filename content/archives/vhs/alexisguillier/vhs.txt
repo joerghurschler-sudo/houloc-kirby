@@ -1,0 +1,27 @@
+Title: ALEXIS GUILLIER
+----
+Eventdate: 2024-10-04
+----
+Slug: alexisguillier
+----
+Info: 4 octobre 2024
+----
+Description:
+----
+Text: <div style='margin-bottom: 12px;'>Le film porte sur l'incendie de la discothèque le Purgatoire à Beyrouth en 1968 lors du tournage du film <i>Nous sommes tous des fedayin</i>.</div><div style='margin-bottom: 12px;'><strong>Purgatoire (Le cinéma qui tue)</strong>, 61:45.<br>Alexis Guillier, 2023.<br>Production : Forecast.<br>Avec Samir Abou Saïd, Hussein Al Sayyed, Samir Chamas, Sami Ghosn, Mirvat Kousa, Christiane Mallouk, Salah Tizani.<br>Caméra et son : Fady El Nachme<br>Montage : Théo Carrere<br>Bande originale et mixage son : Voiski.</div><div style='margin-bottom: 12px;'>Alexis Guillier se consacre à des films, installations, performances et textes qui sont des montages narratifs, nés d'investigations dans l'histoire collective et les histoires individuelles. L'entraînant de la falsification à la déformation et la disparition des œuvres, d'un accident de tournage aux vaisseaux fantômes, ou à gravir les contours de la géante Notre-Dame de France, ses formes mêlent des documents et objets très divers, qui coexistent dans l'histoire culturelle mais ne s'y associent que rarement.</div><div style='margin-bottom: 12px;'>Ses sujets d'investigation lui font observer la circulation des images et des productions culturelles, la formation des imaginaires et les conditions d'existence de la fiction, les interactions entre les actions personnelles et les Histoires souvent nationales, sous un angle tant esthétique qu'anthropologique. Attachée à l'indétermination des objets investis, la transmission de ces récits s'interroge elle-même, restant toujours sur une ligne incertaine, entre subjectivité détachée et lyrisme documentaire. Les formes et projets se construisent à travers des analogies et des associations d'idées, et les processus d'enquête et de montage, en collant ensemble des morceaux découpés dans plusieurs histoires ou sources, semblent aussi témoigner d'un rapport existentiel au corps.</div><div style='margin-bottom: 12px;'>Il achève actuellement une thèse qui vise à l'écriture d'une histoire des accidents de tournages ayant causé des morts et des blessures graves, accidents révélateurs des tensions entre production et représentation, entre la réalité matérielle et les puissances des imaginaires.</div><div style='margin-bottom: 4px; text-decoration: underline; font-weight: bold;'>Biographie des invités :</div><div style='margin-bottom: 12px;'><strong>Alexis Guillier</strong> a exposé, présenté des films ou des performances dans des lieux tels que radialsystem, Berlin, la Villa Médicis, image/imatge, le Creux de l'enfer ou le Palais de Tokyo. Lauréat du programme Forecast (2022-2023), il a bénéficié de résidences au Pavillon, à la Box et à l'ESACM. Actuellement professeur à l'École Media Art du Grand Chalon et doctorant du programme de recherche-création RADIAN. Ses projets <i>M for Mondrian</i>, <i>Artless</i>, <i>Twilight Zone</i>, et <i>Neverland</i> ont été publiés.<br><a href='https://alexisguillier.com' target='_blank'>alexisguillier.com</a></div><div style='margin-bottom: 12px;'><strong>Théo Carrere</strong> a suivi un parcours dans l'audiovisuel, avec un BTS en montage, puis une licence à l'Université Paris 8. Il travaille depuis plusieurs années en tant que monteur, participant à divers projets de cinéma et de télévision. En 2015, il co-fonde le DOC, un squat artistique situé dans le XIXe arrondissement de Paris. Au sein de cette structure, il met en place une résidence de post-production qui soutient chaque année une dizaine de projets audiovisuels.<br><a href='https://theocarrere.com/' target='_blank'>theocarrere.com</a></div>
+----
+Flyer: img/vhs-alexisguillier-08.jpg
+----
+Gallery:
+- src: img/vhs-alexisguillier-02.jpg
+  caption:
+- src: img/vhs-alexisguillier-03.jpg
+  caption:
+- src: img/vhs-alexisguillier-04.jpg
+  caption:
+- src: img/vhs-alexisguillier-05.jpg
+  caption:
+- src: img/vhs-alexisguillier-06.jpg
+  caption:
+- src: img/vhs-alexisguillier-07.jpg
+  caption:

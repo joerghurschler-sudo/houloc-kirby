@@ -1,0 +1,14 @@
+Title: S'HABITER
+----
+Eventdate: 2024-09-13
+----
+Slug: shabiter
+----
+Info: Exposition du 13 au 18 septembre 2024
+----
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Sirine Ammar, Guillaume Constantin, Fanny Didelon, Mathilde Geldhof, Agnès Geoffray, Lise Stoufflet, Raphaël Tiberghien, Pauline Toyer & Adalbertkhan Vojta</span></div><div><b>COMMISSARIAT :</b> <span class='archive-artist-name'>Mathilde Geldhof</span></div>
+----
+Text: Un fantôme dans l'imaginaire il est transparent, c'est dans la vraie vie qu'il est invisible. -Martial Pilaud- On dirait qu'on allait la trouver, la faire apparaître. On chercherait dans le décor le plus banal. On découvrirait ses contours et on comprendrait ce qu'elle a à dire. On dirait qu'on pourrait enregistrer son souffle et ses traces. On regarderait sur la surface des murs, sur le bord des meubles et on écouterait les mots ordinaires. On dirait qu'on la fixerait et qu'on en ferait une image. On dirait qu'on la saisirait, qu'on la mettrait sous verre ou en boîte. On imaginerait alors que la forme se montre, qu'elle s'expose, qu'elle vient nous Habiter.
+----
+Flyer: img/expo-s-habiter-flyer.jpg
+----

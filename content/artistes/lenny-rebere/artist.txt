@@ -1,0 +1,42 @@
+Title: Lenny Rébéré
+
+----
+
+Gallery:
+
+-
+  image:
+    - Lenny-Rebere_1.jpg
+  caption:
+-
+  image:
+    - Lenny-Rebere_2.jpg
+  caption:
+-
+  image:
+    - Lenny-Rebere_3.jpg
+  caption:
+-
+  image:
+    - Lenny-Rebere_4.jpg
+  caption:
+-
+  image:
+    - Lenny-Rebere_5.jpg
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>« C'est un rituel auquel <strong>Lenny Rébéré</strong> s'astreint quotidiennement en rentrant de son atelier : il cherche, sélectionne et archive les images qui lui arrivent au gré de ses requêtes, parmi les quelques deux cent millions de clichés publiés chaque jour sur Internet. Ces images décontextualisées, désirées par l'artiste pour les formes qui les composent, viennent ponctuer ses œuvres, s'emmêlant les unes aux autres pour former des paysages brumeux.</div><div style='margin-bottom: 12px;'>Comme lorsqu'on avance au bord d'un chemin sur lequel une lourde fumée s'est s'évanouie, c'est donc en tâtonnant que l'on découvre le travail de <strong>Lenny Rébéré</strong>. Même son évolution chromatique qui semblerait a priori réchauffer ses peintures (l'artiste passant du noir et blanc, au rouge) les maintient plongées dans une atmosphère toujours plus énigmatique, propre aux déambulations nocturnes.</div><div style='margin-bottom: 12px;'>C'est la couleur que les lampadaires de nos villes étalent chaque nuit sur nos chaussées, elle est la chaude lumière qui voile les balades baudelairiennes. Un rouge qui agit aussi en contraste entre une photographie que l'on viendrait révéler, embaumée de l'éclairage sanguin des chambres noires, et une image sans doute jamais couchée sur papier, aujourd'hui égarée dans les abîmes du numérique. »</div><div style='margin-top: 12px; font-style: italic;'>— Extrait du texte <i>Au-delà du visible</i> par Camille Bardin pour l'exposition <i>Infras</i>, 2019, Galerie Isabelle Gounod, Paris.</div>
+
+----
+
+Website: https://www.lennyrebere.com/
+
+----
+
+Instagram: https://www.instagram.com/lennyrebere/
+
+----
+
+Uuid: htn83wa4ftmzrhhb

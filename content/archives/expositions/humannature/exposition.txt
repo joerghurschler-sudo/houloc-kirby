@@ -1,0 +1,14 @@
+Title: HUMAN NATURE
+----
+Eventdate: 2025-04-02
+----
+Slug: humannature
+----
+Info: Exposition collective du 2 au 6 avril 2025
+----
+Description: <div style='margin-bottom: 12px;'><b>COMMISSAIRE :</b> <span class='archive-artist-name'>Cédric Esturillo Cacciarella</span></div><div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Romain Coppin, Cédric Esturillo Cacciarella, Frédéric Houvert, Raphaëlle Sabattié, Marijke Vasey</span></div><div><b>SCÉNOGRAPHIE :</b> <span class='archive-artist-name'>Léa Michel</span></div>
+----
+Text: Human Nature interroge la relation complexe entre le règne végétal et l’humanité avec une approche écopolitique teintée de fantastique. La flore se propage dans l’exposition sous la forme d’une invasion molle et altruiste ; inspirées par une observation attentive de l’histoire de l’art humaine, les plantes occupent la place qu’elles estiment être la leur, en s’assujettissant aux besoins humains, moins comme une coexistence pacifique qu’un acte de domination consenti. Transformées parfois en objets fonctionnels, en peintures fantastiques, les plantes invitent les publics à voir cette invasion végétale au-delà d’une simple cohabitation, comme un état des lieux de notre relation à la flore.
+----
+Flyer: img/Human-nature_1.jpg
+----

@@ -1,0 +1,46 @@
+Title: Laura Rouzet
+
+----
+
+Gallery:
+
+-
+  image:
+    - Laura_Rouzet_1.jpg
+  caption:
+-
+  image:
+    - Laura_Rouzet_2.jpg
+  caption:
+-
+  image:
+    - Laura_Rouzet_3.jpg
+  caption:
+-
+  image:
+    - Laura_Rouzet_4.jpg
+  caption:
+-
+  image:
+    - Laura_Rouzet_5.jpg
+  caption:
+-
+  image:
+    - Laura_Rouzet_6.jpg
+  caption:
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>Sous forme d'anticipation spéculative, <strong>Laura Rouzet</strong> tisse des univers aux frontières poreuses où les environnements humain, végétal, animal, minéral ou artificiel se confondent et se prolongent.</div><div style='margin-bottom: 12px;'>Explorant les vestiges du vivant et ses potentialités d'évolution, son travail plonge dans les zones troubles de la nature et de ses psychés. À l'intersection de la sculpture, de l'installation, et de la danse, sa pratique est marquée par l'expérience du corps, qu'elle perçoit comme un tissu connectif qui nous lie à l'autre.</div><div style='margin-bottom: 12px;'>De la prise d'empreinte au mouvement, le corps et la matière – argile, sève naturelle, grès – s'émancipent dans des espaces liminaires pour devenir autre.</div><div style='margin-bottom: 12px;'>En cette ère d'anxiété environnementale, <strong>Laura Rouzet</strong> interroge la perméabilité des statuts humains et non-humains en imaginant de nouvelles formes d'équilibre dans un futur alternatif, possible ou rêvé.</div>
+
+----
+
+Website: https://www.laurarouzet.com/
+
+----
+
+Instagram: https://www.instagram.com/laurarouzet/
+
+----
+
+Uuid: badgqb5vgqrlr3zz

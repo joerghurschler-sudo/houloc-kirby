@@ -1,0 +1,42 @@
+Title: Lucie Douriaud
+
+----
+
+Gallery:
+
+-
+  image:
+    - Lucie-Douriaud_Quand un océan meurt_2021.jpg
+  caption: Quand un océan meurt, une montagne naît, 2021, moulage, plâtre, plastiques et coquillages broyés, bois brûlé, acier, 150 x 240 x 300 cm, © Salim Santa Lucia
+-
+  image:
+    - Lucie-Douriaud-The next oil_2_2023.jpg
+  caption: The next oil #2, 2023, moulage, pâte de verre, acier, laiton, cuivre, installation aux dimensions variables, © Salim Santa Lucia
+-
+  image:
+    - Lucie-Douriaud-The next oil_2b_2023.jpg
+  caption: The next oil #2, 2023, © Salim Santa Lucia
+-
+  image:
+    - Lucie-Douriaud_Abies Nordmanniana_2024.jpg
+  caption: Abies Nordmanniana #2, 2024, aiguilles d'un sapin de Noël broyées, tubes PVC cristal, fils métalliques, tourillons brûlés, © Salim Santa Lucia
+-
+  image:
+    - Lucie-Douriaud_Nouer le Dur_2024.jpg
+  caption: Nourer le Dur, 2024, feutre et encre sur papier Bristol, tressage aux fils métalliques, bois brûlé, © Mathieu Roquigny
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>« Ne rien extraire ni prélever, faire avec l'existant : telle serait la devise de <strong>Lucie Douriaud</strong>, dont l'économie de production observe une éthique de la sobriété reposant sur la récupération des chutes et déchets, leur pulverisation et réemploi. »</div><div style='margin-bottom: 12px;'>« L'extractivisme sans borne qui ravage les écosystèmes, la production accélérée et massive des déchets débordent donc les préoccupations des années 1970. Habituée dès la primaire à faire des nettoyages de printemps en forêt, l'artiste appartient à cette génération saisie par l'éco-anxiété et la solastalgie, ce sentiment d'impuissante tristesse face à la disparition d'un paysage ou d'une saison.</div><div style='margin-bottom: 12px;'>Témoin de la fuite de carburants dans les océans et de plastiques dans les organismes, <strong>Douriaud</strong> pense certaines sculptures comme de véritables pièges, capables d'incorporer des particules de matière dans la course effrénée qui les propulse de la mine à la décharge, de leur site d'extraction à celui de leur enfouissement. »</div><div style='margin-top: 12px; font-style: italic;'>— Hélène Meisel, Collecter, trier, pulveriser, piéger. La méthode Douriaud, bourse Ekphrasis ADAGP, novembre 2024</div>
+
+----
+
+Website: https://luciedouriaud.fr/
+
+----
+
+Instagram: https://www.instagram.com/lucie.douriaud/
+
+----
+
+Uuid: rnenlgi88a7oucrc

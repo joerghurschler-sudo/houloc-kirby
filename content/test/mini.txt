@@ -1,0 +1,13 @@
+Title: Mini Test
+
+----
+
+Info: Test info
+
+----
+
+gallery:
+  - src: img/test.jpg
+    caption: Test caption
+
+----

@@ -1,0 +1,51 @@
+Title: Audrey Matt Aubert
+
+----
+
+Bio: <div style='margin-bottom: 12px;'>Ma pratique de la peinture s'attache à la présentation d'objets et de paysages magiques composés d'élements hétéroclytes (sphères, fruits, papillons, objets sculpturaux etc.) empruntés à divers corpus, depuis la peinture italienne du XVème siècle jusqu'aux sculptures modernes en passant par les illustrations d'encyclopédies du XVIIIème siècle.</div><div style='margin-bottom: 12px;'>Ce processus de citation s'élabore à partir de reproductions d'oeuvres glanées sur internet ou collectées sous forme de cartes postales mais aussi plus rarement à partir d'un travail d'observation d'objets existants. Les hybridations de sources iconographiques hétéroclites me permettent de créer des espaces magiques et d'engager une réflexion sur le rêve et les possibilités de la surface picturale.</div><div style='margin-bottom: 12px;'>Le plus souvent plongées sur fond de ciel nocturne ou d'une mer de sable, ces petites compositions deviennent les nouveaux protagonistes de mes peintures. En peignant les choses en portrait, je les investis d'une fonction narrative, dans chaque peinture les objets, textures, animaux ou végétaux sont présentés comme des personnages de théâtre. Ils sont des embrayeurs d'histoires qu'il reste à réveiller.</div>
+
+----
+
+Website: https://audreymattaubert.com/homepage/
+
+----
+
+Instagram: https://www.instagram.com/audrey.matt.aubert/
+
+----
+
+Gallery:
+
+-
+  image:
+    - Audrey-Matt-Aubert_1.avif
+  caption: Galerie Isabelle Gounod, 2022
+
+-
+  image:
+    - Audrey-Matt-Aubert_2.avif
+  caption:
+
+-
+  image:
+    - Audrey-Matt-Aubert_5.avif
+  caption: Le grand paon, 2022, huile sur papier toilé, 56x47,6cm
+
+-
+  image:
+    - Audrey-Matt-Aubert_3.avif
+  caption: Bleu Sahara III, 2022, huile sur papier toilé, 18,8x14cm
+
+-
+  image:
+    - Audrey-Matt-Aubert_4.avif
+  caption: Désirs du désert, 2022, huile sur toile, 170x136cm
+
+-
+  image:
+    - Audrey-Matt-Aubert_6.avif
+  caption: Passiflore, 2022, huile sur toile, 120x86cm
+
+----
+
+Uuid: kabxzuuyt6ayixoe
