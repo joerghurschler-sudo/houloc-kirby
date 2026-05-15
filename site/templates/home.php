@@ -72,17 +72,11 @@
 </div>
 
 <?php
-// Determine correct image URL: prefer AVIF in media/img/, fallback to Kirby URL
+// Get event image via Kirby Files API
 $eventImgUrl = '';
 $eventImgFile = $page->eventImage()->toFiles()->first();
 if ($eventImgFile) {
-    $base = pathinfo($eventImgFile->filename(), PATHINFO_FILENAME);
-    $avifFull = $kirby->roots()->index() . '/media/img/' . $base . '.avif';
-    if (file_exists($avifFull)) {
-        $eventImgUrl = rtrim($site->url(), '/') . '/media/img/' . $base . '.avif';
-    } else {
-        $eventImgUrl = $eventImgFile->url();
-    }
+    $eventImgUrl = $eventImgFile->url();
 }
 $eventJsonLd = '';
 if ($page->eventTitle()->isNotEmpty() && $page->showEventBox()->toBool()) {
