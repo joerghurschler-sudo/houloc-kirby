@@ -1,6 +1,0 @@
-Title: Gallery Test 7
-----
-gallery:
-  - {src: img/test1.jpg, caption: Caption 1}
-  - {src: img/test2.jpg, caption: Caption 2}
-  - {src: img/test3.jpg, caption: Caption 3}

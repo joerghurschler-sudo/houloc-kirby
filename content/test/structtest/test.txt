@@ -1,6 +1,0 @@
-Title: Struct Test
-----
-teststructure:
-  - item: First item
-  - item: Second item
-  - item: Third item

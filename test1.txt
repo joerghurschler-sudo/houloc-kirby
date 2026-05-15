@@ -1,4 +1,0 @@
-Title: Test Title
-----
-
-Text: Test content

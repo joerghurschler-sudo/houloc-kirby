@@ -1,6 +1,0 @@
-Title: Gallery Test 14
-----
-gallery:
-  - src: img/test1.jpg
-  - src: img/test2.jpg
-  - src: img/test3.jpg
