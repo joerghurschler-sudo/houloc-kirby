@@ -2,8 +2,8 @@ title: Exposition
 preset: custom
 files:
   type: files
-  label: Images
-  query: page.images
+  label: Bilder
+  info: "{{ file.dimensions }}"
   uploads:
     parent: page
 fields:
