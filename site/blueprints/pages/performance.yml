@@ -1,11 +1,11 @@
 title: Performance
 preset: custom
-pages:
-  template: performance
 files:
   type: files
   label: Images
-  help: Upload images. First image = flyer, rest = gallery.
+  query: page.images
+  uploads:
+    parent: page
 fields:
   title:
     label: Title
@@ -17,8 +17,8 @@ fields:
     label: Info (date line)
     type: text
   description:
-    label: Description
+    label: Description (HTML)
     type: textarea
   text:
-    label: Text (full description, HTML allowed)
+    label: Text (HTML allowed)
     type: textarea

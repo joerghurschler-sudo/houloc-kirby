@@ -1,13 +1,7 @@
 title: Archives VHS
-preset: page
+preset: custom
 pages:
-  template: vhs
-  num:
-    mode: default
-  status:
-    listed: "Publiziert"
-    unlisted: "Versteckt"
-    draft: "Entwurf"
+  template: video
 fields:
   title:
     label: Title

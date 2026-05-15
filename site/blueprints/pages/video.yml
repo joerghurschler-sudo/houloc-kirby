@@ -1,0 +1,24 @@
+title: Vidéo VHS
+preset: custom
+files:
+  type: files
+  label: Images
+  query: page.images
+  uploads:
+    parent: page
+fields:
+  title:
+    label: Title
+    type: text
+  eventdate:
+    label: Event Date (YYYY-MM-DD, for sorting)
+    type: date
+  info:
+    label: Info (date line)
+    type: text
+  description:
+    label: Description (HTML)
+    type: textarea
+  text:
+    label: Text (HTML allowed)
+    type: textarea

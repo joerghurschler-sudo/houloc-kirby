@@ -1,11 +1,11 @@
 title: Exposition
 preset: custom
-pages:
-  template: exposition
 files:
   type: files
   label: Images
-  help: Upload images. First image = flyer, rest = gallery.
+  query: page.images
+  uploads:
+    parent: page
 fields:
   title:
     label: Title
@@ -14,11 +14,11 @@ fields:
     label: Event Date (YYYY-MM-DD, for sorting)
     type: date
   info:
-    label: Info (date line like "Exposition du 2 au 6 juin 2023")
+    label: Info (date line)
     type: text
   description:
-    label: Description (HTML - Artists/Commissaires)
+    label: Description (HTML)
     type: textarea
   text:
-    label: Text (long description, HTML allowed)
+    label: Text (HTML allowed)
     type: textarea
