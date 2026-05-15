@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>Nous recevrons <strong>Yasmina Benabderr
 
 ----
 
-Flyer: img/vhs-carteblanaceyasminebenabderrahmane-10.jpg
+Flyer: vhs-carteblanaceyasminebenabderrahmane-10.jpg
 
 ----
 

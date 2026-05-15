@@ -10,7 +10,7 @@ Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='ar
 ----
 Text: <div style='margin-bottom: 12px;'>À la suite du partage d'une résidence-ressource entre les artistes du Houloc et de Pamela artist-run space chez Échangeur 22, à Saint Laurent des Arbres dans le Gard, les membres de l'association francilienne invitent celles et ceux du lieu nîmois à mettre en regard leurs différentes pratiques dans leur espace à Aubervilliers. Cet exercice permettra aux paméliennes et paméliens d'exposer tou.te.s ensemble pour la première fois, dans une perspective de tissage entre leurs identités et leurs productions.</div><div>Tirer les liens, appréhender les réseaux, rebondir d'un langage à l'autre, pour continuer à co-habiter sous un ciel nouveau.</div>
 ----
-Flyer: img/expo-une-lune-de-carbone-flyer.jpg
+Flyer: expo-une-lune-de-carbone-flyer.jpg
 ----
 ----
 Gallery:

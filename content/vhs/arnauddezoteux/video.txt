@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'><strong>FRONTAL</strong></div><div style
 
 ----
 
-Flyer: img/vhs-arnauddezoteux-01.jpg
+Flyer: vhs-arnauddezoteux-01.jpg
 
 ----
 

@@ -22,7 +22,7 @@ Text: Pour cette exposition, Capsule Collectif propose Cloud, une installation p
 
 ----
 
-Flyer: img/expo-cloud-01.jpg
+Flyer: expo-cloud-01.jpg
 
 ----
 

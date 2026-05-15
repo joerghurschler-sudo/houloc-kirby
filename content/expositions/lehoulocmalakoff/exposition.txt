@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>À partir de janvier 2022, le Houloc est
 
 ----
 
-Flyer: img/expo-le-houloc-malakoff-14.jpg
+Flyer: expo-le-houloc-malakoff-14.jpg
 
 ----
 

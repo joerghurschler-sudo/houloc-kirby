@@ -22,7 +22,7 @@ Text: Quatre artistes pour une exposition collective dans l’espace du Houloc, 
 
 ----
 
-Flyer: img/Quand-mettre-un-s-a-quatre_2.jpg
+Flyer: Quand-mettre-un-s-a-quatre_2.jpg
 
 ----
 

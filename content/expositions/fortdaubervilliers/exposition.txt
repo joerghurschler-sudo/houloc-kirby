@@ -22,7 +22,7 @@ Text: Dans le cadre de la commande de Grand Paris Aménagement pour le Fort D’
 
 ----
 
-Flyer: img/Fort-daubervilliers_2.jpg
+Flyer: Fort-daubervilliers_2.jpg
 
 ----
 

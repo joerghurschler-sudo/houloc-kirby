@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>Depuis 2016, <strong>Julia Borderie & El
 
 ----
 
-Flyer: img/vhs-eloiselegalloetjuliaborderie-07.jpg
+Flyer: vhs-eloiselegalloetjuliaborderie-07.jpg
 
 ----
 

@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>Deux films seront projetés l’un à la
 
 ----
 
-Flyer: img/vhs-chloemossessian-03.jpg
+Flyer: vhs-chloemossessian-03.jpg
 
 ----
 

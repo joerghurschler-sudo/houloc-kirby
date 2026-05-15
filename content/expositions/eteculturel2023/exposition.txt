@@ -22,7 +22,7 @@ Text: Première exposition du collectif Les Froufrous de Lilith dans le prolonge
 
 ----
 
-Flyer: img/expo-ete-culturel-2023-flyer.jpg
+Flyer: expo-ete-culturel-2023-flyer.jpg
 
 ----
 

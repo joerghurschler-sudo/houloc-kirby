@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>À l'occasion de la reprise des soirées
 
 ----
 
-Flyer: img/vhs-sacharey-01.jpg
+Flyer: vhs-sacharey-01.jpg
 
 ----
 

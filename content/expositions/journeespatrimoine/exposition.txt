@@ -22,7 +22,7 @@ Text: À l'occasion des Journées du Patrimoine, Le Houloc ouvrira les portes de
 
 ----
 
-Flyer: img/expo-journees-patrimoine-2024-flyer.jpeg
+Flyer: expo-journees-patrimoine-2024-flyer.jpeg
 
 ----
 

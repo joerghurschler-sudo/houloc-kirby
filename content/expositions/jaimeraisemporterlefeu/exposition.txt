@@ -22,7 +22,7 @@ Text: Ce projet d'exposition nomade aborde les thèmes de l'errance, de la laten
 
 ----
 
-Flyer: img/expo-j-aimerais-emporter-le-feu-flyer.jpg
+Flyer: expo-j-aimerais-emporter-le-feu-flyer.jpg
 
 ----
 

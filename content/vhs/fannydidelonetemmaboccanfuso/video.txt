@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'><i>« Deux serveuses s'emparent de leur 
 
 ----
 
-Flyer: img/vhs-fannydidelonetemmaboccanfuso-01.jpg
+Flyer: vhs-fannydidelonetemmaboccanfuso-01.jpg
 
 ----
 

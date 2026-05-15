@@ -22,7 +22,7 @@ Text: Cette exposition collective investissait temporairement un ancien magasin 
 
 ----
 
-Flyer: img/Equinox-sunrise_h_2.jpg
+Flyer: Equinox-sunrise_h_2.jpg
 
 ----
 

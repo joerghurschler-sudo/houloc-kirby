@@ -22,7 +22,7 @@ Text: Pursuit of Pleasures est une exposition collective internationale proposan
 
 ----
 
-Flyer: img/expo-poursuit-of-pleasure-flyer.png
+Flyer: expo-poursuit-of-pleasure-flyer.png
 
 ----
 

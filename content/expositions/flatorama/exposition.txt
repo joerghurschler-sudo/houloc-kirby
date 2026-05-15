@@ -22,7 +22,7 @@ Text: Flat-o-rama met à plat le principe d'un appartement et propose un espace 
 
 ----
 
-Flyer: img/expo-flat-o-rama-flyer.jpg
+Flyer: expo-flat-o-rama-flyer.jpg
 
 ----
 

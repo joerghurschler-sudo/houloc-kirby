@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>Grande Surface est un lieu créé par di
 
 ----
 
-Flyer: img/expo-grandesurface-08.jpg
+Flyer: expo-grandesurface-08.jpg
 
 ----
 

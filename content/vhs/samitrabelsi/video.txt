@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'><strong>Sami Trabelsi</strong>, artiste 
 
 ----
 
-Flyer: img/vhs-samitrabelsi-01.jpg
+Flyer: vhs-samitrabelsi-01.jpg
 
 ----
 

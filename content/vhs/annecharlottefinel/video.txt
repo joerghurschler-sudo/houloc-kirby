@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>À l'occasion d'une soirée VHS, <strong
 
 ----
 
-Flyer: img/vhs-annecharlottefinel-04.jpg
+Flyer: vhs-annecharlottefinel-04.jpg
 
 ----
 

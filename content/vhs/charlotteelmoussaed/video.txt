@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>J'emprunte l'appellation <strong>Les Mal
 
 ----
 
-Flyer: img/vhs-charlotteelmoussaed-02.jpg
+Flyer: vhs-charlotteelmoussaed-02.jpg
 
 ----
 

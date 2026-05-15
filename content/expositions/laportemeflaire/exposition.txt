@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>À l'invitation qui a été faite par Le
 
 ----
 
-Flyer: img/expo-laportemeflaireellehsite-01.jpg
+Flyer: expo-laportemeflaireellehsite-01.jpg
 
 ----
 

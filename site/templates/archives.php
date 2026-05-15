@@ -114,7 +114,18 @@ function buildArchiveData($page) {
     $hasGallery = $galleryStruct && $galleryStruct->count() > 0;
     
     if ($hasGallery) {
-        // Use gallery structure for ordering and captions
+        // Use gallery structure for ordering (Panel reorder)
+        // Check if a specific flyer is set via the flyer files field
+        $explicitFlyer = null;
+        $flyerField = $page->flyer();
+        if ($flyerField) {
+            try {
+                $explicitFlyer = $flyerField->toFile();
+            } catch (\Exception $e) {
+                $explicitFlyer = null;
+            }
+        }
+        
         $flyerSet = false;
         foreach ($galleryStruct as $item) {
             $file = $item->image()->toFile();
@@ -122,7 +133,11 @@ function buildArchiveData($page) {
             $ext = strtolower(pathinfo($file->filename(), PATHINFO_EXTENSION));
             if (!in_array($ext, ['jpg','jpeg','png','gif','webp','avif'])) continue;
             
-            if (!$flyerSet) {
+            // If explicit flyer is set and this matches, it's the flyer
+            // Otherwise, first image is the flyer
+            $isFlyer = $explicitFlyer && $file->filename() === $explicitFlyer->filename();
+            
+            if (!$flyerSet && ($isFlyer || !$explicitFlyer)) {
                 $flyerUrl = $file->url();
                 $flyerSet = true;
             } else {

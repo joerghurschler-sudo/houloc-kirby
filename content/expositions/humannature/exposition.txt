@@ -22,7 +22,7 @@ Text: Human Nature interroge la relation complexe entre le règne végétal et l
 
 ----
 
-Flyer: img/Human-nature_1.jpg
+Flyer: Human-nature_1.jpg
 
 ----
 

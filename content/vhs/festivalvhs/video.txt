@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>Dans la continuité de son programme VHS
 
 ----
 
-Flyer: img/expo-festivalvhs-01.jpg
+Flyer: expo-festivalvhs-01.jpg
 
 ----
 

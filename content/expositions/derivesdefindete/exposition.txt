@@ -22,7 +22,7 @@ Text: Dérives de fin d'été est une programmation de Celsian Langlois à l'ini
 
 ----
 
-Flyer: img/expo-derives-de-fin-d-ete-flyer.jpg
+Flyer: expo-derives-de-fin-d-ete-flyer.jpg
 
 ----
 

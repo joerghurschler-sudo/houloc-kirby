@@ -22,7 +22,7 @@ Text: Jeu d'associations, récit non linéaire ou grand livre d'une histoire des
 
 ----
 
-Flyer: img/expo-les-aspirateurs-flyer.jpg
+Flyer: expo-les-aspirateurs-flyer.jpg
 
 ----
 

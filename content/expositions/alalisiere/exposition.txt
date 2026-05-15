@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>Carte blanche à Sandra Barré, commissa
 
 ----
 
-Flyer: img/expo-a-la-lisiere-01.png
+Flyer: expo-a-la-lisiere-01.png
 
 ----
 

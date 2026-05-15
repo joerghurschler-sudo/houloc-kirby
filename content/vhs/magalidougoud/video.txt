@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>La vidéo <i>Le Continuum Bleu</i>, tour
 
 ----
 
-Flyer: img/vhs-magalidougoud-01.jpg
+Flyer: vhs-magalidougoud-01.jpg
 
 ----
 

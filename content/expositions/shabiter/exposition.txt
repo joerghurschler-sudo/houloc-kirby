@@ -22,7 +22,7 @@ Text: Un fantôme dans l'imaginaire il est transparent, c'est dans la vraie vie 
 
 ----
 
-Flyer: img/expo-s-habiter-flyer.jpg
+Flyer: expo-s-habiter-flyer.jpg
 
 ----
 

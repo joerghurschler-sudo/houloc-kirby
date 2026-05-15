@@ -22,7 +22,7 @@ Text: <div style='margin-bottom: 12px;'>Le film porte sur l'incendie de la disco
 
 ----
 
-Flyer: img/vhs-alexisguillier-08.jpg
+Flyer: vhs-alexisguillier-08.jpg
 
 ----
 
