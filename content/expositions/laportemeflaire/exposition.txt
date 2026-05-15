@@ -1,0 +1,29 @@
+Title: LA PORTE ME FLAIRE, ELLE HÉSITE
+
+----
+
+Slug: laportemeflaire
+
+----
+
+Eventdate: 2021-09-17
+
+----
+
+Info: Exposition du 17 au 23 septembre 2021
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Collectif Diamètre</span></div><div><b>DESIGN GRAPHIQUE :</b> <span class='archive-artist-name'>Mahaut Rey</span></div>
+
+----
+
+Text: <div style='margin-bottom: 12px;'>À l'invitation qui a été faite par Le Houloc d'investir son espace d'exposition, le collectif Diamètre a imaginé une proposition curatoriale réunissant le travail de ses dix-neuf artistes autour d'une poétique du seuil. Le seuil serait cet état de passage, un lieu de transformation, la part que l'on quitte et celle, invisible, que l'on accepte. Penser le seuil invite à accueillir les notions de transgression et de révélation comme méthode exploratoire, relationnelle et poétique. Point de bascule entre un avant et une pluralité de devenirs, le seuil convoque aussi la mémoire. Les souvenirs, l'appréhension des expériences à venir, le réel et la fiction coexistent pour créer de nouveaux repères et recomposer des récits polyphoniques.</div><div style='margin-bottom: 12px;'>Portes, jardin, grand hangar dans lequel sont suspendues des bâches comme des voiles, Le Houloc se déploie tout en longueur. C'est une traversée ponctuée d'espaces de travail dont chaque seuil nous plonge au sein d'une pratique artistique. Les portes ouvertes du Houloc constituent un moment propice pour relier la salle d'exposition commune à l'atelier des résidents du lieu. L'accrochage de l'exposition a été pensé en résonances avec chaque espace de travail, pour que de ces réverbérations naissent des rencontres et des dialogues entre oeuvres, artistes et visiteur-euses.</div><div>Fondé en 2014 à Paris sous la forme d'une association loi 1901, le collectif Diamètre réunit des commissaires d'exposition indépendants dans une démarche curatoriale fondée sur l'expérimentation, la transversalité et le partage. Diamètre tente de jouer avec le format classique de l'exposition, en privilégiant la notion de cycles, et en ménageant au sein, de ses projets des moments de réflexion sur le lieu où ils s'inscrivent, et des restitutions vivantes. À géométrie variable, le collectif compte à l'heure actuelle 6 membres actifs.</div>
+
+----
+
+Flyer: img/expo-laportemeflaireellehsite-01.jpg
+
+----
+
+Uuid: iqqwlyf4w2ul1ewi

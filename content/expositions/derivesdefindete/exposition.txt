@@ -1,0 +1,29 @@
+Title: DÉRIVES DE FIN D'ÉTÉ
+
+----
+
+Slug: derivesdefindete
+
+----
+
+Eventdate: 2022-09-03
+
+----
+
+Info: Exposition du 3 au 30 septembre 2022
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Melt (Pali Meursault & Thomas Tilly), Sébastien Roux, Matthieu Saladin, Tachycardie, Lauren Tortil, Clara De Asis, Batmoon, Arnaud Dezoteux, Celsian Langlois</span></div><div><b>GRAPHISME :</b> <span class='archive-artist-name'>Guillaume Ettlinger</span></div>
+
+----
+
+Text: Dérives de fin d'été est une programmation de Celsian Langlois à l'initiative des ateliers du HOULOC, consacrée aux pratiques de l'écoute. Entre musique et art contemporain, elle présente une dizaine d'artistes se saisissant du son dans des formes de représentation distinctes. A travers des concerts, performances, projections et conférences, les Dérives de fin d'été explorent de multiples modalités d'écoute dans un moment de flottaison sonore de septembre.
+
+----
+
+Flyer: img/expo-derives-de-fin-d-ete-flyer.jpg
+
+----
+
+Uuid: t4cryeuttnvnwstq

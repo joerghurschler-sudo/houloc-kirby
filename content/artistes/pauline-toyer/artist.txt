@@ -26,13 +26,17 @@ Gallery:
   caption: CCCOD 2
 
 ----
+
 Bio: <div style='margin-bottom: 12px;'><strong>Pauline Toyer</strong>, née en 1987, vit et travaille à Blois (Cormeray) et Paris. Elle est diplômé de l'<strong>ENSA Bourges</strong> (2010) et a été résidente du post-diplôme de l'<strong>ENSBA Lyon</strong> (2014).</div><div style='margin-bottom: 12px;'>Elle a participé à plusieurs expositions personnelles et collectives, notamment aux <strong>Vestibule(s) de la Maison rouge</strong>, Fondation Antoine de Galbert, Paris (2014), à la <strong>+33</strong> gallery à Shanghai (2015), à l'exposition <strong>Territoires food</strong> aux docks de Paris (2015) et aux <strong>Rencontres Internationales</strong> au Palais de Tokyo (2015).</div><div style='margin-bottom: 12px;'><strong>Son travail</strong> explore les thématiqueS de l'intimité, du langage et de la relation au corps à travers la sculpture, l'installation et la performance. Elle développe une approche processuelle où le matériaux et la technique become des vecteurs d'une réflexion sur la transformation et la métamorphose.</div>
 
 ----
+
 Website: https://paulinetoyer.com/
 
 ----
+
 Instagram: https://www.instagram.com/paulinetoyer/
 
 ----
-Uuid:
+
+Uuid: tdbq22dqoxsdme1a

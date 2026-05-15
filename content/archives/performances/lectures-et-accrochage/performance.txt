@@ -1,15 +1,33 @@
 Title: LECTURES ET ACCROCHAGE
+
 ----
-Eventdate: 2019-11-23
-----
+
 Slug: lectures-et-accrochage
+
 ----
+
+Eventdate: 2019-11-23
+
+----
+
 Info: 23 novembre 2019
+
 ----
+
 Description: <div style='margin-bottom: 12px;'>AVEC ET AUTOUR DE STÉPHANE CRÉMER</div>
+
 ----
+
 Text: <div style='margin-bottom: 12px;'>L'atelier Le Houloc sera heureux de vous accueillir autour de textes inédits de Stéphane Crémer en compagnie d'œuvres de Mathilde Geldhof, d'Ulysse Bordarias, de Lise Stoufflet et de Flavie L.T.</div><div style='margin-bottom: 12px; padding-left: 15px; font-style: italic;'>La Table d'orientation, dit par Raphaël Tiberghien<br>Complainte, Le dernier jour, dits par Jeanne Crémer<br>Programme, par Roland Pilloni<br>et un récit d'aventures, par Stéphane Crémer</div><div style='margin-bottom: 12px;'>Stéphane Crémer est l'auteur d'une dizaine de livres : des recueils de poèmes, dont Compagnies, préfacé par Yves Bonnefoy (éditions isabelle sauvage, 2003), ou Tombeaux & taxidermies, un ensemble de sonnets et de gouaches (Art3/Plessis, 2015) ; ainsi que des récits : Comme un charme, paru chez Denoël en 2006, ou L'amertume du pamplemousse (recueilli avec La lanterne rouge de Gilles A. Tiberghien dans leur livre à quatre mains Des apparences bien suivies, chez Art3/Plessis en 2014).</div><div>Au printemps 2014, il a été accueilli en résidence à la Maison de la poésie de Rennes.</div>
+
 ----
+
 Flyer: perf-lectures-et-accrochage-01.avif
+
 ----
-Gallery:
+
+Gallery: 
+
+----
+
+Uuid: 1rbefwb5919cl9b1

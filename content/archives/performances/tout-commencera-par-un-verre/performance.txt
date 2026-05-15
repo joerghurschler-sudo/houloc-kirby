@@ -1,18 +1,33 @@
 Title: TOUT COMMENCERA PAR UN VERRE
+
 ----
-Eventdate: 2023-05-04
-----
+
 Slug: tout-commencera-par-un-verre
+
 ----
+
+Eventdate: 2023-05-04
+
+----
+
 Info: 4 mai 2023
+
 ----
+
 Description: <div style='margin-bottom: 12px;'>ÉVÈNEMENT CULINAIRE PENSÉ ET RÉALISÉ PAR LUC AVARGUES</div>
+
 ----
+
 Text: <div style='margin-bottom: 12px;'>Pour le lancement de sa programmation 2023, le Houloc invite Luc Avargues, artiste-chef qui réalisera une grande cérémonie participative pour laquelle il réalisera autant d'œuvres que d'invité.e.s, en plus de l'ensemble des mets de la soirée : doubles magnums de céramique, rigole de pommes flambées, bouchées-hommages au terroir bordelais, langues-hosties au thym à partager…</div><div style='margin-bottom: 12px;'>Détournant les codes du vernissage, il soufflera un léger vent de spiritualité dans l'atelier du Houloc, devenu temple de vos saveurs les plus enfouies. Cette cérémonie sera guidée par la générosité pour vous faire déambuler entre souvenirs culinaires, dégustations cocasses et discussions à bâtons rompus.</div><div style='margin-bottom: 12px;'>Comme un parfum de thym qui se diffuserait dans toute la ville, Luc Avargues a le don de rendre magiques les situations artistiques, en créant des instants de convivialité précieux et gourmands, comme il en a vécu auprès de la reine des cuisinières : sa grand-mère. Il nous propose ici une cérémonie participative, un repas sous forme d'hommage qu'il fera et que nous ferons ensemble aux personnes qui nous apportent ou nous ont apporté le goût de la cuisine.</div><div style='margin-bottom: 12px;'>Et vous, qui vous a réveillé les papilles ? Quel est votre plus lointain souvenir culinaire ? Quel breuvage vous a ému le premier ?</div><div style='margin-bottom: 12px;'>Ce sont tous les sens seront solicités : parfums d'ail noir embaumant l'atelier, tableaux de saveurs herbacées et épicées, oeuvres à goûter ou à lécher pour nous conduire à une balade "digéfestive" parsemée d'encens et de vapeurs d'alambics.</div><div>Luc Avargues réalisera pour l'occasion, au côté des artistes du Houloc, des œuvres inédites que l'on pourra aussi bien toucher que manger. Le tout couronné par une farandole de vins venus tout droit des contrées familiales.</div>
+
 ----
+
 Flyer: perf-tout-commencera-par-un-verre-02.jpg
+
 ----
+
 Gallery:
+
 - src: perf-tout-commencera-par-un-verre-01.jpg
   caption:
 - src: perf-tout-commencera-par-un-verre-03.jpg
@@ -27,3 +42,7 @@ Gallery:
   caption:
 - src: perf-tout-commencera-par-un-verre-08.jpg
   caption:
+
+----
+
+Uuid: jyxyczp0pgderdzq

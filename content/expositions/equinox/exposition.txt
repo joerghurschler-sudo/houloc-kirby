@@ -1,0 +1,29 @@
+Title: EQUINOX SUNRISE
+
+----
+
+Slug: equinox
+
+----
+
+Eventdate: 2025-05-02
+
+----
+
+Info: Exposition collective du 22 mars au 2 mai 2025
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Marta Budkiewicz, Célia Coëtte, Joerg Hurschler, Adalbert Khan, Eloise Le Gallo et Julia Borderie, Camille Pogu, Mathieu Roquigny, Laura Rouzet, Mercedes Semino</span></div>
+
+----
+
+Text: Cette exposition collective investissait temporairement un ancien magasin dans le centre commercial Quai d’Ivry en plein transition.
+
+----
+
+Flyer: img/Equinox-sunrise_h_2.jpg
+
+----
+
+Uuid: dxypkmb0jgrbwg4x

@@ -1,0 +1,29 @@
+Title: LE HOULOC - MAISON DES ARTS DE MALAKOFF
+
+----
+
+Slug: lehoulocmalakoff
+
+----
+
+Eventdate: 2022-05-29
+
+----
+
+Info: Exposition du 22 janvier au 29 mai 2022
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>César Bardoux, Ulysse Bordarias, Mélissa Boucher, Marta Budkiewicz, Camille Le Chatelier, Hugo Ferretto, Flavie L.T, Jean Claracq, Célia Coëtte, Mathilde Geldhof, Audrey Matt Aubert, Mikaël Monchicourt, Lenny Rébéré, Mathieu Roquigny, Lise Stoufflet, Raphaël Tiberghien et Romain Vicari</span></div><div><b>PHOTOGRAPHIES :</b> <span class='archive-artist-name'>Séverine Fernandes - Ville de Malakoff</span></div>
+
+----
+
+Text: <div style='margin-bottom: 12px;'>À partir de janvier 2022, le Houloc est invité à investir le site de la maison des arts. Le centre d’art poursuit ainsi son travail d’observation en lien avec la pratique des collectifs, porté depuis 2010. Le Houloc regroupe des artistes qui a priori n’ont pas pour usage de penser une œuvre commune mais qui tentent ici l’expérience. Le titre de leur projet Partir du lieu dévoile une complicité qu’iels nous proposent, entre leur lieu de travail partagé situé à Aubervilliers et les espaces d’exposition qu’iels s’apprêtent à investir à Malakoff. Subtilement d’ailleurs, ce message nous invite à comprendre la nécessité, dans la vie d’un·e artiste, d’un endroit pour penser et produire. L’exposition co-écrite à plusieurs mains propose un rythme de contenus évolutif. Tous les 15 jours, quatre ou cinq d’entre eux·elles utiliseront le lieu comme un temps d’atelier. Les publics auront la possibilité de voir les œuvres se « faire » et pourront suivre la construction collective de l’exposition à travers la présence des artistes auf place. L’aventure proposée par le Houloc accompagne ce qui traverse la saison, elle y dévoile les savoir-faire multiples, les compétences des artistes et ouvre la fabrication aux publics.<br><i>La maison des arts, centre d'art contemporain de Malakoff</i></div><div style='margin-bottom: 12px;'>« […] Le point de départ de notre proposition réside dans les murs et dans l’histoire de la maison des arts de Malakoff. Chacun des artistes qui composent Le Houloc va s’emparer de ce lieu d’accueil et lui répondre à travers son langage plastique propre. […]. Toujours en mouvement, l’exposition ne verra sa forme se fixer qu’aux termes de l’occupation de l’espace du centre d’art, à l’issue de ce temps où chacun aura exprimé et mis en forme la sensation provoquée par ce que les précédents auront laissé dans l’enceinte de ses murs. […] Accessible aux visiteurs à chaque instant, cette exposition, constamment en train de se faire, propose de suivre un processus et de faire du lieu d’exposition un espace de dialogue entre les artistes, leurs œuvres et le public. »</div><a href='https://maisondesarts.malakoff.fr/' target='_blank' style='display: block; margin-top: 12px;'>maisondesarts.malakoff.fr</a>
+
+----
+
+Flyer: img/expo-le-houloc-malakoff-14.jpg
+
+----
+
+Uuid: absncttpjaqwj6bc

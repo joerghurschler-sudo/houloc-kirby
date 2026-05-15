@@ -1,0 +1,29 @@
+Title: JOURNÉES DU PATRIMOINE AU HOULOC
+
+----
+
+Slug: journeespatrimoine
+
+----
+
+Eventdate: 2024-09-21
+
+----
+
+Info: 21 septembre 2024
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>César Bardoux, Mélissa Boucher Morales, Ulysse Bordarias, Marta Budkiewicz, Célia Coëtte, Lucie Douriaud, Agathe Dos Santos, Valentine Esteve, Hugo Ferretto, Nikolay Georgiev, Charlotte Heninger, Joerg Hurschler, Adalbert Khan, Eloïse Le Gallo, Audrey Matt Aubert, Mikaël Monchicourt, Lenny Rébéré, Laura Rouzet, Mathieu Roquigny, Lise Stoufflet, Laure Tiberghien</span></div>
+
+----
+
+Text: À l'occasion des Journées du Patrimoine, Le Houloc ouvrira les portes de ses ateliers. De 14h à 19h, les artistes vous proposent des visites de leurs ateliers et la découverte de leurs pratiques artistiques. À 19h, nous aurons le plaisir d'accueillir Colin Johnco et Emmanuelle Parrenin pour un concert mêlant folk, musiques traditionnelles, psychédélisme et musique électronique.
+
+----
+
+Flyer: img/expo-journees-patrimoine-2024-flyer.jpeg
+
+----
+
+Uuid: vhnp2dlsisfyo0es

@@ -1,15 +1,33 @@
 Title: D'UNE RIVE À L'AUTRE
+
 ----
-Eventdate: 2021-09-23
-----
+
 Slug: dune-rive-a-lautre
+
 ----
+
+Eventdate: 2021-09-23
+
+----
+
 Info: 23 septembre 2021
+
 ----
+
 Description: <div style='margin-bottom: 12px;'>TABLE RONDE</div>
+
 ----
+
 Text: D'une rive l'autre propose un temps d'échange autour de trois projets artistiques qui abordent le fleuve comme lieu de rencontre, de recherche et de création : À bord ! de Flavie L.T et Sami Trabelsi / The floating Gap de Lou-poko Savadogo et Anna Ellermets / Le silence des coquilles de Julia Borderie & Eloïse Le Gallo. Les trois duo présenteront leurs productions artistiques (films, photos, son, photos de maquettes) pour engager ensuite une discussion, avec le public et les structures partenaires des projets, autour des enjeux actuels du fleuve comme entité esthétique, poétique, sociale et politique.
+
 ----
+
 Flyer: perf-dune-rive-a-lautre-01.avif
+
 ----
-Gallery:
+
+Gallery: 
+
+----
+
+Uuid: 1g3syxsfxxretnwz

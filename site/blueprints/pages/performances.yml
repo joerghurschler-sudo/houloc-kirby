@@ -1,0 +1,15 @@
+title: Performances
+preset: page
+pages:
+  template: performance
+  num:
+    mode: default
+  status:
+    listed: "Publiziert"
+    unlisted: "Versteckt"
+    draft: "Entwurf"
+fields:
+  title:
+    label: Title
+    type: text
+    readonly: true

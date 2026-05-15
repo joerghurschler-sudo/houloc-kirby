@@ -1,15 +1,33 @@
 Title: DÎNER DE NOËL 2021
+
 ----
-Eventdate: 2021-12-10
-----
+
 Slug: diner-noel-culinaire-2021
+
 ----
+
+Eventdate: 2021-12-10
+
+----
+
 Info: 10 décembre 2021
+
 ----
+
 Description: <div style='margin-bottom: 12px;'>CARTE BLANCHE à LUZ MORENO PINART</div>
+
 ----
+
 Text: <div style='margin-bottom: 12px;'>Pour cet événement Luz s'empare de l'univers de l'atelier pour vous proposer une déambulation sensorielle dans l'espace. Au cours de la soirée chaque invité.e découvrira 20 types d'actions : chaque action, inspirée par un.e des artistes de l'atelier, prend la forme d'une bouchée, d'un cocktail ou d'une odeur. L'idée étant de « sentir avec les yeux, voir avec la main et goûter avec l'âme » nous précise Luz Moreno Pinart.</div><div style='margin-bottom: 12px; font-style: italic; padding-left: 10px;'>« Ainsi l'art n'est pas un objet, c'est une expérience. » — Joseph Albers</div><div style='margin-bottom: 12px;'>À la suite de ses études de scénographie à l'École Nationale Supérieure des Arts Décoratifs de Paris, Luz Moreno Pinart se passionne pour la fibre auprès de l'artiste Sheila Hicks puis obtient un certificat de Boulangerie et Pâtisserie à l'École du Cordon bleu de Paris. Au sein du duo Toolsoffood, aux côtés d'Anaïs Silvestro, dont la vocation a été de faire découvrir l'univers du vivant par des créations sensorielles. Elle a notamment été résidente de la Villa Kujoyama en 2019, participé au programme Création en cours des Ateliers Médicis en 2018 ainsi qu'à des expositions collectives en France et à l'étranger.</div><a href='https://www.toolsoffood.com/news-food-design-culinaire' target='_blank' style='display: block; margin-top: 12px;'>toolsoffood.com</a>
+
 ----
+
 Flyer: perf-diner-noel-culinaire-2021-01.jpg
+
 ----
-Gallery:
+
+Gallery: 
+
+----
+
+Uuid: raca8g3ttewd8pqu

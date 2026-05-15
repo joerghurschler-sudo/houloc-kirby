@@ -1,0 +1,29 @@
+Title: RÉSIDENCE DES ARTISTES DU HOULOC AU FORT D'AUBERVILLIERS
+
+----
+
+Slug: fortdaubervilliers
+
+----
+
+Eventdate: 2025-07-09
+
+----
+
+Info: La restitution « Points de vue » a été présentée du 9 au 16 juillet 2025
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Melissa Boucher Morales, Laura Rouzet, Marta Budkiewicz, Lise Stoufflet, Lucie Douriaud, Valentine Esteve, Daniela Stubbs-Levi, Adalbert Khan, Joerg Hurschler, Lenny Rebere, Mathieu Roquigny</span></div>
+
+----
+
+Text: Dans le cadre de la commande de Grand Paris Aménagement pour le Fort D’Aubervilliers amenagement.
+
+----
+
+Flyer: img/Fort-daubervilliers_2.jpg
+
+----
+
+Uuid: ou9mgoo5zicdzcje

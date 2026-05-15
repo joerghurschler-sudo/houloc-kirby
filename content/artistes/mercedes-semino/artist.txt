@@ -26,10 +26,13 @@ Gallery:
   caption: Huile sur bâche de protection noire, 2022
 
 ----
+
 Bio: <div style='margin-bottom: 12px;'>Architecte de l'illusion, <strong>Mercedes Semino</strong> troque les motifs naturels pour des ruines contemporaines aux couleurs prémodernes. Dans ce décor surréaliste, inutile de chercher une perspective logique. L'artiste s'amuse à nous perdre dans un labyrinthe d'escaliers sans arrivée pour mieux nous interroger sur l'appropriation humaine de l'espace, à l'épreuve du temps.</div><div style='margin-bottom: 12px;'>La texture granuleuse de ses toiles, la saturation des couleurs et l'agencement improbable des espaces font de son travail un univers à part, un terrain de jeu pour l'œil et l'esprit.</div>
 
 ----
+
 Instagram: https://www.instagram.com/mercedes_semino/
 
 ----
-Uuid:
+
+Uuid: eymh3pcdgmwuxnr0

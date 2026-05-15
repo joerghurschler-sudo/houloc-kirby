@@ -1,0 +1,44 @@
+Title: DÎNER DE NOËL 2024
+
+----
+
+Slug: diner-noel-2024
+
+----
+
+Eventdate: 2024-12-21
+
+----
+
+Info: 21 décembre 2024
+
+----
+
+Description: <div style='margin-bottom: 12px;'>PENSÉ PAR L'ARTISTE ARIA SENE (DOUCE STUDIO)</div>
+
+----
+
+Text: Aria Sene a préparé un menu en s'inspirant du lieu ainsi que de certains artistes du Houloc, et toute une scénographie a été créée pour l'occasion. Les convives ont pu déguster les mets surprises d'Aria dans une vaisselle unique, réalisée par les artistes du Houloc conjointement avec Douce Studio. Chaque invité est reparti avec une assiette et un bol en cadeau.
+
+----
+
+Flyer: perf-diner-noel-2024-01.jpg
+
+----
+
+Gallery:
+
+- src: perf-diner-noel-2024-05.jpg
+  caption:
+- src: perf-diner-noel-2024-02.jpg
+  caption:
+- src: perf-diner-noel-2024-03.jpg
+  caption:
+- src: perf-diner-noel-2024-04.jpg
+  caption:
+- src: perf-diner-noel-2024-06.jpg
+  caption:
+
+----
+
+Uuid: sershpjexbs1m9g0

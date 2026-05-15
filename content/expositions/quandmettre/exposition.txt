@@ -1,0 +1,29 @@
+Title: QUAND METTRE UN S À QUATRE?
+
+----
+
+Slug: quandmettre
+
+----
+
+Eventdate: 2025-06-07
+
+----
+
+Info: Exposition collective du 7 au 11 juin 2025
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Simon Bérard, Pauline Brun, Tom Giampieri, Justin Sanchez</span></div><div style='margin-bottom: 12px;'><b>TEXTE :</b> <span class='archive-artist-name'>Charlotte Imbault</span></div>
+
+----
+
+Text: Quatre artistes pour une exposition collective dans l’espace du Houloc, à Aubervilliers. Simon Bérard, Pauline Brun, Tom Giampieri et Justin Sanchez se sont rencontré·es en 2018 à la Station, à Nice. S’ielles se connaissent individuellement, ielles n’ont jamais travaillé ensemble pour une exposition à quatre. À travers Quand mettre un S à quatre, les artistes souhaitent endosser la curation collectivement et produire un ensemble de pièces originales où il s'agira de jeux d’adresses mutuelles et acrobatiques. Chacun·e y sera l’archer, la flèche et la cible. Qu’est-ce que prendre quelqu’un·e à témoin ? Avoir une complicité avec quelqu’un·e ou s’adresser à quelqu’un·e ? L’exposition singulière et collective, traversée par la poétique du geste rendra sensible ce que faire ensemble veut dire.<div style='font-style: italic; font-size: 0.9em; margin-top: 10px;'>Avec le soutien de la Métropole du Grand Paris.</div>
+
+----
+
+Flyer: img/Quand-mettre-un-s-a-quatre_2.jpg
+
+----
+
+Uuid: mzxg4qdbsqjvzzhk

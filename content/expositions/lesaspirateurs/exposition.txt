@@ -1,0 +1,29 @@
+Title: LES ASPIRATEURS SONT DES ÉLÉPHANTS SANS DÉFENSES
+
+----
+
+Slug: lesaspirateurs
+
+----
+
+Eventdate: 2024-04-12
+
+----
+
+Info: Exposition du 12 au 16 avril 2024
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>COMMISSARIAT :</b> <span class='archive-artist-name'>Mathieu Buard et Tom Chatenet</span></div><div><b>ARTISTES :</b> <span class='archive-artist-name'>Jeanne Briand, Tom Chatenet, Carina Emery, Jacent, Agathe Jourdan, Marlon Kroll, Mathis Pettenati, Arto Van Hasselt, Xolo Cuintle</span></div>
+
+----
+
+Text: Jeu d'associations, récit non linéaire ou grand livre d'une histoire des connaissances sur l'objet tel un cloud iconographique, herbier et projet d'encyclopédie, mais encore catalogue d'antiquaire, composé de visions sur l'objet, voilà ce qu'ambitionne l'exposition. Les pattes des chevaux se sont transformées en roues - L'objet est le sujet. Les écouteurs ont perdu progressivement leurs fils - L'objet est (la clé de) la métamorphose. L'objet est une défiguration passagère. Les aspirateurs sont des éléphants sans défenses. Et les plantes se sont mises à marcher. Chausse-trappes.
+
+----
+
+Flyer: img/expo-les-aspirateurs-flyer.jpg
+
+----
+
+Uuid: xmtu8evhophxv6fr

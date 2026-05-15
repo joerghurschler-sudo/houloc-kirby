@@ -1,0 +1,29 @@
+Title: SAMI TRABELSI
+
+----
+
+Slug: samitrabelsi
+
+----
+
+Eventdate: 2019-05-31
+
+----
+
+Info: 31 mai 2019
+
+----
+
+Description: 
+
+----
+
+Text: <div style='margin-bottom: 12px;'><strong>Sami Trabelsi</strong>, artiste photographe et vidéaste, présente deux courts métrages réalisés en collaboration avec <strong>Stéphane Laporte (Domotic)</strong> au cours d'une résidence à la Gare Numérique de Jeumont, ville frontalière avec la Belgique.</div><div style='margin-bottom: 12px;'>Les films n'ont été montrés qu'une seule fois début 2016 pour la soirée de clôture de la résidence et seront donc présentés en exclusivité pendant la soirée du Houloc.</div><div style='margin-bottom: 12px;'>Sami Trabelsi invite <strong>Christine Blanchet</strong>, commissaire d'exposition avec qui il travaille depuis plusieurs années, à discuter autour du travail et des films en compagnie de <strong>Philippe Fauvel</strong>, acteur des deux films, et Stéphane Laporte, musicien compositeur.</div><div style='margin-top: 40px; margin-bottom: 12px;'><strong>Christine Blanchet</strong>, <i>critique et historienne d'art</i></div><div style='margin-bottom: 12px;'>Diplômée d’un doctorat en Histoire de l’Art, Christine Blanchet est commissaire d’exposition indépendante depuis 2010. Elle assure de nombreux commissariats comme notamment : <i>Appel à peinture</i>, Claude Rutault (2008), <i>En mémoire</i> (2015) aux Archives nationales, <i>Sous l’ombre des vagues</i> (2018) à la maison natale de Debussy, ou encore <i>Le Vitrail contemporain</i> (2018) au Couvent de la Tourette.</div><div style='margin-top: 40px; margin-bottom: 12px;'><strong>Stéphane Laporte</strong></div><div style='margin-bottom: 12px;'>Que cela soit sous le nom de <strong>Domotic</strong> ou avec l’un de ses projets parallèles (Centenaire, Egyptology, Karaocake), Stéphane Laporte éclaire discrètement la musique pop-expérimentale depuis 2001. En plus de sa pratique de mixeur / producteur, il compose également de la musique pour des films d'art (Louidgi Beltrame, Louise Hervé et Chloé Maillet, Sami Trabelsi) ou de cinéma (James P. Gannon, Costa-Gavras).</div><div style='margin-top: 40px; margin-bottom: 12px;'><strong>Philippe Fauvel</strong>, <i>critique de cinéma</i></div><div style='margin-bottom: 12px;'>Il enseigne le cinéma à l’université Jules Verne Picardie. Il a écrit dans la revue <i>Vertigo</i> et collabore à <i>Positif</i>, <i>Critique</i> ou <i>Trafic</i>. Il est co-auteur avec Noël Herpe du livre sur Eric Rohmer, <i>Le Celluloïd et le Marbre</i> (Léo Scheer, 2010), et a conçu le livret du coffret DVD <i>Le laboratoire d’Éric Rohmer</i>.</div>
+
+----
+
+Flyer: img/vhs-samitrabelsi-01.jpg
+
+----
+
+Uuid: c6ere6ybbvflzn85

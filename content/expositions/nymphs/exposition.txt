@@ -1,0 +1,29 @@
+Title: NYMPHS JUST WANNA HAVE FUN
+
+----
+
+Slug: nymphs
+
+----
+
+Eventdate: 2025-10-02
+
+----
+
+Info: Exposition du 2 au 16 octobre 2025
+
+----
+
+Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>César Bardoux, Ulysse Bordarias, Mélissa Boucher Morales, Marta Budkiewicz, Léa de Cacqueray, Célia Coëtte, Agathe Dos Santos, Lucie Douriaud, Valentine Esteve, Hugo Ferretto, Charlotte Heninger, Amalia Jaulin, Joerg Hurschler, Adalbert Khan, Éloise Le Gallo & Julia Borderie, Rodolphe Macabéo, Audrey Matt Aubert, Mikaël Monchicourt, Lenny Rébéré, Sidonie Ronfard, Mathieu Roquigny, Laura Rouzet, Chloé Sassi, Lise Stoufflet, Laure Tiberghien, Lucas Tortolano, Romain Vicari</span></div><div><b>COMMISSAIRE :</b> <span class='archive-artist-name'>Salomé Fau</span></div>
+
+----
+
+Text: Nymphs just wanna have fun viendra marquer la dernière programmation du Houloc à Aubervilliers avant le déménagement du lieu. Imaginée par la commissaire d'exposition Salomé Fau, en résidence au Houloc, l’exposition collective déploie les œuvres de vingt artistes résident.e.s du Houloc et six artistes invité.e.s.
+
+----
+
+Flyer: img/Nymphs-just-wanna-have-fun_18.jpg
+
+----
+
+Uuid: lazamkp491eiavgb

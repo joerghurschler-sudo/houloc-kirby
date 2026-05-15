@@ -1,0 +1,50 @@
+Title: DÎNER DE NOËL 2019
+
+----
+
+Slug: diner-noel-2019
+
+----
+
+Eventdate: 2019-12-20
+
+----
+
+Info: 20 décembre 2019
+
+----
+
+Description: <div style='margin-bottom: 12px;'>INTERVENTION CULINAIRE DE BYE BYE PEANUTS</div>
+
+----
+
+Text: <div style='margin-bottom: 12px;'>Le 20 décembre dernier nous organisions au sein du Houloc un repas très spécial confectionné avec amour par le duo de plasticiens Bye Bye Peanuts !</div><div style='margin-bottom: 12px;'>Le dîner fut servi dans les assiettes en céramique conçues pour l'occasion par les artistes de l'atelier.</div><div style='margin-bottom: 12px;'>Les bénéfices de ce dîner permettent à l'association Le Houloc de démarrer 2020 avec un budget dédié aux événements qui se dérouleront au cours de cette nouvelle année, aux cartes blanches offertes à de nouveaux artistes et commissaires.</div><div style='margin-top: 20px; font-style: italic; font-size: 0.85em;'>> En savoir plus sur BYE BYE PEANUTS : <a href='http://www.byebyepeanuts.com/' target='_blank' style='display: block; margin-top: 5px; font-style: normal; font-weight: bold;'>www.byebyepeanuts.com</a></div>
+
+----
+
+Flyer: perf-diner-noel-2019-01.avif
+
+----
+
+Gallery:
+
+- src: perf-diner-noel-2019-03.avif
+  caption:
+- src: perf-diner-noel-2019-04.avif
+  caption:
+- src: perf-diner-noel-2019-05.avif
+  caption:
+- src: perf-diner-noel-2019-06.avif
+  caption:
+- src: perf-diner-noel-2019-07.avif
+  caption:
+- src: perf-diner-noel-2019-08.avif
+  caption:
+- src: perf-diner-noel-2019-01.avif
+  caption:
+- src: perf-diner-noel-2019-02.avif
+  caption:
+
+----
+
+Uuid: aqze6vjwtarohr1z

@@ -1,0 +1,29 @@
+Title: ARNAUD DEZOTEUX
+
+----
+
+Slug: arnauddezoteux
+
+----
+
+Eventdate: 2022-05-20
+
+----
+
+Info: 20 mai 2022
+
+----
+
+Description: 
+
+----
+
+Text: <div style='margin-bottom: 12px;'><strong>FRONTAL</strong></div><div style='margin-bottom: 12px;'>Une légende et un artiste émergent, des special guests à la croisée de l'art contemporain, du cinéma et de la télévision. Des pionnier.ères, des recalé.es, des promoteur.ices.</div><div style='margin-bottom: 4px; text-decoration: underline; font-weight: bold;'>Invité.es :</div><div style='margin-bottom: 12px;'>Bill Viola + special guests</div><div style='margin-top: 40px; margin-bottom: 12px;'><strong>Arnaud Dezoteux</strong> est né en septembre 1987 à Bayonne.</div><div style='margin-bottom: 12px;'>Diplômé en 2011 des Beaux-Arts de Paris, ses films et installations s'intéressent à la télé-réalité, au coaching de séduction ou au bodybuilding et utilisent souvent le studio d’incrustation sur fond vert comme le lieu d’une confrontation atypique avec les acteurs, faisant coïncider les coulisses, l’improvisation et l’effet spectaculaire. Après une exposition personnelle à la galerie Edouard Manet à Gennevilliers (2016), il a présenté son film <i>« Miroir de Haute-Valnia »</i> au Centre Pompidou (2017) et un projet autour de Billy the Kid à la Fondation Pernod-Ricard (2021). Ses films ont été montrés au Confort Moderne à Poitiers, à Lafayette Anticipations, au Palais de Tokyo, à la galerie 221A à Vancouver ou à la Galerie Forde à Genève.</div><div style='margin-bottom: 12px;'>En collaboration avec Glassbox, il prépare actuellement un projet de film sur les communautés de joueur.euses de Jeu de Rôle Grandeur Nature. Arnaud Dezoteux intervient régulièrement en section Cinéma à la HEAD à Genève.</div><div style='margin-top: 40px; margin-bottom: 12px;'><strong>Bill Viola</strong> est né en janvier 1951 à New-York.</div><div style='margin-bottom: 12px;'>A l’âge de six ans, Bill tombe d’une barque et manque de se noyer. Pendant sa perte de connaissance, son sentiment de plénitude totale et les images d’une beauté extraordinaire qu’il a vu sous l’eau n’ont cessées d’être déclinées dans son oeuvre. Pour lui, l’eau est le lieu du commencement et de la fin. En 1973, Viola obtient une licence en beaux-arts option Experimental Studios de l’université de Syracuse, où il étudie les arts visuels et la musique électronique.</div><div style='margin-bottom: 12px;'>Tout au long de sa carrière, qui s’étend sur quatre décennies, Viola utilise les technologies les plus récentes pour créer des installations vidéos, de la musique électronique, des paysages sonores et des émissions de télévision. Le travail de Viola explore souvent les thèmes de la spiritualité et de l’introspection, invitant le public à se connaître davantage grâce à leur perception de l’expérience sensorielle. Des expériences humaines transcendantales comme la mort, la naissance et la compréhension de la conscience sont des thèmes clés dans l’art de Viola.</div><div style='margin-bottom: 12px;'>Certaines de ses œuvres les plus connues comprennent <i>The Crossing</i> (installation son et vidéo, 1996), <i>The Reflecting Pool</i> (1977 - 1979) et <i>The Passing</i> (1991). Lors de la Biennale de Venise en 1995, Viola réalise <i>The Greeting</i>, une vidéo sur une peinture du XVIe siècle de l’artiste italien Pontormo. Viola vit et travaille actuellement à Long Beach en Californie.</div>
+
+----
+
+Flyer: img/vhs-arnauddezoteux-01.jpg
+
+----
+
+Uuid: t2pwhoysxi7bo0wq

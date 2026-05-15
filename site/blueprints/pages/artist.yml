@@ -1,5 +1,5 @@
 title: Artist
-preset: page
+preset: custom
 
 fields:
   title:
@@ -16,7 +16,7 @@ fields:
 
   instagram:
     label: Instagram URL
-    type: url
+    type: text
 
   gallery:
     label: Gallery

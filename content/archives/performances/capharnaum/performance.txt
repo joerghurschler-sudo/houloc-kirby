@@ -1,18 +1,33 @@
 Title: CAPHARNAÜM
+
 ----
-Eventdate: 2018-10-12
-----
+
 Slug: capharnaum
+
 ----
+
+Eventdate: 2018-10-12
+
+----
+
 Info: 12 octobre 2018
+
 ----
+
 Description: <div style='margin-bottom: 12px;'>Sur une proposition du Cercle Chromatique, dans le cadre de "Le Cercle s'ouvre"</div>
+
 ----
+
 Text: <div style='margin-bottom: 12px;'>AVEC LES ARTISTES DE L'ATELIER :</div><div>Mélissa Boucher, Ulysse Bordarias, Marta Budkiewicz, Célia Coëtte, Mathilde Geldhof, Timothée Dufresne, Camille le Chatelier, Flavie L.T, Mathieu Roquigny, Lise Stoufflet, Raphaël Tiberghien.</div>
+
 ----
+
 Flyer: perf-capharnaum-01.avif
+
 ----
+
 Gallery:
+
 - src: perf-capharnaum-02.avif
   caption:
 - src: perf-capharnaum-03.avif
@@ -21,3 +36,7 @@ Gallery:
   caption:
 - src: perf-capharnaum-05.avif
   caption:
+
+----
+
+Uuid: jr3ykivyexxmzklt

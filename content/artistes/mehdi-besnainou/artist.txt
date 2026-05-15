@@ -34,10 +34,13 @@ Gallery:
   caption:
 
 ----
+
 Bio: <div style='margin-bottom: 12px;'><strong>Mehdi Besnainou Dounkas</strong> est un artiste français vivant à Paris. Il fait ses études à <strong>Olivier de Serres</strong> et aux <strong>Beaux-Arts de Paris</strong>.</div><div style='margin-bottom: 12px;'>Le travail de <strong>Mehdi Besnainou</strong> est pluridisciplinaire et questionne avec humour et sarcasme les rites, codes et tendances actuelles de sa génération et de ses contemporains.</div><div style='margin-bottom: 12px;'>Que ce soit dans ses pensées les plus introspectives ou dérisoires sur la condition humaine, ses troubles psychologiques, ses identités et dilemmes face à sa place dans une société en perpétuelle changement, son travail se caractérise par un jeu permanent entre langage oral, écrit et dessiné, répertoire journalier compulsif d'analogie sur les mouvements du monde, à la manière d'un polymathe à l'ère du numérique.</div><div style='margin-bottom: 12px;'>Partant du dessin et de l'écriture, sa pratique artistique s'étend à la peinture, la vidéo, la performance et la musique.</div><div style='margin-bottom: 12px;'>Le travail de <strong>Mehdi Besnainou</strong> a fait l'objet d'expositions de peinture, de performance, de concerts, de projection vidéo ou de carte blanche mêlant différents mediums dans des centres d'arts internationaux tels que le <strong>Palais de Tokyo</strong>, le <strong>Palais de Chaillot</strong> ou encore la <strong>Villette</strong>. Récemment son travail a été visible au <strong>19M</strong>, à la <strong>galerie Fille du Calvaire</strong> ou au <strong>musée de la chasse et de la nature</strong>.</div>
 
 ----
+
 Instagram: https://www.instagram.com/mehdi_besnainou/
 
 ----
-Uuid:
+
+Uuid: qyzqs8kjqsmrmbgb

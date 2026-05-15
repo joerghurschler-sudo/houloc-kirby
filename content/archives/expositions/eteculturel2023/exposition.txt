@@ -1,14 +1,29 @@
 Title: ÉTÉ CULTUREL 2023
+
 ----
-Eventdate: 2023-09-06
-----
+
 Slug: eteculturel2023
+
 ----
+
+Eventdate: 2023-09-06
+
+----
+
 Info: Exposition du 1er au 6 septembre 2023
+
 ----
+
 Description: <div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Les Froufrous de Lilith (Camille Zéhenne & Bulle Meignan)</span></div><div><b>COMMISSARIAT :</b> <span class='archive-artist-name'>Mathilda Portoghese</span></div>
+
 ----
+
 Text: Première exposition du collectif Les Froufrous de Lilith dans le prolongement du Food&Film, cette exposition autour des rapports croisés entre la pensée libérale et le sandwich, prendra la forme d'une installation vidéo immersive, activée par une performance culinaire imaginée en réponse. Par le biais du foundfootage, du collage et de la mise en récit de l'épopée du Sandwich, cette exposition mets en évidence les liens qui existent entre l'iconic gueuletons et le capitalisme. Immersif et jouissif, «Feeling down. Eating a sandwich. You know the deal. Thanks for watching.» expose l'absurdité autodestructrice d'un sytème qui ne nous veut pas forcément du bien. Patchwork d'images toutes plus révulsantes, grotesques et dégoutantes les unes que les autres, elles sont produits et causalités de notre société autophage.<a href='https://drive.google.com/drive/folders/1umXFs3pkkF4rAk9taGD5f5izn_CLL_qk' target='_blank' style='display: block; margin-top: 15px;'>Dossier de presse</a>
+
 ----
+
 Flyer: img/expo-ete-culturel-2023-flyer.jpg
+
 ----
+
+Uuid: r3cwexh1oa34hnth

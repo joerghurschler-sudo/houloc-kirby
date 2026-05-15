@@ -26,13 +26,17 @@ Gallery:
   caption: Velato, 2016
 
 ----
+
 Bio: <div style='margin-bottom: 12px;'>Je m'intéresse aux rapports qu'entretiennent les formes plastiques avec le langage. Au moment où le sens quitte nos représentations mentales pour s'inscrire dans la matière. À celui où un élément de la réalité physique devient significatif à nos yeux. Les mots, comme les objets, sont les supports d'échanges de sens et de valeurs.</div><div style='margin-bottom: 12px;'>Partant d'une pratique de l'écriture, j'utilise l'espace de l'exposition pour développer des formes qui engagent le visiteur dans un parcours physique et mental. L'installation become un texte à parcourir, les objets sont des mots, les couleurs sont des ponctctuations.</div>
 
 ----
+
 Website: https://raphaeltiberghien.com/
 
 ----
+
 Instagram: https://www.instagram.com/raphaeltiberghien/
 
 ----
-Uuid:
+
+Uuid: ozabmnnykebbkkou

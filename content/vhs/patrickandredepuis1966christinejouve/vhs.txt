@@ -1,0 +1,48 @@
+Title: PATRICKANDRÉDEPUIS1966 & CHRISTINE JOUVE
+
+----
+
+Slug: patrickandredepuis1966christinejouve
+
+----
+
+Eventdate: 2021-11-05
+
+----
+
+Info: 5 novembre 2021
+
+----
+
+Description: 
+
+----
+
+Text: <div style='margin-bottom: 12px;'><strong>patrickandrédepuis1966 & CHRISTINE JOUVE</strong></div><div style='margin-bottom: 12px;'>Ces derniers réaliseront une performance, <i>LES BEAUX SOUCIS # 03 - Les parfums</i>, qui propose « d'offrir une troisième dimension à l'image par la présence d'un corps en mouvement. (...) Une forme qui ne résout pas mais une présence qui cherche à s'ajuster. »</div><div style='margin-bottom: 12px; padding-left: 15px; border-left: 1px solid #eee;'>Sur un mur est projeté une succession de séquences vidéo autonomes accompagnées d'une phrase écrite et d'une musique.<br>A côté de cette projection, se déroule une phrase dansée, dans la continuité et la lenteur.</div><div style='margin-top: 40px; margin-bottom: 12px;'><strong>patrickandrédepuis1966</strong> est plasticien, performer et vidéaste. Formé aux écoles d'art de Dijon et de Nantes puis au Fresnoy (studio national des arts contemporains) de Tourcoing. Son travail se développe autour de différents medias.</div><div style='margin-bottom: 12px;'><strong>Christine Jouve</strong> se forme à la danse contemporaine au conservatoire de Montpellier. Imprégné de correspondances musicales et littéraires, son travail chorégraphique se caractérise par la précision de l'intention et du sens accordé à chaque geste. Depuis 2006, elle collabore avec patrickandré1966.</div>
+
+----
+
+Flyer: img/vhs-patrickandredepuis1966christinejouve-16.jpg
+
+----
+
+Gallery:
+
+- src: img/vhs-patrickandredepuis1966christinejouve-02.jpg
+  caption:
+- src: img/vhs-patrickandredepuis1966christinejouve-03.jpg
+  caption:
+- src: img/vhs-patrickandredepuis1966christinejouve-05.jpg
+  caption:
+- src: img/vhs-patrickandredepuis1966christinejouve-06.jpg
+  caption:
+- src: img/vhs-patrickandredepuis1966christinejouve-12.jpg
+  caption:
+- src: img/vhs-patrickandredepuis1966christinejouve-04.jpg
+  caption:
+- src: img/vhs-patrickandredepuis1966christinejouve-07.jpg
+  caption:
+
+----
+
+Uuid: vd3rhce17jposu02

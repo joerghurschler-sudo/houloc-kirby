@@ -1,11 +1,9 @@
-Title: Les Artistes
+Title: Artistes
 
 ----
 
 Subtitle: Atelier d'artistes et lieu de diffusion
 
 ----
-
-
 
 Uuid: 2f1w7perf7b9fxcn

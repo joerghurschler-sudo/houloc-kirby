@@ -1,0 +1,24 @@
+title: Performance
+preset: custom
+pages:
+  template: performance
+files:
+  type: files
+  label: Images
+  help: Upload images. First image = flyer, rest = gallery.
+fields:
+  title:
+    label: Title
+    type: text
+  eventdate:
+    label: Event Date (YYYY-MM-DD, for sorting)
+    type: date
+  info:
+    label: Info (date line)
+    type: text
+  description:
+    label: Description
+    type: textarea
+  text:
+    label: Text (full description, HTML allowed)
+    type: textarea

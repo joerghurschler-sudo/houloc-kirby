@@ -1,0 +1,29 @@
+Title: MEHDI BESNAINOU
+
+----
+
+Slug: mehdibesnainou
+
+----
+
+Eventdate: 2019-06-14
+
+----
+
+Info: 14 juin 2019
+
+----
+
+Description: 
+
+----
+
+Text: <div style='margin-bottom: 12px; font-style: italic; padding-left: 15px; border-left: 2px solid #eee;'>« À l’occasion de VHS, je présenterai plusieurs vidéos réalisées au cours de ces dernières années. Je parlerai de mon fonctionnement de travail en lien avec mes obsessions, dérisoires et universelles, psychologico-métaphysiques et désuètes. Je profiterai de cette entrevue pour inviter <strong>Lies Dousnais</strong>, mathématicien et astrophysicien Bulgare, avec lequel je travaille actuellement à l’élaboration d’une encyclopédie de formes qui fera office d’exposition à la rentrée prochaine. »</div><div style='margin-bottom: 12px;'>Une discussion ouverte sera possible après chaque film projeté et/ou à la fin de l’entrevue.</div><div style='margin-bottom: 12px;'><strong>Au programme :</strong> analogie, forme parfaite, jeux d’enfants...</div><div style='margin-top: 40px; margin-bottom: 12px;'>Le travail de <strong>Mehdi Besnainou</strong> questionne avec humour et sarcasme les rites, codes et tendances actuelles de sa génération dans son aspect socio-culturel, métaphysique, religieux ou encore philosophique.</div><div style='margin-bottom: 12px;'>Que ce soit dans ses pensées les plus introspectives ou dérisoires sur la condition humaine, ses troubles et dilemmes face à l’hygienisme, au transhumanisme ou à sa société de consommation standardisée, il se caractérise par un jeu permanent entre langage oral, écrit et dessiné, répertoire journalier compulsif d’analogie formelles sur les mouvements du monde globalisé, à la manière d’un polymathe à l’ère du numérique.</div><div style='margin-bottom: 12px;'>Partant du dessin et de l’écriture, sa pratique artistique s’étend à tous les champs possibles de la création : la peinture, la vidéo, l’installation, la performance et la musique.</div><div style='margin-bottom: 12px;'>Comme matrice à ces proliférations, il développe depuis peu une forme spécifique : la <i>tv show</i>. Il présentait ainsi récemment au public du Palais de Tokyo le second épisode pilote de son projet vidéo : <i>Télé Palmtree</i>, dans lequel il joue la plupart des rôles dont celui du présentateur télé, lançant autant de jingles que de rubriques en tous genres, pubs, documentaire ou interview d’invités improbables.</div>
+
+----
+
+Flyer: img/vhs-mehdibesnainou-01.jpg
+
+----
+
+Uuid: z9ayrqpbjcju5dl3

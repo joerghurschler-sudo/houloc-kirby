@@ -1,5 +1,7 @@
 title: Artistes
 preset: page
+pages:
+  template: artist
 fields:
   title:
     label: Title

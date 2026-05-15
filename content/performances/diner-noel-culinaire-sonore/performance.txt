@@ -1,0 +1,48 @@
+Title: DÎNER DE NOËL 2017
+
+----
+
+Slug: diner-noel-culinaire-sonore
+
+----
+
+Eventdate: 2017-01-01
+
+----
+
+Info: 2017
+
+----
+
+Description: <div style='margin-bottom: 12px;'>CARTE BLANCHE À CELSIAN LANGLOIS</div>
+
+----
+
+Text: Carte blanche à Celsian Langlois pour une performance culinaire et sonore au Houloc.
+
+----
+
+Flyer: perf-diner-noel-culinaire-sonore-01.avif
+
+----
+
+Gallery:
+
+- src: perf-diner-noel-culinaire-sonore-02.avif
+  caption:
+- src: perf-diner-noel-culinaire-sonore-03.avif
+  caption:
+- src: perf-diner-noel-culinaire-sonore-04.avif
+  caption:
+- src: perf-diner-noel-culinaire-sonore-05.avif
+  caption:
+- src: perf-diner-noel-culinaire-sonore-06.avif
+  caption:
+- src: perf-diner-noel-culinaire-sonore-07.avif
+  caption:
+- src: perf-diner-noel-culinaire-sonore-08.avif
+  caption:
+
+----
+
+Uuid: oklsaagaawfkppfx

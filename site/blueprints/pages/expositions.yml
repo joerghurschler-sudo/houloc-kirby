@@ -1,0 +1,15 @@
+title: Expositions
+preset: page
+pages:
+  template: exposition
+  num:
+    mode: default
+  status:
+    listed: "Publiziert"
+    unlisted: "Versteckt"
+    draft: "Entwurf"
+fields:
+  title:
+    label: Title
+    type: text
+    readonly: true

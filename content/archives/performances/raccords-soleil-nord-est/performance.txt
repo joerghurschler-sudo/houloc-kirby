@@ -1,18 +1,33 @@
 Title: RACCORDS - SOLEIL NORD-EST
+
 ----
-Eventdate: 2020-11-01
-----
+
 Slug: raccords-soleil-nord-est
+
 ----
+
+Eventdate: 2020-11-01
+
+----
+
 Info: novembre 2020
+
 ----
+
 Description: <div style='margin-bottom: 12px;'>CARTE BLANCHE à HBT</div>
+
 ----
+
 Text: <div style='margin-bottom: 12px;'>Dix-huit artistes pour un музыкант, и la volonté pour HBT (Dement3d) de remettre en jeu ses improvisations électroniques en piochant dans les projets plastiques qui n'ont jamais vu le jour au Houloc.</div><div style='margin-bottom: 12px;'>De ces collaborations multiples, naît un concert où s'arrangent performances sonores и physiques, images défilantes et danses inavouées, avec la volonté de s'activer ensemble.</div><div style='margin-bottom: 12px;'><a href='https://soundcloud.com/hbtdement3d' target='_blank' style='display: block; margin-bottom: 4px;'>Soundcloud : hbtdement3d</a><a href='https://open.spotify.com/artist/0...' target='_blank' style='display: block;'>Spotify : HBT</a></div><div style='margin-bottom: 12px;'>Cultivant des équilibres instables, HBT est en perpétuelle fuite en avant pour échapper aux codes de la musique électronique, techno, et autres musiques expérimentales. Le désir de s'en défaire étabit un équilibre entre un esprit fédérateur et très ouvert, y compris à des influences plus classiques/contemporaines, jazz, ou même punk/ coldwave. HBT développe une esthétique étrange où viennent se heurter des drones bruyants et des compositions au piano, des séquences mécaniques avec des improvisations spontanées, des rythmiques hybrides et décalées viennent rencontrer d'autres éléments rigides et résolument techno. Une approche urgente et impulsive qui ose les collisions, les dissonances et les prises de risques inconsidérées.</div><div style='margin-bottom: 12px;'>Depuis 2016, Soleil Nord-Est réunit de manière non exhaustive des lieux contribuant au renouveau créatif du Nord Est Parisien, formant une galaxie d'initiatives coopérantes ayant en commun un territoire, l'indépendance de leur programmation et le désir de donner la parole.</div><div style='margin-bottom: 12px;'>Investissant des lieux souvent hors normes, qu'ils soient squats, artist-run space, tiers-lieux culturels ou friches urbaines, ils cherchent à réinventer la façon dont la création se vit au jour le jour, avec liberté, dans des pratiques inclusives et bienveillantes.</div><div style='font-style: italic; font-size: 0.85em;'>Photos : Adrien Thibault</div>
+
 ----
+
 Flyer: perf-raccords-soleil-nord-est-02.avif
+
 ----
+
 Gallery:
+
 - src: perf-raccords-soleil-nord-est-03.avif
   caption:
 - src: perf-raccords-soleil-nord-est-04.avif
@@ -31,3 +46,7 @@ Gallery:
   caption:
 - src: perf-raccords-soleil-nord-est-11.avif
   caption:
+
+----
+
+Uuid: njl4yl1ellvedvub

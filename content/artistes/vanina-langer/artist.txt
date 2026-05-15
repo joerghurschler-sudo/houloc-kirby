@@ -26,13 +26,17 @@ Gallery:
   caption: Portrait Cléo Marguerite
 
 ----
+
 Bio: <div style='margin-bottom: 12px;'>Mon travail questionne notre relation à l'infini, du vivant et de l'espace. Son inconcevabilité pour notre esprit qui pense en termes de contenu/contenant, me fascine. Dans l'histoire de l'art, j'ai toujours été interpellée par la relation des figures au fond, arrière-plan mais aussi sens de l'œuvre, qui lorsqu'il s'agit d'un chef d'œuvre, fuit toujours ailleurs, laissant le spectateur dans un cheminement éternel.</div><div style='margin-bottom: 12px;'>Les sujets qui travaillent mes œuvres sont la femme, la nature et la culture du sens et d'une spiritualité dans la création d'images et de mythologies. Le motif du lien – ligne de fuite tout comme liane lancée dans sa course à la lumière, est un fil conducteur plastique et théorique.</div><div style='margin-bottom: 12px;'>Qu'il s'agisse de dessins ou d'installations, d'œuvres monumentales ou de microcosmes miniatures, je pars toujours d'une chute, d'un fragment ; tout se meut ensuite comme une plante. Je dessine, recouvre, coupe et pare jusqu'à une forme de cuisson. Les motifs se reproduisent pour être recouverts, retaillés, recousus, ré-parés… jusqu'à ce que le fond et la forme semblent rester en suspens.</div><div>J'accumule références et motifs par analogies jusqu'à une forme d'éclatement polysémique. Son mystère s'exprime souvent dans des œuvres totales proposant au spectateur une expérience polysensorielle. Les mythologies que je compose sur quelques années tendent de plus en plus vers une forme de fête.</div>
 
 ----
+
 Website: https://www.vaninalanger.com
 
 ----
+
 Instagram: https://www.instagram.com/vanina.langer/
 
 ----
-Uuid:
+
+Uuid: ya6as9m3lpypods6

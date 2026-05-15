@@ -1,0 +1,15 @@
+title: Archives VHS
+preset: page
+pages:
+  template: vhs
+  num:
+    mode: default
+  status:
+    listed: "Publiziert"
+    unlisted: "Versteckt"
+    draft: "Entwurf"
+fields:
+  title:
+    label: Title
+    type: text
+    readonly: true

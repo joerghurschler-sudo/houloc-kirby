@@ -2,31 +2,6 @@ Title: Mathieu Roquigny
 
 ----
 
-Gallery:
-
--
-  image:
-    - Mathieu-Roquigny_1.jpg
-  caption:
--
-  image:
-    - Mathieu-Roquigny_2.jpg
-  caption:
--
-  image:
-    - Mathieu-Roquigny_3.jpg
-  caption:
--
-  image:
-    - Mathieu-Roquigny_4.jpg
-  caption:
--
-  image:
-    - Mathieu-Roquigny_5.jpg
-  caption:
-
-----
-
 Bio: <div style='margin-bottom: 12px;'><strong>Mathieu Roquigny</strong> entreprend une démarche où hasard, quotidien et humour entrent en interaction. Le jeu, le détournement d'objets mais surtout l'instinct de collectionneur sont des constantes de son travail qui se construit à travers l'ordinaire.</div><div style='margin-bottom: 12px;'>L'usage d'un vocabulaire formel minimal et de matériaux modestes confère à ses œuvres une apparente simplicité qui ne fait que renforcer leur redoutable efficacité. Mathieu pénètre en effet un champ performatif où tout ce qui l'entoure peut être soumis à une seconde lecture, à une tout autre interprétation, intensément plus profonde et essentielle.</div><div style='margin-bottom: 12px;'>Cette impression de créer tout en passant le temps, en s'arrêtant sur des fragments de l'éphémère et du banal, tout en révélant leur pouvoir vital, dégage une insatiable sensation de fragilité et, étrangement, d'attirante et de joyeuse beauté.</div><div style='margin-bottom: 12px; font-style: italic;'>C'est cette polysémie qui donne toute sa richesse et son originalité à l'œuvre de Mathieu Roquigny.</div><div style='margin-top: 12px; font-style: italic;'>— Pauline Guelaud</div>
 
 ----
@@ -39,4 +14,29 @@ Instagram: https://www.instagram.com/mathieuroquigny/
 
 ----
 
-Uuid:
+Gallery:
+
+- 
+  image:
+    - file://pzubn4bft6klepuu
+  caption: ""
+- 
+  image:
+    - file://mfaozykc7hd9tiw4
+  caption: ""
+- 
+  image:
+    - file://9c9e75uml6rh1fnu
+  caption: ""
+- 
+  image:
+    - file://yeurme2m3pifonun
+  caption: ""
+- 
+  image:
+    - file://olzpczqvtevjxhcu
+  caption: ""
+
+----
+
+Uuid: ub9ouevlddarbdw3

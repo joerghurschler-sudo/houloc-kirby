@@ -1,15 +1,33 @@
 Title: PREMIÈRE FÊTE (2) - SOLEIL NORD-EST
+
 ----
-Eventdate: 2021-10-15
-----
+
 Slug: premiere-fete-soleil-nord-est
+
 ----
+
+Eventdate: 2021-10-15
+
+----
+
 Info: 15 octobre 2021
+
 ----
+
 Description: <div style='margin-bottom: 12px;'>CARTE BLANCHE à COLLECTIF 16AM</div>
+
 ----
+
 Text: <div style='margin-bottom: 12px;'><strong>Première Fête²</strong><br><i>Toutes les raisons pour lesquelles je fais la fête sont toutes les raisons de ne pas faire la fête.</i></div><div style='margin-bottom: 12px;'>Dans le cadre du festival Soleil Nord Est, le collectif 16AM répond à l'invitation du Houloc en imaginant à l'échelle d'une soirée une narration articulant performances, créations radiophoniques et Dj sets, au travers des figures, motifs et mythologies des nuits de fête. Plaçant au coeur la mise en crise des pratiques de ses membres (critiques, curateur·ices, plasticiens, auteur·ices, performeur·ses) chacun·e se met au service des formes suscitées à partir des univers composites de Camille Trapier, Aurélie Faure, Samuel Belfond, Clément Douala, Ava Hervier et Arnaud Idelon et, peut-être le public sera-t-il aussi mobilisé pour faire advenir cette fête comme fiction partagée.</div><div style='margin-bottom: 12px; padding-left: 10px; border-left: 1px solid #ccc;'>• Atlas — Performance samplée<br>• Alcantara mon amour — Création radiophonique live<br>• Garçon caverne — Poésie pulsée<br>• Ava's Verden — Live<br>• Seumaine — Capsule de lecture</div><div>16AM, collectif à géométrie variable, est composé d'auteur·ices qui partagent la fête comme médium mettant en crise leur pratique artistique. Plaçant en son cœur l'écriture collaborative et la transdisciplinarité, le collectif interroge l'état de fête comme réconciliation des narrations et solitudes personnelles, en un espace temps donné, au profit d'une fiction commune.</div>
+
 ----
+
 Flyer: perf-premiere-fete-soleil-nord-est-01.jpg
+
 ----
-Gallery:
+
+Gallery: 
+
+----
+
+Uuid: copezqd0ufrj8eps

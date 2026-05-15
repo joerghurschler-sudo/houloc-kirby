@@ -18,13 +18,17 @@ Gallery:
   caption:
 
 ----
+
 Bio: <div style='margin-bottom: 12px;'><strong>Mélissa Boucher</strong> est une artiste Franco-Bolivienne diplômée des <strong>Beaux-Arts de Paris</strong> qui développe ses projets en photographie, vidéo et dans des éditions d'artiste.</div><div style='margin-bottom: 12px;'>Le fil conducteur qui relie ses différents projets est un questionnement en miroir portant sur la part du réel et le statut de l'image.</div><div style='margin-bottom: 12px;'>À travers ses photographies, elle cherche à capturer les potentialités narratives de scènes, d'espaces, ou d'arrangements intérieurs. Elle s'intéresse en particulier aux à côté, à la présence d'objets ou de formes en apparence secondaires ouvrant un espace de jeu entre le récit documentaire et la fiction.</div>
 
 ----
+
 Website: https://melissaboucher.fr/
 
 ----
+
 Instagram: https://www.instagram.com/meliszaboucher/
 
 ----
-Uuid:
+
+Uuid: aollchlerdojs0xd

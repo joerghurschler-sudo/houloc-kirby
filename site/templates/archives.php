@@ -54,21 +54,21 @@
     <div class="quad-scroll-container">
         <div class="scroll-column" id="col-expo">
             <h3 class="col-header">Expositions</h3>
-            <?php foreach($kirby->page('archives/expositions')->children()->sortBy('eventdate', 'desc') as $expo): ?>
+            <?php foreach($kirby->page('expositions')->children()->sortBy('eventdate', 'desc') as $expo): ?>
             <div class="archive-item" data-id="<?= $expo->slug() ?>" data-year=""><?= $expo->title() ?></div>
             <?php endforeach ?>
         </div>
 
         <div class="scroll-column" id="col-perf">
             <h3 class="col-header">Performances</h3>
-            <?php foreach($kirby->page('archives/performances')->children()->sortBy('eventdate', 'desc') as $perf): ?>
+            <?php foreach($kirby->page('performances')->children()->sortBy('eventdate', 'desc') as $perf): ?>
             <div class="archive-item" data-id="<?= $perf->slug() ?>" data-year=""><?= $perf->title() ?></div>
             <?php endforeach ?>
         </div>
 
         <div class="scroll-column" id="col-vhs">
             <h3 class="col-header">Archives VHS</h3>
-            <?php foreach($kirby->page('archives/vhs')->children()->sortBy('eventdate', 'desc') as $vhs): ?>
+            <?php foreach($kirby->page('vhs')->children()->sortBy('eventdate', 'desc') as $vhs): ?>
             <div class="archive-item" data-id="<?= $vhs->slug() ?>" data-year=""><?= $vhs->title() ?></div>
             <?php endforeach ?>
         </div>
@@ -146,15 +146,15 @@ function buildArchiveData($page) {
 }
 
 $expoData = [];
-foreach ($kirby->page('archives/expositions')->children()->sortBy('eventdate', 'desc') as $p) {
+foreach ($kirby->page('expositions')->children()->sortBy('eventdate', 'desc') as $p) {
     $expoData[] = buildArchiveData($p);
 }
 $perfData = [];
-foreach ($kirby->page('archives/performances')->children()->sortBy('eventdate', 'desc') as $p) {
+foreach ($kirby->page('performances')->children()->sortBy('eventdate', 'desc') as $p) {
     $perfData[] = buildArchiveData($p);
 }
 $vhsData = [];
-foreach ($kirby->page('archives/vhs')->children()->sortBy('eventdate', 'desc') as $p) {
+foreach ($kirby->page('vhs')->children()->sortBy('eventdate', 'desc') as $p) {
     $vhsData[] = buildArchiveData($p);
 }
 echo json_encode([
