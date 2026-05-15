@@ -7,6 +7,12 @@ fields:
   eventdate:
     label: Event Date (YYYY-MM-DD, for sorting)
     type: date
+  flyer:
+    label: Flyer Bild
+    type: files
+    max: 1
+    query: page.images
+    help: Wähle das Flyer-Bild aus den hochgeladenen Dateien
   info:
     label: Info (date line)
     type: text
@@ -17,7 +23,7 @@ fields:
     label: Text (HTML allowed)
     type: textarea
   gallery:
-    label: Bilder
+    label: Galerie
     type: structure
     fields:
       image:

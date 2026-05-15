@@ -7,16 +7,25 @@ $text = $page->text()->value();
 // Get all image files from page folder via Kirby Files API
 $allFiles = $page->files()->sortBy('modified', 'desc');
 
-// Identify flyer: use Flyer field from content if it exists and matches a real file
-$flyerVal = $page->flyer()->value();
+// Identify flyer: try Kirby file field first, fall back to text field with basename
 $flyerFile = null;
 $galleryFiles = [];
-
-if ($flyerVal) {
-    // The Flyer field stores "img/filename.jpg" (legacy prefix)
-    // On disk the file is just "filename.jpg" without the img/ prefix
-    $flyerBasename = basename($flyerVal);
-    $flyerFile = $page->file($flyerBasename);
+$flyerField = $page->flyer();
+if ($flyerField) {
+    // Try as Kirby files field (type: files in blueprint)
+    try {
+        $flyerFile = $flyerField->toFile();
+    } catch (\Exception $e) {
+        $flyerFile = null;
+    }
+}
+if (!$flyerFile) {
+    // Fallback: old text field format "img/filename.jpg"
+    $flyerVal = $page->flyer()->value();
+    if ($flyerVal) {
+        $flyerBasename = basename($flyerVal);
+        $flyerFile = $page->file($flyerBasename);
+    }
 }
 
 foreach ($allFiles as $f) {

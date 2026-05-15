@@ -108,14 +108,25 @@
 window.kirbyArchiveData = <?php
 function buildArchiveData($page) {
     $allFiles = $page->files()->sortBy('modified', 'desc');
-    $flyerVal = $page->flyer()->value();
+    // Try Kirby file field first, fall back to text field with basename
     $flyerFile = null;
     $flyerUrl = '';
     $images = [];
     
-    if ($flyerVal) {
-        $flyerBasename = basename($flyerVal);
-        $flyerFile = $page->file($flyerBasename);
+    $flyerField = $page->flyer();
+    if ($flyerField) {
+        try {
+            $flyerFile = $flyerField->toFile();
+        } catch (\Exception $e) {
+            $flyerFile = null;
+        }
+    }
+    if (!$flyerFile) {
+        $flyerVal = $page->flyer()->value();
+        if ($flyerVal) {
+            $flyerBasename = basename($flyerVal);
+            $flyerFile = $page->file($flyerBasename);
+        }
     }
     
     foreach ($allFiles as $f) {
