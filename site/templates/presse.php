@@ -47,6 +47,7 @@
                 <div style="flex: 1;">
                     <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;"><?= esc($article->title()) ?></h3>
                     <small style="color: #666;"><?= esc($article->author()) ?></small>
+                    <div style="font-size: 0.85rem; color: #999; margin-top: 6px;"><?= esc($article->date()) ?></div>
 <?php if ($article->description()->isNotEmpty()): ?>
                     <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;"><?= esc($article->description()) ?></p>
 <?php endif; ?>
