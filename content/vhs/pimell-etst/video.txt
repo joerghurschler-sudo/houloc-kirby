@@ -38,9 +38,6 @@ Gallery:
   image:
     - file://vu3tilvhv0qlsfah
   caption: ""
-- 
-  image: [ ]
-  caption: NICE
 
 ----
 
