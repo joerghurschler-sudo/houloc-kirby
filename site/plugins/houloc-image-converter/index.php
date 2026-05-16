@@ -6,13 +6,16 @@
  * Konvertiert hochgeladene Bilder automatisch in AVIF.
  * Benutzt libsvtav1 (schnell, gute Qualität) — max 1920px, CRF 25 (~JPEG 80%).
  *
- * Einfach: JPG/PNG/WebP → AVIF im selben Ordner.
- * Das Original bleibt erhalten, damit Gallery-Referenzen und File-Picker
- * weiterhin funktionieren. Das AVIF liegt bereit für zukünftige Nutzung.
+ * Ablauf:
+ * 1. JPG/PNG/WebP → AVIF via ffmpeg (temp ausserhalb Content-Ordner)
+ * 2. File::create() — Kirby registriert das AVIF inkl. UUID, Metadaten, File-Picker
+ * 3. Original via $file->delete() löschen
  */
 
 class HoulocImageConverter
 {
+    protected static $updating = false;
+
     private const MAX_WIDTH = 1920;
     private const AVIF_CRF = 25;
 
@@ -26,6 +29,10 @@ class HoulocImageConverter
 
     public static function onFileCreate($file)
     {
+        if (self::$updating) {
+            return;
+        }
+
         $page = $file->page();
         if (!$page || !in_array($page->intendedTemplate()->name(), self::TARGET_TEMPLATES)) {
             return;
@@ -37,23 +44,49 @@ class HoulocImageConverter
         }
 
         $srcPath = $file->root();
-        $dir = dirname($srcPath);
-        $base = pathinfo($srcPath, PATHINFO_FILENAME);
-        $base = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
-        $avifPath = $dir . '/' . $base . '.avif';
+        $dir     = dirname($srcPath);
+        $base    = pathinfo($srcPath, PATHINFO_FILENAME);
+        $base    = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
 
-        if (file_exists($avifPath)) {
+        // Prüfen ob AVIF bereits existiert (sollte nicht, aber sicher)
+        if (file_exists($dir . '/' . $base . '.avif')) {
             return;
         }
 
+        // Schritt 1: Konvertieren → temp (ausserhalb Content-Ordner!)
         $tempPath = sys_get_temp_dir() . '/houloc-' . $base . '.avif';
+        if (file_exists($tempPath)) {
+            @unlink($tempPath);
+        }
 
         if (!self::convertToAvif($srcPath, $tempPath)) {
             @unlink($tempPath);
             return;
         }
 
-        rename($tempPath, $avifPath);
+        // Schritt 2: AVIF via Kirby File::create() registrieren
+        // Kirby kopiert die Datei aus temp in den Page-Ordner,
+        // erstellt UUID, Metadaten, Content-Referenzen.
+        self::$updating = true;
+        try {
+            \Kirby\Cms\File::create([
+                'source'   => $tempPath,
+                'parent'   => $page,
+                'filename' => $base . '.avif',
+            ]);
+        } catch (\Throwable $e) {
+            @unlink($tempPath);
+            self::$updating = false;
+            return;
+        }
+        self::$updating = false;
+
+        // Temp löschen (Kirby hats kopiert)
+        @unlink($tempPath);
+
+        // Schritt 3: Original JPG/PNG löschen
+        // Gallery-Referenz zeigt jetzt auf das AVIF (via Kirby File::create())
+        $file->delete();
     }
 
     private static function convertToAvif($inputPath, $outputPath): bool
@@ -68,12 +101,15 @@ class HoulocImageConverter
             ? 'scale=' . self::MAX_WIDTH . ':-1'
             : 'scale=iw:ih';
 
+        $null = DIRECTORY_SEPARATOR === '\\' ? 'NUL' : '/dev/null';
+
         $cmd = sprintf(
-            'ffmpeg -y -i %s -vf %s -c:v libsvtav1 -crf %d %s 2>NUL',
+            'ffmpeg -y -i %s -vf %s -c:v libsvtav1 -crf %d %s 2>%s',
             escapeshellarg($inputPath),
             $scaleFilter,
             self::AVIF_CRF,
-            escapeshellarg($outputPath)
+            escapeshellarg($outputPath),
+            $null
         );
 
         exec($cmd, $output, $returnCode);
@@ -82,9 +118,12 @@ class HoulocImageConverter
 
     private static function getImageInfo($path): ?array
     {
+        $null = DIRECTORY_SEPARATOR === '\\' ? 'NUL' : '/dev/null';
+
         $cmd = sprintf(
-            'ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 %s 2>NUL',
-            escapeshellarg($path)
+            'ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 %s 2>%s',
+            escapeshellarg($path),
+            $null
         );
 
         $output = [];
