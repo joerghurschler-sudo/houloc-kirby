@@ -4,7 +4,7 @@
 $infoPage = $kirby->page('info');
 $partenairesPage = $kirby->page('info/partenaires');
 $aproposPage = $kirby->page('info/apropos');
-$pressePage = $kirby->page('info/presse');
+$pressePage = $kirby->page('presse');
 $newsletterAction = $infoPage ? $infoPage->newsletterAction()->or('') : '';
 
 $infoData = [];
@@ -49,7 +49,7 @@ if ($partenairesPage) {
 if ($pressePage) {
     // Skip if currently rendering the presse page itself (avoids recursion)
     $currentPage = page();
-    if (!$currentPage || $currentPage->uri() !== 'info/presse') {
+    if (!$currentPage || $currentPage->uri() !== 'presse') {
     $presseArticles = $pressePage->children()->map(function ($a) {
     $dateParts = explode('/', $a->date()->or('01/01/1970'));
     $timestamp = mktime(0, 0, 0, (int)$dateParts[1], (int)$dateParts[0], (int)$dateParts[2]);
@@ -68,12 +68,14 @@ foreach ($presseArticles as $a) {
             }
             $presseContent .= "<div style=\"flex: 1;\">";
             $presseContent .= "<h3 style=\"font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;\">" . esc($a->title()) . "</h3>";
-            $presseContent .= "<small style=\"color: #666;\">" . esc($a->publication()) . "</small>";
+            $presseContent .= "<small style=\"color: #666;\">" . esc($a->author()) . "</small>";
             if ($a->description()->isNotEmpty()) {
                 $presseContent .= "<p style=\"margin-top: 12px; font-size: .95rem; line-height: 1.7; text-align: justify; hyphens: auto;\">" . esc($a->description()) . "</p>";
             }
             if ($a->linkUrl()->isNotEmpty()) {
-                $linkText = $a->linkText()->isNotEmpty() ? esc($a->linkText()) : esc($a->linkUrl());
+                $linkType = $a->linkType()->or('article')->value();
+                $linkLabels = ['article' => 'Lire l\'article →', 'pdf' => 'Télécharger le PDF →', 'podcast' => 'Écouter le podcast →'];
+                $linkText = $linkLabels[$linkType] ?? 'Lire la suite →';
                 $presseContent .= "<a href=\"" . esc($a->linkUrl()) . "\" target=\"_blank\" style=\"color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;\">" . $linkText . "</a>";
             }
             $presseContent .= "</div></div>";

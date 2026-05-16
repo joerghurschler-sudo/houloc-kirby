@@ -1,28 +1,11 @@
 title: Presse
-preset: custom
+preset: page
+pages:
+  template: article
+  num:
+    mode: default
 fields:
   title:
-    label: Title
+    label: Titre
     type: text
-  subtitle:
-    label: Subtitle
-    type: text
-  articles:
-    label: Articles
-    type: structure
-    fields:
-      title:
-        label: Article Title
-        type: text
-      auteur:
-        label: Auteur
-        type: text
-      date:
-        label: Date
-        type: text
-      description:
-        label: Description
-        type: textarea
-      link:
-        label: Link URL
-        type: url
+    readonly: true

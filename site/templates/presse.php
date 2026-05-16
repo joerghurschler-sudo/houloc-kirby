@@ -22,7 +22,7 @@
     </nav>
     <section id="presse-list" class="shape">
         <div class="presse-container">
-<?php foreach ($page->children() as $article): ?>
+<?php foreach ($page->children()->sortBy('date', 'desc') as $article): ?>
             <div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
 <?php
     $coverVal = $article->cover()->value();
@@ -34,12 +34,16 @@
 <?php endif; ?>
                 <div style="flex: 1;">
                     <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;"><?= esc($article->title()) ?></h3>
-                    <small style="color: #666;"><?= esc($article->publication()) ?></small>
+                    <small style="color: #666;"><?= esc($article->author()) ?></small>
 <?php if ($article->description()->isNotEmpty()): ?>
                     <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;"><?= esc($article->description()) ?></p>
 <?php endif; ?>
-<?php if ($article->linkUrl()->isNotEmpty()): ?>
-                    <a href="<?= esc($article->linkUrl()) ?>" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;"><?= esc($article->linkText()->or('Lire la suite →')) ?></a>
+<?php if ($article->linkUrl()->isNotEmpty()):
+    $lt = $article->linkType()->or('article')->value();
+    $labels = ['article' => 'Lire l\'article →', 'pdf' => 'Télécharger le PDF →', 'podcast' => 'Écouter le podcast →'];
+    $label = $labels[$lt] ?? 'Lire la suite →';
+?>
+                    <a href="<?= esc($article->linkUrl()) ?>" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;"><?= $label ?></a>
 <?php endif; ?>
                 </div>
             </div>

@@ -1,29 +1,33 @@
 title: Presse-Artikel
 preset: custom
+files:
+  template: artist
 fields:
   title:
-    label: Title
+    label: Titre de l'article
     type: text
-  publication:
-    label: Publication
+  author:
+    label: Auteur / Publication
     type: text
   date:
-    label: Date
+    label: Date (DD/MM/YYYY)
     type: text
   cover:
-    label: Cover Image
+    label: Image de couverture
     type: files
     max: 1
     query: page.images
   description:
     label: Description
     type: textarea
-  linkText:
-    label: Link Text
-    type: text
+  linkType:
+    label: Type de lien
+    type: select
+    default: article
+    options:
+      article: Article (lire)
+      pdf: PDF (télécharger)
+      podcast: Podcast (écouter)
   linkUrl:
-    label: Link URL
-    type: text
-  isPdf:
-    label: Is PDF Link?
-    type: toggle
+    label: URL du lien
+    type: url

@@ -1,0 +1,25 @@
+Title: PRÉSENT.E
+
+----
+
+Author: Par Camille Bardin - 03/07/2020
+
+----
+
+Date: 03/07/2020
+
+----
+
+Cover: presse-boys-dont-cry-2020.jpg
+
+----
+
+Description: "Podcast avec Jean Claracq, Lenny Rébéré, Mathieu Roquigny et Romain Vicari. \"Il ne faudrait pas pleurer, ne pas jouer à la poupée, ne jamais se montrer vulnérable, ne pas être trop féminin, ne pas avoir peur.\""
+
+----
+
+LinkType: podcast
+
+----
+
+LinkUrl: https://soundcloud.com/camillebardin/jean-clarcq-lenny-rebere-mathieu-roquigny-et-romain-vicari-13

@@ -6,10 +6,8 @@
  * Konvertiert hochgeladene Bilder automatisch in AVIF.
  * Benutzt libsvtav1 (schnell, gute Qualität) — max 1920px, CRF 25 (~JPEG 80%).
  *
- * Ablauf:
- * 1. JPG/PNG/WebP → AVIF via ffmpeg (temp ausserhalb Content-Ordner)
- * 2. File::create() — Kirby registriert das AVIF inkl. UUID, Metadaten, File-Picker
- * 3. Original via $file->delete() löschen
+ * Einfach: JPG/PNG/WebP → AVIF im selben Ordner (via File::create()).
+ * Das Original bleibt erhalten — Gallery-Referenzen bleiben gültig.
  */
 
 class HoulocImageConverter
@@ -44,16 +42,12 @@ class HoulocImageConverter
         }
 
         $srcPath = $file->root();
-        $dir     = dirname($srcPath);
         $base    = pathinfo($srcPath, PATHINFO_FILENAME);
         $base    = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
 
-        // Prüfen ob AVIF bereits existiert (sollte nicht, aber sicher)
-        if (file_exists($dir . '/' . $base . '.avif')) {
-            return;
-        }
+        $avifFilename = $base . '.avif';
 
-        // Schritt 1: Konvertieren → temp (ausserhalb Content-Ordner!)
+        // Nur konvertieren wenn AVIF noch nicht existiert
         $tempPath = sys_get_temp_dir() . '/houloc-' . $base . '.avif';
         if (file_exists($tempPath)) {
             @unlink($tempPath);
@@ -64,15 +58,13 @@ class HoulocImageConverter
             return;
         }
 
-        // Schritt 2: AVIF via Kirby File::create() registrieren
-        // Kirby kopiert die Datei aus temp in den Page-Ordner,
-        // erstellt UUID, Metadaten, Content-Referenzen.
+        // AVIF via Kirby registrieren (File::create() managed UUID + Metadaten)
         self::$updating = true;
         try {
             \Kirby\Cms\File::create([
                 'source'   => $tempPath,
                 'parent'   => $page,
-                'filename' => $base . '.avif',
+                'filename' => $avifFilename,
             ]);
         } catch (\Throwable $e) {
             @unlink($tempPath);
@@ -81,12 +73,8 @@ class HoulocImageConverter
         }
         self::$updating = false;
 
-        // Temp löschen (Kirby hats kopiert)
         @unlink($tempPath);
-
-        // Schritt 3: Original JPG/PNG löschen
-        // Gallery-Referenz zeigt jetzt auf das AVIF (via Kirby File::create())
-        $file->delete();
+        // Original bleibt — Gallery-Referenzen, File-Picker, alles funktioniert
     }
 
     private static function convertToAvif($inputPath, $outputPath): bool
