@@ -1,0 +1,34 @@
+Title: pimell etst
+
+----
+
+Eventdate: 2026-07-28
+
+----
+
+Flyer: - file://nqqttdvemsz8epji
+
+----
+
+Info: kdsdk
+
+----
+
+Description: dkf
+
+----
+
+Text: efdk
+
+----
+
+Gallery:
+
+- 
+  image:
+    - file://kqnvcj1pkf0nb2e8
+  caption: ""
+
+----
+
+Uuid: wpt5pqtz62wnixy0

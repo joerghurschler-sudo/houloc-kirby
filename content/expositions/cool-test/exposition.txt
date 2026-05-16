@@ -1,0 +1,37 @@
+Title: cool test
+
+----
+
+Eventdate: 2026-03-25
+
+----
+
+Flyer: - file://tk1oupgxkgcum3tn
+
+----
+
+Info: asddo
+
+----
+
+Description: kkl
+
+----
+
+Text: ll
+
+----
+
+Gallery:
+
+- 
+  image: [ ]
+  caption: ""
+- 
+  image:
+    - file://zeudffi567bmjhzt
+  caption: ""
+
+----
+
+Uuid: sfypzkq2omrc6kx7

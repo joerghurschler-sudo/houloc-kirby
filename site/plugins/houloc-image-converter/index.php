@@ -55,6 +55,9 @@ class HoulocImageConverter
             return;
         }
 
+        // Dateiname VOR dem Löschen sichern (danach ist $file-Objekt invalid)
+        $oldFilename = $file->filename();
+
         // Original löschen
         self::$updating = true;
         try {
@@ -64,7 +67,7 @@ class HoulocImageConverter
         }
 
         // Content-File patchen: alte Referenz (foto.jpg) → neue (foto.avif)
-        self::updateContentReference($page, $file->filename(), $base . '.avif');
+        self::updateContentReference($page, $oldFilename, $base . '.avif');
     }
 
     private static function updateContentReference($page, $oldFilename, $newFilename)
@@ -91,7 +94,8 @@ class HoulocImageConverter
         }
 
         foreach ($candidates as $contentFile) {
-            if (!file_exists($contentFile)) {
+            // Sicherheitshalber: echte Datei? (Nicht Directory)
+            if (!is_file($contentFile)) {
                 continue;
             }
 
