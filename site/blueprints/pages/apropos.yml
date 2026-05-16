@@ -1,14 +1,23 @@
 title: À Propos
 preset: custom
+files:
+  type: files
+  label: Images
+  help: Les images uploadées sont auto-converties en AVIF.
 fields:
   title:
-    label: Title
+    label: Titre
     type: text
   cover:
-    label: Cover Image
+    label: Image de couverture
     type: files
     max: 1
     query: page.images
   text:
-    label: Text (| für Absätze)
+    label: Texte (| pour séparer les paragraphes)
     type: textarea
+    buttons:
+      - bold
+      - italic
+      - link
+      - |

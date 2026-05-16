@@ -1,8 +1,12 @@
 title: Partenaire
 preset: custom
+files:
+  type: files
+  label: Logo
+  help: Le logo uploadé est auto-converti en AVIF.
 fields:
   title:
-    label: Name
+    label: Nom
     type: text
   logo:
     label: Logo
@@ -10,5 +14,5 @@ fields:
     max: 1
     query: page.images
   link:
-    label: Website URL
+    label: Site Web
     type: url

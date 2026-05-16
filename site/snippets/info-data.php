@@ -2,8 +2,8 @@
 // Build infoData from Kirby subpages (info/apropos, info/partenaires, info/presse)
 // This snippet is included in header.php so window.infoData is available on all pages.
 $infoPage = $kirby->page('info');
-$partenairesPage = $kirby->page('info/partenaires');
-$aproposPage = $kirby->page('info/apropos');
+$partenairesPage = $kirby->page('partenaires');
+$aproposPage = $kirby->page('apropos');
 $pressePage = $kirby->page('presse');
 $newsletterAction = $infoPage ? $infoPage->newsletterAction()->or('') : '';
 
@@ -12,16 +12,30 @@ $infoData = [];
 if ($aproposPage) {
     $aproposTitle = $aproposPage->title()->or('À PROPOS')->value();
     $aproposContent = '';
-    $coverVal = $aproposPage->cover()->value();
-    if ($coverVal) {
-        $coverFile = $aproposPage->file($coverVal);
-        $coverUrl = $coverFile ? $coverFile->url() : ($site->url() . '/media/img/' . rawurlencode($coverVal));
+    $coverUrl = '';
+    try {
+        $coverFile = $aproposPage->cover()->toFile();
+    } catch (\Throwable $e) {
+        $coverFile = null;
+    }
+    if ($coverFile) {
+        $coverUrl = $coverFile->url();
+    } else {
+        $coverVal = $aproposPage->cover()->value();
+        if ($coverVal) {
+            $f = $aproposPage->file($coverVal);
+            $coverUrl = $f ? $f->url() : ($site->url() . '/media/img/' . rawurlencode($coverVal));
+        }
+    }
+    if ($coverUrl) {
         $aproposContent .= "<img src=\"{$coverUrl}\" style=\"width:100%; border-radius: 20px; margin-top: 20px; margin-bottom:20px;\">";
     }
     $lines = $aproposPage->text()->split('|');
+    $aproposContent .= '<div style="font-size: 1.2rem; line-height: 1.7; text-align: justify; hyphens: auto;">';
     foreach ($lines as $line) {
-        $aproposContent .= "<p style=\"font-size: 1.2rem; line-height: 1.7; text-align: justify; hyphens: auto;\">" . html($line) . "</p>";
+        $aproposContent .= kt($line);
     }
+    $aproposContent .= '</div>';
     $infoData['apropos'] = ['title' => $aproposTitle, 'content' => $aproposContent];
 }
 
@@ -29,17 +43,26 @@ if ($partenairesPage) {
     $partenairesContent = "<div style=\"display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 30px;\">";
     foreach ($partenairesPage->children() as $p) {
         if ($p->logo()->isNotEmpty()) {
-            $logoFile = $p->logo()->value();
             $logoUrl = '';
-            $logoKirby = $p->file($logoFile);
+            try {
+                $logoKirby = $p->logo()->toFile();
+            } catch (\Throwable $e) {
+                $logoKirby = null;
+            }
+            if (!$logoKirby) {
+                $logoFile = $p->logo()->value();
+                $logoKirby = $p->file($logoFile);
+            }
             if ($logoKirby) {
                 $logoUrl = $logoKirby->url();
             } else {
-                $logoUrl = $site->url() . '/media/img/' . rawurlencode($logoFile);
+                $logoUrl = $site->url() . '/media/img/' . rawurlencode($logoFile ?? $p->logo()->value());
             }
-            $partenairesContent .= "<div style=\"display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;\">";
-            $partenairesContent .= "<img src=\"{$logoUrl}\" alt=\"Partenaire\" style=\"max-width: 100%; max-height: 80px; object-fit: contain;\">";
-            $partenairesContent .= "</div>";
+            if ($logoUrl) {
+                $partenairesContent .= "<div style=\"display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;\">";
+                $partenairesContent .= "<img src=\"{$logoUrl}\" alt=\"Partenaire\" style=\"max-width: 100%; max-height: 80px; object-fit: contain;\">";
+                $partenairesContent .= "</div>";
+            }
         }
     }
     $partenairesContent .= "</div>";

@@ -1,0 +1,11 @@
+title: Partenaires
+preset: page
+pages:
+  template: partenaire
+  num:
+    mode: default
+fields:
+  title:
+    label: Titre
+    type: text
+    readonly: true

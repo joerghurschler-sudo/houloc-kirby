@@ -1,8 +1,8 @@
 <?php
 $infoPage = $kirby->page('info');
-$aproposPage = $kirby->page('info/apropos');
-$pressePage = $kirby->page('info/presse');
-$partenairesPage = $kirby->page('info/partenaires');
+$aproposPage = $kirby->page('apropos');
+$pressePage = $kirby->page('presse');
+$partenairesPage = $kirby->page('partenaires');
 
 $aproposTitle = $aproposPage ? $aproposPage->title()->or('À PROPOS') : 'À PROPOS';
 $aproposLines = $aproposPage ? $aproposPage->text()->split('|') : [];

@@ -19,7 +19,7 @@ class HoulocImageConverter
 
     private const TARGET_TEMPLATES = [
         'exposition', 'performance', 'video',
-        'artist', 'home',
+        'artist', 'home', 'partenaire',
         'apropos', 'presse',
         'article',
     ];
