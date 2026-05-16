@@ -69,18 +69,38 @@ class HoulocImageConverter
 
     private static function updateContentReference($page, $oldFilename, $newFilename)
     {
-        $contentFile = $page->root() . '/' . $page->contentFileName();
-        if (!file_exists($contentFile)) {
-            return;
+        // Mögliche Content-Files: Hauptfile + _changes (Panel-Draft)
+        $candidates = [];
+
+        $dir = $page->root();
+        $cfn = $page->contentFileName();
+
+        if ($cfn) {
+            $candidates[] = $dir . '/' . $cfn;
+        } else {
+            $template = $page->intendedTemplate()->name();
+            $candidates[] = $dir . '/' . $template . '.txt';
         }
 
-        $oldContent = file_get_contents($contentFile);
-        // Nur Dateinamen ersetzen (nicht in Captions/Text — unwahrscheinlich dass
-        // ein Dateiname dort auftaucht, aber sicherheitshalber nur exakte Matches)
-        $newContent = str_replace($oldFilename, $newFilename, $oldContent);
+        // _changes/ draft auch patchen wenn vorhanden
+        $changesDir = $dir . '/_changes';
+        if (is_dir($changesDir)) {
+            foreach (glob($changesDir . '/*.txt') as $f) {
+                $candidates[] = $f;
+            }
+        }
 
-        if ($newContent !== $oldContent) {
-            file_put_contents($contentFile, $newContent);
+        foreach ($candidates as $contentFile) {
+            if (!file_exists($contentFile)) {
+                continue;
+            }
+
+            $oldContent = file_get_contents($contentFile);
+            $newContent = str_replace($oldFilename, $newFilename, $oldContent);
+
+            if ($newContent !== $oldContent) {
+                file_put_contents($contentFile, $newContent);
+            }
         }
     }
 
