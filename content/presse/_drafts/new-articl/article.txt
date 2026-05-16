@@ -1,0 +1,29 @@
+Title: new articl
+
+----
+
+Author: 
+
+----
+
+Date: 
+
+----
+
+Cover: 
+
+----
+
+Description: 
+
+----
+
+Linktype: article
+
+----
+
+Linkurl: 
+
+----
+
+Uuid: svvtc7xtnq96urki

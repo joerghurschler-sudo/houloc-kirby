@@ -18,8 +18,12 @@ Description: "Après huit ans passés à Aubervilliers, les artistes du Houloc s
 
 ----
 
-LinkType: article
+Linktype: article
 
 ----
 
-LinkUrl: https://laperle-paris.com/article_actualites/le-houloc-un-atelier-collectif-face-a-lincertitude-de-son-avenir/
+Linkurl: https://laperle-paris.com/article_actualites/le-houloc-un-atelier-collectif-face-a-lincertitude-de-son-avenir/
+
+----
+
+Uuid: alenko1vsifad9ql

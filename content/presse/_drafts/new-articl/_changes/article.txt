@@ -1,0 +1,33 @@
+Title: new articl
+
+----
+
+Author: joerg i beil
+
+----
+
+Date: 29/01/2034
+
+----
+
+Cover: - file://j2582v9kg6vtdbs9
+
+----
+
+Description: ddkdkdddk
+
+----
+
+Linktype: article
+
+----
+
+Linkurl: 
+
+----
+
+Uuid: svvtc7xtnq96urki
+
+----
+
+Lock: IPrVnuga

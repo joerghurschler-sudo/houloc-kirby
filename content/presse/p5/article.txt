@@ -18,8 +18,12 @@ Description: "Si depuis plusieurs décennies déjà, les lieux d'art autour de P
 
 ----
 
-LinkType: pdf
+Linktype: pdf
 
 ----
 
-LinkUrl: Presse/QDA_2021-01-22.pdf
+Linkurl: Presse/QDA_2021-01-22.pdf
+
+----
+
+Uuid: 87qxavwujqer1dvw

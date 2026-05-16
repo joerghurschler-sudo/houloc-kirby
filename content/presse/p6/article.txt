@@ -18,8 +18,12 @@ Description: "Et puis elle vient, enfin elle vient, furieuse et invoquée, elle 
 
 ----
 
-LinkType: article
+Linktype: article
 
 ----
 
-LinkUrl: https://yaci-international.com/sutures-pour-raccords/
+Linkurl: https://yaci-international.com/sutures-pour-raccords/
+
+----
+
+Uuid: f0ghoyfowm6nceu7

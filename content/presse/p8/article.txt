@@ -18,8 +18,12 @@ Description: "Podcast avec Jean Claracq, Lenny Rébéré, Mathieu Roquigny et Ro
 
 ----
 
-LinkType: podcast
+Linktype: podcast
 
 ----
 
-LinkUrl: https://soundcloud.com/camillebardin/jean-clarcq-lenny-rebere-mathieu-roquigny-et-romain-vicari-13
+Linkurl: https://soundcloud.com/camillebardin/jean-clarcq-lenny-rebere-mathieu-roquigny-et-romain-vicari-13
+
+----
+
+Uuid: dctjyi7grfzzopay

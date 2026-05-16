@@ -1,7 +1,5 @@
 title: Presse-Artikel
 preset: custom
-files:
-  template: artist
 fields:
   title:
     label: Titre de l'article
@@ -31,3 +29,13 @@ fields:
   linkUrl:
     label: URL du lien
     type: url
+    when:
+      linkType:
+        - article
+        - podcast
+  linkFile:
+    label: Fichier PDF
+    type: files
+    max: 1
+    when:
+      linkType: pdf

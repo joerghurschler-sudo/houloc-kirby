@@ -18,8 +18,12 @@ Description: "Un tabouret s'octroie le rôle de piédestal. Un fauteuil celui de
 
 ----
 
-LinkType: pdf
+Linktype: pdf
 
 ----
 
-LinkUrl: Presse/Le Houloc - Artais Artcontemporain - 29 septembre 2022.pdf
+Linkurl: Presse/Le Houloc - Artais Artcontemporain - 29 septembre 2022.pdf
+
+----
+
+Uuid: bg09x8qfkha9woff

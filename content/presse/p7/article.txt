@@ -18,8 +18,12 @@ Description: "Cet éventail pluridisciplinaire est le fondement de l'état d'esp
 
 ----
 
-LinkType: article
+Linktype: article
 
 ----
 
-LinkUrl: https://www.yellowoverpurple.com/blog/aubervilliers-le-succes-du-houloc-atelier-collectif-de-17-artistes-qui-reinventent-en-continu-les-cooperations-au-service-de-la-creation/
+Linkurl: https://www.yellowoverpurple.com/blog/aubervilliers-le-succes-du-houloc-atelier-collectif-de-17-artistes-qui-reinventent-en-continu-les-cooperations-au-service-de-la-creation/
+
+----
+
+Uuid: 0gstbxm165rnollf

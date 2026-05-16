@@ -18,8 +18,12 @@ Description: "De fait, l'invitation du centre d'art au Houloc pour investir le s
 
 ----
 
-LinkType: pdf
+Linktype: pdf
 
 ----
 
-LinkUrl: Presse/DP_Houloc_29_11_2021.pdf
+Linkurl: Presse/DP_Houloc_29_11_2021.pdf
+
+----
+
+Uuid: fqboj6oconqhemf1

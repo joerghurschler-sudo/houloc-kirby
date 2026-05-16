@@ -72,11 +72,20 @@ foreach ($presseArticles as $a) {
             if ($a->description()->isNotEmpty()) {
                 $presseContent .= "<p style=\"margin-top: 12px; font-size: .95rem; line-height: 1.7; text-align: justify; hyphens: auto;\">" . esc($a->description()) . "</p>";
             }
-            if ($a->linkUrl()->isNotEmpty()) {
+            if ($a->linkUrl()->isNotEmpty() || $a->linkFile()->isNotEmpty()) {
                 $linkType = $a->linkType()->or('article')->value();
                 $linkLabels = ['article' => 'Lire l\'article →', 'pdf' => 'Télécharger le PDF →', 'podcast' => 'Écouter le podcast →'];
                 $linkText = $linkLabels[$linkType] ?? 'Lire la suite →';
-                $presseContent .= "<a href=\"" . esc($a->linkUrl()) . "\" target=\"_blank\" style=\"color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;\">" . $linkText . "</a>";
+                $linkHref = '';
+                if ($linkType === 'pdf') {
+                    $linkFile = $a->linkFile()->toFile();
+                    $linkHref = $linkFile ? $linkFile->url() : '';
+                } else {
+                    $linkHref = $a->linkUrl()->value();
+                }
+                if ($linkHref) {
+                $presseContent .= "<a href=\"" . esc($linkHref) . "\" target=\"_blank\" style=\"color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;\">" . $linkText . "</a>";
+                }
             }
             $presseContent .= "</div></div>";
         }

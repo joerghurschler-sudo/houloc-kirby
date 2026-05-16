@@ -18,8 +18,12 @@ Description: "Interview croisé des équipes à l'occasion du festival inter-lie
 
 ----
 
-LinkType: article
+Linktype: article
 
 ----
 
-LinkUrl: ----
+Linkurl: \----
+
+----
+
+Uuid: tohbrhjvezoodr5w

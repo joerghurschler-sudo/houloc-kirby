@@ -18,8 +18,12 @@ Description: "Comment bien se sortir du confinement ? Les quatre manches de l'ex
 
 ----
 
-LinkType: article
+Linktype: article
 
 ----
 
-LinkUrl: https://www.artpress.com/2020/07/11/rebelote-en-quatre-manches/
+Linkurl: https://www.artpress.com/2020/07/11/rebelote-en-quatre-manches/
+
+----
+
+Uuid: ox6ruh31txewu2mn

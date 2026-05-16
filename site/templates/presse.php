@@ -38,13 +38,20 @@
 <?php if ($article->description()->isNotEmpty()): ?>
                     <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;"><?= esc($article->description()) ?></p>
 <?php endif; ?>
-<?php if ($article->linkUrl()->isNotEmpty()):
+<?php if ($article->linkUrl()->isNotEmpty() || $article->linkFile()->isNotEmpty()):
     $lt = $article->linkType()->or('article')->value();
     $labels = ['article' => 'Lire l\'article →', 'pdf' => 'Télécharger le PDF →', 'podcast' => 'Écouter le podcast →'];
     $label = $labels[$lt] ?? 'Lire la suite →';
+    if ($lt === 'pdf') {
+        $linkFile = $article->linkFile()->toFile();
+        $linkHref = $linkFile ? $linkFile->url() : '';
+    } else {
+        $linkHref = $article->linkUrl()->value();
+    }
+    if ($linkHref):
 ?>
-                    <a href="<?= esc($article->linkUrl()) ?>" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;"><?= $label ?></a>
-<?php endif; ?>
+                    <a href="<?= esc($linkHref) ?>" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;"><?= $label ?></a>
+<?php endif; endif; ?>
                 </div>
             </div>
 <?php endforeach; ?>
