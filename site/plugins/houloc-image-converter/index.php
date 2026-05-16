@@ -3,8 +3,12 @@
 /**
  * Houloc Image Converter Plugin
  * 
- * Converts uploaded images to AVIF when uploaded via Kirby Panel.
- * Uses libsvtav1 (fast, good quality) instead of libaom-av1 (slow).
+ * Konvertiert hochgeladene Bilder automatisch in AVIF.
+ * Benutzt libsvtav1 (schnell, gute Qualität) — max 1920px, CRF 25 (~JPEG 80%).
+ * Das konvertierte AVIF ersetzt das Original im Content-Ordner der Seite.
+ * 
+ * Kirby 5 Plugin: registriert sich via Kirby::plugin() — der Rückgabewert
+ * von index.php wird von Kirby ignoriert (F::loadOnce wirft ihn weg).
  */
 
 class HoulocImageConverter
@@ -13,8 +17,8 @@ class HoulocImageConverter
 
     private const MAX_WIDTH = 1920;
     private const AVIF_CRF = 25;
-    private const OUTPUT_DIR = 'media/img';
 
+    // Templates, die automatisch konvertieren sollen
     private const TARGET_TEMPLATES = [
         'exposition', 'performance', 'video',
         'artist', 'home',
@@ -29,30 +33,44 @@ class HoulocImageConverter
             return;
         }
 
+        // Nur Ziel-Templates verarbeiten
         $page = $file->page();
         if (!$page || !in_array($page->intendedTemplate()->name(), self::TARGET_TEMPLATES)) {
             return;
         }
 
+        // Nur Bilder verarbeiten
         $ext = strtolower($file->extension());
         if (!in_array($ext, self::SUPPORTED_EXTENSIONS)) {
             return;
         }
 
+        // Original-Pfad und Ziel-Pfad (gleicher Ordner, neue Extension)
         $srcPath = $file->root();
-        $outputFilename = self::getOutputFilename($srcPath);
-        $outputPath = self::getAbsolutePath(self::OUTPUT_DIR . '/' . $outputFilename);
+        $dir = dirname($srcPath);
+        $base = pathinfo($srcPath, PATHINFO_FILENAME);
+        $base = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
+        $outputPath = $dir . '/' . $base . '.avif';
 
+        // Nicht nochmal konvertieren wenn AVIF schon existiert
         if (file_exists($outputPath)) {
             return;
         }
 
+        // Konvertieren
         $converted = self::convertToAvif($srcPath, $outputPath);
         if (!$converted) {
             return;
         }
 
-        // Original is kept so Panel's files selector still works
+        // Original löschen (AVIF übernimmt den Platz)
+        // Verwende updating-Flag um Rekursion zu vermeiden
+        self::$updating = true;
+        try {
+            $file->delete();
+        } finally {
+            self::$updating = false;
+        }
     }
 
     private static function convertToAvif($inputPath, $outputPath)
@@ -104,25 +122,14 @@ class HoulocImageConverter
             'height' => (int) $parts[1]
         ];
     }
-
-    private static function getOutputFilename($inputPath)
-    {
-        $base = pathinfo($inputPath, PATHINFO_FILENAME);
-        $base = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
-        return $base . '.avif';
-    }
-
-    private static function getAbsolutePath($relativePath)
-    {
-        return kirby()->roots()->index() . '/' . $relativePath;
-    }
 }
 
-// Plugin registration — THIS is what makes the hook actually fire
-return [
+// Kirby 5: Plugin via static-Methode registrieren (return aus index.php
+// wird von Kirby ignoriert!)
+Kirby::plugin('houloc/image-converter', [
     'hooks' => [
         'file.create:after' => function ($file) {
             HoulocImageConverter::onFileCreate($file);
         }
     ]
-];
+]);
