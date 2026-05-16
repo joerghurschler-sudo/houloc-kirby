@@ -32,6 +32,10 @@ Gallery:
   image:
     - file://bqasxfjo8nwxdb0d
   caption: SENF
+- 
+  image:
+    - file://hg2lkiin3sira2q2
+  caption: boot
 
 ----
 

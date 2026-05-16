@@ -5,7 +5,8 @@
  * 
  * Konvertiert hochgeladene Bilder automatisch in AVIF.
  * Benutzt libsvtav1 (schnell, gute Qualität) — max 1920px, CRF 25 (~JPEG 80%).
- * Das konvertierte AVIF ersetzt das Original im Content-Ordner der Seite.
+ * Das AVIF wird neben dem Original im Content-Ordner abgelegt.
+ * Das Original bleibt erhalten — Gallery-Structure-Referenzen bleiben gültig.
  * 
  * Kirby 5 Plugin: registriert sich via Kirby::plugin() — der Rückgabewert
  * von index.php wird von Kirby ignoriert (F::loadOnce wirft ihn weg).
@@ -63,14 +64,8 @@ class HoulocImageConverter
             return;
         }
 
-        // Original löschen (AVIF übernimmt den Platz)
-        // Verwende updating-Flag um Rekursion zu vermeiden
-        self::$updating = true;
-        try {
-            $file->delete();
-        } finally {
-            self::$updating = false;
-        }
+        // Original bleibt erhalten — Gallery-Structure-Referenzen (image: - datei.jpg)
+        // verweisen auf das Original, nicht auf das AVIF. Kein Neu-Auswählen nötig.
     }
 
     private static function convertToAvif($inputPath, $outputPath)
