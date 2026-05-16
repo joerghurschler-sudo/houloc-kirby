@@ -54,7 +54,6 @@ class HoulocImageConverter
         }
 
         rename($tempPath, $avifPath);
-        // Original bleibt — Gallery-Referenzen funktionieren weiterhin
     }
 
     private static function convertToAvif($inputPath, $outputPath): bool
