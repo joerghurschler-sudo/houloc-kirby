@@ -65,19 +65,9 @@ class HoulocImageConverter
         $file->delete();
 
         // Temp → page-ordner als .avif
+        // Kein File::create() — Kirby discovered Files automatisch aus
+        // dem Content-Ordner. Beim nächsten Panel-Refresh ist es da.
         rename($tempPath, $avifPath);
-
-        // AVIF als Kirby-File registrieren (query: page.images zeigt es an)
-        self::$updating = true;
-        try {
-            \Kirby\Cms\File::create([
-                'source'   => $avifPath,
-                'parent'   => $page,
-                'filename' => $avifFilename,
-            ]);
-        } finally {
-            self::$updating = false;
-        }
     }
 
     /**
