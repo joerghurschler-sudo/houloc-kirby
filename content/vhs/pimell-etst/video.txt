@@ -26,14 +26,14 @@ Gallery:
 
 - 
   image: [ ]
-  caption: ""
-- 
-  image: [ ]
   caption: piummel colors
 - 
-  image:
-    - file://wzs65a5r8fugkoyo
+  image: [ ]
   caption: df
+- 
+  image:
+    - file://reypblcdsqkzjato
+  caption: cool
 
 ----
 

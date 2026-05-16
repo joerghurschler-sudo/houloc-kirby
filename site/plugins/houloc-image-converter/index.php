@@ -46,20 +46,16 @@ class HoulocImageConverter
         $base = pathinfo($srcPath, PATHINFO_FILENAME);
         $base = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
 
-        if (!self::isWorthConverting($base)) {
-            return;
-        }
-
-        $tempPath = $dir . '/.' . $base . '.conv';
+        $tempPath = sys_get_temp_dir() . '/houloc-' . $base . '.avif';
         $avifFilename = $base . '.avif';
         $avifPath = $dir . '/' . $avifFilename;
 
         // Schon konvertiert?
-        if (file_exists($avifPath) || file_exists($tempPath)) {
+        if (file_exists($avifPath)) {
             return;
         }
 
-        // Konvertieren → temp file
+        // Konvertieren → temp file (ausserhalb content-ordner!)
         if (!self::convertToAvif($srcPath, $tempPath)) {
             @unlink($tempPath);
             return;
@@ -68,11 +64,10 @@ class HoulocImageConverter
         // Original via Kirby API löschen
         $file->delete();
 
-        // Temp → final .avif
+        // Temp → page-ordner als .avif
         rename($tempPath, $avifPath);
 
-        // Neues Kirby File registrieren — so ist es sofort für die aktuelle
-        // Request verfügbar (File-Picker, Gallery-Referenz etc.)
+        // AVIF als Kirby-File registrieren (query: page.images zeigt es an)
         self::$updating = true;
         try {
             \Kirby\Cms\File::create([
