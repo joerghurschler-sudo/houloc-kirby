@@ -60,10 +60,17 @@ $presseContent = "<div class=\"presse-container\" style=\"display: flex; flex-di
 foreach ($presseArticles as $a) {
         if ($a->title()->isNotEmpty()) {
             $presseContent .= "<div class=\"presse-item\" style=\"display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;\">";
-            $coverVal = $a->cover()->value();
-            if ($coverVal) {
-                $coverFile = $a->file($coverVal);
-                $coverUrl = $coverFile ? $coverFile->url() : ($site->url() . '/media/img/' . rawurlencode($coverVal));
+            $coverFile = $a->cover()->toFile();
+            if ($coverFile) {
+                $coverUrl = $coverFile->url();
+            } else {
+                $coverVal = $a->cover()->value();
+                if ($coverVal) {
+                    $f = $a->file($coverVal);
+                    $coverUrl = $f ? $f->url() : ($site->url() . '/media/img/' . rawurlencode($coverVal));
+                }
+            }
+            if (!empty($coverUrl)) {
                 $presseContent .= "<img src=\"{$coverUrl}\" style=\"width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;\">";
             }
             $presseContent .= "<div style=\"flex: 1;\">";

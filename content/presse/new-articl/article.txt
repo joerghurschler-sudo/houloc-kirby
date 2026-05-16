@@ -22,16 +22,12 @@ Linktype: pdf
 
 ----
 
-Linkurl: 
-
-----
-
-Uuid: svvtc7xtnq96urki
-
-----
-
-Lock: IPrVnuga
+Linkurl: https://www.joesk.com
 
 ----
 
 Linkfile: 
+
+----
+
+Uuid: svvtc7xtnq96urki

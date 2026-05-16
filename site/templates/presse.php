@@ -25,10 +25,18 @@
 <?php foreach ($page->children()->sortBy('date', 'desc') as $article): ?>
             <div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
 <?php
-    $coverVal = $article->cover()->value();
-    if ($coverVal):
-        $f = $article->file($coverVal);
-        $url = $f ? $f->url() : ($site->url() . '/media/img/' . rawurlencode($coverVal));
+    $coverFile = $article->cover()->toFile();
+    if ($coverFile):
+        $url = $coverFile->url();
+    else:
+        // Legacy: Plain-Text-Referenz (vor File-Upload-Ära)
+        $coverVal = $article->cover()->value();
+        if ($coverVal):
+            $f = $article->file($coverVal);
+            $url = $f ? $f->url() : ($site->url() . '/media/img/' . rawurlencode($coverVal));
+        endif;
+    endif;
+    if (isset($url) && $url):
 ?>
                 <img src="<?= $url ?>" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
 <?php endif; ?>
