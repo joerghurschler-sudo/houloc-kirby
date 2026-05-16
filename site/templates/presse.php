@@ -33,12 +33,15 @@
     if ($coverFile):
         $url = $coverFile->url();
     else:
-        // Legacy: Plain-Text-Referenz (vor File-Upload-Ära)
-        $coverVal = $article->cover()->value();
-        if ($coverVal):
-            $f = $article->file($coverVal);
-            $url = $f ? $f->url() : ($site->url() . '/media/img/' . rawurlencode($coverVal));
-        endif;
+        // UUID nicht auflösbar → erstes Bild aus Page-Files nehmen
+        $firstImg = null;
+        foreach ($article->files() as $f) {
+            if (in_array($f->extension(), ['jpg','jpeg','png','gif','webp','avif'])) {
+                $firstImg = $f;
+                break;
+            }
+        }
+        $url = $firstImg ? $firstImg->url() : '';
     endif;
     if (isset($url) && $url):
 ?>

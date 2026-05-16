@@ -91,11 +91,15 @@ foreach ($presseArticles as $a) {
             if ($coverFile) {
                 $coverUrl = $coverFile->url();
             } else {
-                $coverVal = $a->cover()->value();
-                if ($coverVal) {
-                    $f = $a->file($coverVal);
-                    $coverUrl = $f ? $f->url() : ($site->url() . '/media/img/' . rawurlencode($coverVal));
+                // UUID nicht auflösbar → erstes Bild aus Page-Files
+                $firstImg = null;
+                foreach ($a->files() as $f) {
+                    if (in_array($f->extension(), ['jpg','jpeg','png','gif','webp','avif'])) {
+                        $firstImg = $f;
+                        break;
+                    }
                 }
+                $coverUrl = $firstImg ? $firstImg->url() : '';
             }
             if (!empty($coverUrl)) {
                 $presseContent .= "<img src=\"{$coverUrl}\" style=\"width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;\">";
