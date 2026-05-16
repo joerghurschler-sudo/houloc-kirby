@@ -29,10 +29,7 @@ fields:
   linkUrl:
     label: URL du lien
     type: url
-    when:
-      linkType:
-        - article
-        - podcast
+    help: Für PDF bitte das Datei-Feld unten verwenden
   linkFile:
     label: Fichier PDF
     type: files
