@@ -2,10 +2,12 @@
 
 /**
  * Houloc Image Converter Plugin
- * 
- * Konvertiert hochgeladene Bilder automatisch in AVIF.
+ *
+ * Zweiphasige Konvertierung: (1) AVIF neben Original legen beim Upload,
+ * (2) Content-File patchen + Original löschen beim Speichern der Seite.
+ * So ist die Gallery-Referenz garantiert schon geschrieben.
+ *
  * Benutzt libsvtav1 (schnell, gute Qualität) — max 1920px, CRF 25 (~JPEG 80%).
- * Das Original wird gelöscht, die Content-File-Referenz auf .avif umgebogen.
  */
 
 class HoulocImageConverter
@@ -21,7 +23,9 @@ class HoulocImageConverter
         'apropos', 'presse',
     ];
 
-    private const SUPPORTED_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp'];
+    private const SOURCE_EXTS = ['jpg', 'jpeg', 'png', 'webp'];
+
+    // === Phase 1: File Upload → AVIF konvertieren ===
 
     public static function onFileCreate($file)
     {
@@ -35,7 +39,7 @@ class HoulocImageConverter
         }
 
         $ext = strtolower($file->extension());
-        if (!in_array($ext, self::SUPPORTED_EXTENSIONS)) {
+        if (!in_array($ext, self::SOURCE_EXTS)) {
             return;
         }
 
@@ -43,49 +47,80 @@ class HoulocImageConverter
         $dir = dirname($srcPath);
         $base = pathinfo($srcPath, PATHINFO_FILENAME);
         $base = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
-        $outputPath = $dir . '/' . $base . '.avif';
+        $avifPath = $dir . '/' . $base . '.avif';
 
-        if (file_exists($outputPath)) {
+        if (file_exists($avifPath)) {
             return;
         }
 
-        // Konvertieren
-        $converted = self::convertToAvif($srcPath, $outputPath);
-        if (!$converted) {
-            return;
-        }
-
-        // Dateiname VOR dem Löschen sichern (danach ist $file-Objekt invalid)
-        $oldFilename = $file->filename();
-
-        // Original löschen
-        self::$updating = true;
-        try {
-            $file->delete();
-        } finally {
-            self::$updating = false;
-        }
-
-        // Content-File patchen: alte Referenz (foto.jpg) → neue (foto.avif)
-        self::updateContentReference($page, $oldFilename, $base . '.avif');
+        self::convertToAvif($srcPath, $avifPath);
     }
+
+    // === Phase 2: Page Update → Content patchen + Original löschen ===
+
+    public static function onPageUpdate($newPage, $oldPage)
+    {
+        if (self::$updating) {
+            return;
+        }
+
+        if (!in_array($newPage->intendedTemplate()->name(), self::TARGET_TEMPLATES)) {
+            return;
+        }
+
+        $dir = $newPage->root();
+
+        // Alle Source-Dateien (jpg/png/webp) im Page-Ordner finden
+        foreach (self::SOURCE_EXTS as $ext) {
+            foreach (glob($dir . '/*.' . $ext) as $srcPath) {
+                $base = pathinfo($srcPath, PATHINFO_FILENAME);
+                // Sonderzeichen aus dem Dateinamen entfernen (wie bei Konvertierung)
+                $cleanBase = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
+                $avifPath = $dir . '/' . $cleanBase . '.avif';
+
+                if (!file_exists($avifPath)) {
+                    continue;
+                }
+
+                $srcFilename = basename($srcPath);
+                $avifFilename = $cleanBase . '.avif';
+
+                // Content-File patchen
+                self::updateContentReference($newPage, $srcFilename, $avifFilename);
+
+                // Original löschen (nicht via Kirby API — das File-Objekt existiert
+                // evtl. nicht mehr, da wir Phase 2 erst beim Page-Save ausführen)
+                self::$updating = true;
+                try {
+                    unlink($srcPath);
+                    // Auch Kirby-Metadaten löschen
+                    $metaFile = $dir . '/' . $srcFilename . '.txt';
+                    if (file_exists($metaFile)) {
+                        unlink($metaFile);
+                    }
+                } finally {
+                    self::$updating = false;
+                }
+            }
+        }
+    }
+
+    // === Content-File patchen ===
 
     private static function updateContentReference($page, $oldFilename, $newFilename)
     {
-        // Mögliche Content-Files: Hauptfile + _changes (Panel-Draft)
+        $dir = $page->root();
         $candidates = [];
 
-        $dir = $page->root();
+        // Haupt-Content-File
         $cfn = $page->contentFileName();
-
         if ($cfn) {
             $candidates[] = $dir . '/' . $cfn;
         } else {
-            $template = $page->intendedTemplate()->name();
-            $candidates[] = $dir . '/' . $template . '.txt';
+            $candidates[] = $dir . '/' . $page->intendedTemplate()->name() . '.txt';
         }
 
-        // _changes/ draft auch patchen wenn vorhanden
+        // _changes/ Draft (Panel editiert im Draft-Modus)
         $changesDir = $dir . '/_changes';
         if (is_dir($changesDir)) {
             foreach (glob($changesDir . '/*.txt') as $f) {
@@ -94,7 +129,6 @@ class HoulocImageConverter
         }
 
         foreach ($candidates as $contentFile) {
-            // Sicherheitshalber: echte Datei? (Nicht Directory)
             if (!is_file($contentFile)) {
                 continue;
             }
@@ -107,6 +141,8 @@ class HoulocImageConverter
             }
         }
     }
+
+    // === AVIF-Konvertierung (libsvtav1) ===
 
     private static function convertToAvif($inputPath, $outputPath)
     {
@@ -129,7 +165,6 @@ class HoulocImageConverter
         );
 
         exec($cmd, $output, $returnCode);
-
         return $returnCode === 0 && file_exists($outputPath);
     }
 
@@ -159,12 +194,14 @@ class HoulocImageConverter
     }
 }
 
-// Kirby 5: Plugin via static-Methode registrieren (return aus index.php
-// wird von Kirby ignoriert!)
+// Kirby 5: Plugin via static-Methode registrieren
 Kirby::plugin('houloc/image-converter', [
     'hooks' => [
         'file.create:after' => function ($file) {
             HoulocImageConverter::onFileCreate($file);
-        }
+        },
+        'page.update:after' => function ($newPage, $oldPage) {
+            HoulocImageConverter::onPageUpdate($newPage, $oldPage);
+        },
     ]
 ]);

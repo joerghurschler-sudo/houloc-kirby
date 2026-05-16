@@ -28,6 +28,9 @@ Gallery:
   image:
     - file://kqnvcj1pkf0nb2e8
   caption: ""
+- 
+  image: [ ]
+  caption: nica
 
 ----
 
