@@ -1,10 +1,10 @@
 <?php
+
 /**
  * Houloc Image Converter Plugin
  * 
  * Converts uploaded images to AVIF when uploaded via Kirby Panel.
  * Uses libsvtav1 (fast, good quality) instead of libaom-av1 (slow).
- * Saves to media/img/ for ease of use.
  */
 
 class HoulocImageConverter
@@ -12,10 +12,9 @@ class HoulocImageConverter
     protected static $updating = false;
 
     private const MAX_WIDTH = 1920;
-    private const AVIF_CRF = 25;        // libsvtav1: 0-63, 25 ≈ JPEG 80% visually lossless
+    private const AVIF_CRF = 25;
     private const OUTPUT_DIR = 'media/img';
 
-    // Templates that should auto-convert uploaded images
     private const TARGET_TEMPLATES = [
         'exposition', 'performance', 'video',
         'artist', 'home',
@@ -30,19 +29,16 @@ class HoulocImageConverter
             return;
         }
 
-        // Only process files uploaded to target page templates
         $page = $file->page();
         if (!$page || !in_array($page->intendedTemplate()->name(), self::TARGET_TEMPLATES)) {
             return;
         }
 
-        // Only process images
         $ext = strtolower($file->extension());
         if (!in_array($ext, self::SUPPORTED_EXTENSIONS)) {
             return;
         }
 
-        // Check if already converted
         $srcPath = $file->root();
         $outputFilename = self::getOutputFilename($srcPath);
         $outputPath = self::getAbsolutePath(self::OUTPUT_DIR . '/' . $outputFilename);
@@ -51,7 +47,6 @@ class HoulocImageConverter
             return;
         }
 
-        // Convert to AVIF using libsvtav1 (fast encoder)
         $converted = self::convertToAvif($srcPath, $outputPath);
         if (!$converted) {
             return;
@@ -122,3 +117,12 @@ class HoulocImageConverter
         return kirby()->roots()->index() . '/' . $relativePath;
     }
 }
+
+// Plugin registration — THIS is what makes the hook actually fire
+return [
+    'hooks' => [
+        'file.create:after' => function ($file) {
+            HoulocImageConverter::onFileCreate($file);
+        }
+    ]
+];
