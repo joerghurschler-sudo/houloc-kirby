@@ -21,6 +21,7 @@ class HoulocImageConverter
         'exposition', 'performance', 'video',
         'artist', 'home',
         'apropos', 'presse',
+        'article',
     ];
 
     private const SOURCE_EXTS = ['jpg', 'jpeg', 'png', 'webp'];

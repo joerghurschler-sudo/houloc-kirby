@@ -18,7 +18,7 @@ Description: ddkdkdddk
 
 ----
 
-Linktype: article
+Linktype: podcast
 
 ----
 
@@ -31,3 +31,7 @@ Uuid: svvtc7xtnq96urki
 ----
 
 Lock: IPrVnuga
+
+----
+
+Linkfile: 
