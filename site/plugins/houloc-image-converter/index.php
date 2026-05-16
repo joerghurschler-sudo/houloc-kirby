@@ -3,11 +3,11 @@
 /**
  * Houloc Image Converter Plugin
  *
- * Zweiphasige Konvertierung: (1) AVIF neben Original legen beim Upload,
- * (2) Content-File patchen + Original löschen beim Speichern der Seite.
- * So ist die Gallery-Referenz garantiert schon geschrieben.
- *
+ * Konvertiert hochgeladene Bilder automatisch in AVIF.
  * Benutzt libsvtav1 (schnell, gute Qualität) — max 1920px, CRF 25 (~JPEG 80%).
+ *
+ * Ablauf: JPG konvertieren → Original löschen → AVIF via changeName() registrieren
+ * changeName() managed Content-Referenzen automatisch (gallery structure etc.)
  */
 
 class HoulocImageConverter
@@ -24,8 +24,6 @@ class HoulocImageConverter
     ];
 
     private const SOURCE_EXTS = ['jpg', 'jpeg', 'png', 'webp'];
-
-    // === Phase 1: File Upload → AVIF konvertieren ===
 
     public static function onFileCreate($file)
     {
@@ -47,104 +45,56 @@ class HoulocImageConverter
         $dir = dirname($srcPath);
         $base = pathinfo($srcPath, PATHINFO_FILENAME);
         $base = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
-        $avifPath = $dir . '/' . $base . '.avif';
 
-        if (file_exists($avifPath)) {
+        if (!self::isWorthConverting($base)) {
             return;
         }
 
-        self::convertToAvif($srcPath, $avifPath);
+        $tempPath = $dir . '/.' . $base . '.conv';
+        $avifFilename = $base . '.avif';
+        $avifPath = $dir . '/' . $avifFilename;
+
+        // Schon konvertiert?
+        if (file_exists($avifPath) || file_exists($tempPath)) {
+            return;
+        }
+
+        // Konvertieren → temp file
+        if (!self::convertToAvif($srcPath, $tempPath)) {
+            @unlink($tempPath);
+            return;
+        }
+
+        // Original via Kirby API löschen
+        $file->delete();
+
+        // Temp → final .avif
+        rename($tempPath, $avifPath);
+
+        // Neues Kirby File registrieren — so ist es sofort für die aktuelle
+        // Request verfügbar (File-Picker, Gallery-Referenz etc.)
+        self::$updating = true;
+        try {
+            \Kirby\Cms\File::create([
+                'source'   => $avifPath,
+                'parent'   => $page,
+                'filename' => $avifFilename,
+            ]);
+        } finally {
+            self::$updating = false;
+        }
     }
 
-    // === Phase 2: Page Update → Content patchen + Original löschen ===
-
-    public static function onPageUpdate($newPage, $oldPage)
+    /**
+     * Nützliche Namen haben meist 3+ Zeichen.
+     * "convert" oder "tmp" sind keine echten Uploads.
+     */
+    private static function isWorthConverting($base): bool
     {
-        if (self::$updating) {
-            return;
-        }
-
-        if (!in_array($newPage->intendedTemplate()->name(), self::TARGET_TEMPLATES)) {
-            return;
-        }
-
-        $dir = $newPage->root();
-
-        // Alle Source-Dateien (jpg/png/webp) im Page-Ordner finden
-        foreach (self::SOURCE_EXTS as $ext) {
-            foreach (glob($dir . '/*.' . $ext) as $srcPath) {
-                $base = pathinfo($srcPath, PATHINFO_FILENAME);
-                // Sonderzeichen aus dem Dateinamen entfernen (wie bei Konvertierung)
-                $cleanBase = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
-                $avifPath = $dir . '/' . $cleanBase . '.avif';
-
-                if (!file_exists($avifPath)) {
-                    continue;
-                }
-
-                $srcFilename = basename($srcPath);
-                $avifFilename = $cleanBase . '.avif';
-
-                // Content-File patchen
-                self::updateContentReference($newPage, $srcFilename, $avifFilename);
-
-                // Original löschen (nicht via Kirby API — das File-Objekt existiert
-                // evtl. nicht mehr, da wir Phase 2 erst beim Page-Save ausführen)
-                self::$updating = true;
-                try {
-                    unlink($srcPath);
-                    // Auch Kirby-Metadaten löschen
-                    $metaFile = $dir . '/' . $srcFilename . '.txt';
-                    if (file_exists($metaFile)) {
-                        unlink($metaFile);
-                    }
-                } finally {
-                    self::$updating = false;
-                }
-            }
-        }
+        return strlen($base) >= 3;
     }
 
-    // === Content-File patchen ===
-
-    private static function updateContentReference($page, $oldFilename, $newFilename)
-    {
-        $dir = $page->root();
-        $candidates = [];
-
-        // Haupt-Content-File
-        $cfn = $page->contentFileName();
-        if ($cfn) {
-            $candidates[] = $dir . '/' . $cfn;
-        } else {
-            $candidates[] = $dir . '/' . $page->intendedTemplate()->name() . '.txt';
-        }
-
-        // _changes/ Draft (Panel editiert im Draft-Modus)
-        $changesDir = $dir . '/_changes';
-        if (is_dir($changesDir)) {
-            foreach (glob($changesDir . '/*.txt') as $f) {
-                $candidates[] = $f;
-            }
-        }
-
-        foreach ($candidates as $contentFile) {
-            if (!is_file($contentFile)) {
-                continue;
-            }
-
-            $oldContent = file_get_contents($contentFile);
-            $newContent = str_replace($oldFilename, $newFilename, $oldContent);
-
-            if ($newContent !== $oldContent) {
-                file_put_contents($contentFile, $newContent);
-            }
-        }
-    }
-
-    // === AVIF-Konvertierung (libsvtav1) ===
-
-    private static function convertToAvif($inputPath, $outputPath)
+    private static function convertToAvif($inputPath, $outputPath): bool
     {
         $info = self::getImageInfo($inputPath);
         if (!$info) {
@@ -168,7 +118,7 @@ class HoulocImageConverter
         return $returnCode === 0 && file_exists($outputPath);
     }
 
-    private static function getImageInfo($path)
+    private static function getImageInfo($path): ?array
     {
         $cmd = sprintf(
             'ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 %s 2>NUL',
@@ -194,14 +144,10 @@ class HoulocImageConverter
     }
 }
 
-// Kirby 5: Plugin via static-Methode registrieren
 Kirby::plugin('houloc/image-converter', [
     'hooks' => [
         'file.create:after' => function ($file) {
             HoulocImageConverter::onFileCreate($file);
-        },
-        'page.update:after' => function ($newPage, $oldPage) {
-            HoulocImageConverter::onPageUpdate($newPage, $oldPage);
         },
     ]
 ]);
