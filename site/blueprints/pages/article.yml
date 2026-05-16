@@ -29,7 +29,7 @@ fields:
   linkUrl:
     label: URL du lien
     type: url
-    help: Für PDF bitte das Datei-Feld unten verwenden
+    help: Pour les PDF, utiliser le champ fichier ci-dessous
   linkFile:
     label: Fichier PDF
     type: files
