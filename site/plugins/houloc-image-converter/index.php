@@ -6,14 +6,13 @@
  * Konvertiert hochgeladene Bilder automatisch in AVIF.
  * Benutzt libsvtav1 (schnell, gute Qualität) — max 1920px, CRF 25 (~JPEG 80%).
  *
- * Ablauf: JPG konvertieren → Original löschen → AVIF via changeName() registrieren
- * changeName() managed Content-Referenzen automatisch (gallery structure etc.)
+ * Einfach: JPG/PNG/WebP → AVIF im selben Ordner.
+ * Das Original bleibt erhalten, damit Gallery-Referenzen und File-Picker
+ * weiterhin funktionieren. Das AVIF liegt bereit für zukünftige Nutzung.
  */
 
 class HoulocImageConverter
 {
-    protected static $updating = false;
-
     private const MAX_WIDTH = 1920;
     private const AVIF_CRF = 25;
 
@@ -27,10 +26,6 @@ class HoulocImageConverter
 
     public static function onFileCreate($file)
     {
-        if (self::$updating) {
-            return;
-        }
-
         $page = $file->page();
         if (!$page || !in_array($page->intendedTemplate()->name(), self::TARGET_TEMPLATES)) {
             return;
@@ -45,38 +40,21 @@ class HoulocImageConverter
         $dir = dirname($srcPath);
         $base = pathinfo($srcPath, PATHINFO_FILENAME);
         $base = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
+        $avifPath = $dir . '/' . $base . '.avif';
 
-        $tempPath = sys_get_temp_dir() . '/houloc-' . $base . '.avif';
-        $avifFilename = $base . '.avif';
-        $avifPath = $dir . '/' . $avifFilename;
-
-        // Schon konvertiert?
         if (file_exists($avifPath)) {
             return;
         }
 
-        // Konvertieren → temp file (ausserhalb content-ordner!)
+        $tempPath = sys_get_temp_dir() . '/houloc-' . $base . '.avif';
+
         if (!self::convertToAvif($srcPath, $tempPath)) {
             @unlink($tempPath);
             return;
         }
 
-        // Original via Kirby API löschen
-        $file->delete();
-
-        // Temp → page-ordner als .avif
-        // Kein File::create() — Kirby discovered Files automatisch aus
-        // dem Content-Ordner. Beim nächsten Panel-Refresh ist es da.
         rename($tempPath, $avifPath);
-    }
-
-    /**
-     * Nützliche Namen haben meist 3+ Zeichen.
-     * "convert" oder "tmp" sind keine echten Uploads.
-     */
-    private static function isWorthConverting($base): bool
-    {
-        return strlen($base) >= 3;
+        // Original bleibt — Gallery-Referenzen funktionieren weiterhin
     }
 
     private static function convertToAvif($inputPath, $outputPath): bool
