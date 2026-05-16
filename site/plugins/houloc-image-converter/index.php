@@ -3,8 +3,8 @@
  * Houloc Image Converter Plugin
  * 
  * Converts uploaded images to AVIF when uploaded via Kirby Panel.
- * New files in media/pages/archives/images/ are converted and moved to media/img/.
- * Original is kept (user can delete manually from Panel).
+ * Uses libsvtav1 (fast, good quality) instead of libaom-av1 (slow).
+ * Saves to media/img/ for ease of use.
  */
 
 class HoulocImageConverter
@@ -12,8 +12,17 @@ class HoulocImageConverter
     protected static $updating = false;
 
     private const MAX_WIDTH = 1920;
-    private const AVIF_QUALITY = 30;
+    private const AVIF_CRF = 25;        // libsvtav1: 0-63, 25 ≈ JPEG 80% visually lossless
     private const OUTPUT_DIR = 'media/img';
+
+    // Templates that should auto-convert uploaded images
+    private const TARGET_TEMPLATES = [
+        'exposition', 'performance', 'video',
+        'artist', 'home',
+        'apropos', 'presse',
+    ];
+
+    private const SUPPORTED_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp'];
 
     public static function onFileCreate($file)
     {
@@ -21,16 +30,15 @@ class HoulocImageConverter
             return;
         }
 
-        // Only process files uploaded to the archives or home page
+        // Only process files uploaded to target page templates
         $page = $file->page();
-        if (!$page || !in_array($page->intendedTemplate()->name(), ['archives', 'home'])) {
+        if (!$page || !in_array($page->intendedTemplate()->name(), self::TARGET_TEMPLATES)) {
             return;
         }
 
         // Only process images
         $ext = strtolower($file->extension());
-        $supported = ['jpg', 'jpeg', 'png', 'webp'];
-        if (!in_array($ext, $supported)) {
+        if (!in_array($ext, self::SUPPORTED_EXTENSIONS)) {
             return;
         }
 
@@ -43,20 +51,13 @@ class HoulocImageConverter
             return;
         }
 
-        // Convert to AVIF
+        // Convert to AVIF using libsvtav1 (fast encoder)
         $converted = self::convertToAvif($srcPath, $outputPath);
         if (!$converted) {
             return;
         }
 
-        // Delete the uploaded original (it's now in AVIF)
-        // DISABLED: keeping original so Panel's files selector still works
-        // self::$updating = true;
-        // try {
-        //     $file->delete();
-        // } finally {
-        //     self::$updating = false;
-        // }
+        // Original is kept so Panel's files selector still works
     }
 
     private static function convertToAvif($inputPath, $outputPath)
@@ -67,13 +68,15 @@ class HoulocImageConverter
         }
 
         $width = $info['width'];
-        $scaleFilter = $width > self::MAX_WIDTH ? 'scale=' . self::MAX_WIDTH . ':-1' : 'scale=iw:ih';
+        $scaleFilter = $width > self::MAX_WIDTH
+            ? 'scale=' . self::MAX_WIDTH . ':-1'
+            : 'scale=iw:ih';
 
         $cmd = sprintf(
-            'ffmpeg -y -i %s -vf %s -c:v libaom-av1 -crf %d %s 2>NUL',
+            'ffmpeg -y -i %s -vf %s -c:v libsvtav1 -crf %d %s 2>NUL',
             escapeshellarg($inputPath),
             $scaleFilter,
-            self::AVIF_QUALITY,
+            self::AVIF_CRF,
             escapeshellarg($outputPath)
         );
 
