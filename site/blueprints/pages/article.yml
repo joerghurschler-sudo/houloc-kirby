@@ -5,7 +5,7 @@ fields:
     label: Titre de l'article
     type: text
   author:
-    label: Auteur / Publication
+    label: Auteur / Date
     type: text
   date:
     label: Date (DD/MM/YYYY)

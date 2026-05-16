@@ -80,7 +80,6 @@ foreach ($presseArticles as $a) {
             $presseContent .= "<div style=\"flex: 1;\">";
             $presseContent .= "<h3 style=\"font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;\">" . esc($a->title()) . "</h3>";
             $presseContent .= "<small style=\"color: #666;\">" . esc($a->author()) . "</small>";
-            $presseContent .= "<div style=\"font-size: 0.85rem; color: #999; margin-top: 6px;\">" . esc($a->date()) . "</div>";
             if ($a->description()->isNotEmpty()) {
                 $presseContent .= "<p style=\"margin-top: 12px; font-size: .95rem; line-height: 1.7; text-align: justify; hyphens: auto;\">" . esc($a->description()) . "</p>";
             }
