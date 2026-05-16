@@ -60,7 +60,11 @@ $presseContent = "<div class=\"presse-container\" style=\"display: flex; flex-di
 foreach ($presseArticles as $a) {
         if ($a->title()->isNotEmpty()) {
             $presseContent .= "<div class=\"presse-item\" style=\"display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;\">";
-            $coverFile = $a->cover()->toFile();
+            try {
+                $coverFile = $a->cover()->toFile();
+            } catch (\Throwable $e) {
+                $coverFile = null;
+            }
             if ($coverFile) {
                 $coverUrl = $coverFile->url();
             } else {

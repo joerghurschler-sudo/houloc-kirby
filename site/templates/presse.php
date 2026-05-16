@@ -25,7 +25,11 @@
 <?php foreach ($page->children()->sortBy('date', 'desc') as $article): ?>
             <div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
 <?php
-    $coverFile = $article->cover()->toFile();
+    try {
+        $coverFile = $article->cover()->toFile();
+    } catch (\Throwable $e) {
+        $coverFile = null;
+    }
     if ($coverFile):
         $url = $coverFile->url();
     else:
