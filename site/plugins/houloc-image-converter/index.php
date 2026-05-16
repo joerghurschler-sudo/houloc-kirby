@@ -5,11 +5,7 @@
  * 
  * Konvertiert hochgeladene Bilder automatisch in AVIF.
  * Benutzt libsvtav1 (schnell, gute Qualität) — max 1920px, CRF 25 (~JPEG 80%).
- * Das AVIF wird neben dem Original im Content-Ordner abgelegt.
- * Das Original bleibt erhalten — Gallery-Structure-Referenzen bleiben gültig.
- * 
- * Kirby 5 Plugin: registriert sich via Kirby::plugin() — der Rückgabewert
- * von index.php wird von Kirby ignoriert (F::loadOnce wirft ihn weg).
+ * Das Original wird gelöscht, die Content-File-Referenz auf .avif umgebogen.
  */
 
 class HoulocImageConverter
@@ -19,7 +15,6 @@ class HoulocImageConverter
     private const MAX_WIDTH = 1920;
     private const AVIF_CRF = 25;
 
-    // Templates, die automatisch konvertieren sollen
     private const TARGET_TEMPLATES = [
         'exposition', 'performance', 'video',
         'artist', 'home',
@@ -34,26 +29,22 @@ class HoulocImageConverter
             return;
         }
 
-        // Nur Ziel-Templates verarbeiten
         $page = $file->page();
         if (!$page || !in_array($page->intendedTemplate()->name(), self::TARGET_TEMPLATES)) {
             return;
         }
 
-        // Nur Bilder verarbeiten
         $ext = strtolower($file->extension());
         if (!in_array($ext, self::SUPPORTED_EXTENSIONS)) {
             return;
         }
 
-        // Original-Pfad und Ziel-Pfad (gleicher Ordner, neue Extension)
         $srcPath = $file->root();
         $dir = dirname($srcPath);
         $base = pathinfo($srcPath, PATHINFO_FILENAME);
         $base = preg_replace('/[^a-zA-Z0-9_-]/', '', $base);
         $outputPath = $dir . '/' . $base . '.avif';
 
-        // Nicht nochmal konvertieren wenn AVIF schon existiert
         if (file_exists($outputPath)) {
             return;
         }
@@ -64,8 +55,33 @@ class HoulocImageConverter
             return;
         }
 
-        // Original bleibt erhalten — Gallery-Structure-Referenzen (image: - datei.jpg)
-        // verweisen auf das Original, nicht auf das AVIF. Kein Neu-Auswählen nötig.
+        // Original löschen
+        self::$updating = true;
+        try {
+            $file->delete();
+        } finally {
+            self::$updating = false;
+        }
+
+        // Content-File patchen: alte Referenz (foto.jpg) → neue (foto.avif)
+        self::updateContentReference($page, $file->filename(), $base . '.avif');
+    }
+
+    private static function updateContentReference($page, $oldFilename, $newFilename)
+    {
+        $contentFile = $page->root() . '/' . $page->contentFileName();
+        if (!file_exists($contentFile)) {
+            return;
+        }
+
+        $oldContent = file_get_contents($contentFile);
+        // Nur Dateinamen ersetzen (nicht in Captions/Text — unwahrscheinlich dass
+        // ein Dateiname dort auftaucht, aber sicherheitshalber nur exakte Matches)
+        $newContent = str_replace($oldFilename, $newFilename, $oldContent);
+
+        if ($newContent !== $oldContent) {
+            file_put_contents($contentFile, $newContent);
+        }
     }
 
     private static function convertToAvif($inputPath, $outputPath)
