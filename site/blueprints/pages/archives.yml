@@ -5,6 +5,10 @@ fields:
     label: Title
     type: text
     readonly: true
+  description:
+    label: Meta-Description (SEO)
+    type: textarea
+    help: Kurze Beschreibung für Google (max 160 Zeichen)
   subtitle:
     label: Subtitle
     type: text

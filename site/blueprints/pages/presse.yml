@@ -9,3 +9,7 @@ fields:
     label: Titre
     type: text
     readonly: true
+  description:
+    label: Meta-Description (SEO)
+    type: textarea
+    help: Kurze Beschreibung für Google (max 160 Zeichen)

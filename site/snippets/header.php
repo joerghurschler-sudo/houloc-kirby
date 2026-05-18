@@ -6,7 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/x-icon" href="<?= $site->url() ?>/favicon.ico">
     <title><?= $site->title() ?> | <?= $page->title() ?></title>
-    <meta name="description" content="<?= $site->description() ?>">
+    <?php
+        // Per-Seite Meta-Description (mit HTML-Strip) oder Fallback auf global
+        $metaDesc = $page->description()->isNotEmpty()
+            ? strip_tags($page->description()->value())
+            : $site->description()->value();
+        $metaDesc = trim(preg_replace('/\s+/', ' ', $metaDesc));
+        $metaDesc = mb_substr($metaDesc, 0, 160);
+    ?>
+    <meta name="description" content="<?= esc($metaDesc) ?>">
     <meta name="author" content="Le Houloc">
     <meta name="robots" content="index, follow">
 
@@ -14,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Le Houloc">
     <meta property="og:title" content="<?= $site->title() ?> | <?= $page->title() ?>">
-    <meta property="og:description" content="<?= $site->description() ?>">
+    <meta property="og:description" content="<?= esc($metaDesc) ?>">
     <meta property="og:url" content="<?= $site->url() ?>/<?= $page->uri() ?>">
     <meta property="og:image" content="<?php
         // Use apropos image as default og:image
