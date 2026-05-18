@@ -91,6 +91,41 @@
     }
     </script>
 
+    <!-- JSON-LD: BreadcrumbList -->
+    <?php if ($page->uri() !== ''): ?>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "<?= $site->url() ?>"
+            }
+            <?php
+            $pos = 1;
+            $parts = explode('/', $page->uri());
+            $path = '';
+            foreach ($parts as $part):
+                $pos++;
+                $path .= '/' . $part;
+                $parentPage = page(ltrim($path, '/'));
+                $name = $parentPage ? $parentPage->title()->value() : ucfirst($part);
+            ?>
+            ,{
+                "@type": "ListItem",
+                "position": <?= $pos ?>,
+                "name": "<?= addslashes($name) ?>",
+                "item": "<?= $site->url() . $path ?>"
+            }
+            <?php endforeach; ?>
+        ]
+    }
+    </script>
+    <?php endif; ?>
+
     <link rel="stylesheet" href="<?= $site->url() ?>/media/style.css?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/style.css') ?>">
 </head>
 <body>

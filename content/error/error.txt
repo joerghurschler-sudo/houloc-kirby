@@ -1,0 +1,9 @@
+Title: Page non trouvée
+
+----
+
+Text: La page que vous cherchez n'existe pas ou a été déplacée.
+
+----
+
+Uuid: error-404

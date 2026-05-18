@@ -66,7 +66,7 @@ $presseArticles = $page->children()->map(function ($a) {
     endif;
     if (isset($url) && $url):
 ?>
-                <img src="<?= $url ?>" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
+                <img src="<?= $url ?>" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;" loading="lazy">
 <?php endif; ?>
                 <div style="flex: 1;">
                     <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;"><?= esc($article->title()) ?></h3>

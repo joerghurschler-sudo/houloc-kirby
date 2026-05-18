@@ -76,7 +76,7 @@ if ($pressePage) {
 
         $presseHtml .= '<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;">';
         if ($imgUrl) {
-            $presseHtml .= '<img src="' . $imgUrl . '" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">';
+            $presseHtml .= '<img src="' . $imgUrl . '" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;" loading="lazy">';
         }
         $presseHtml .= '<div style="flex: 1;">';
         $presseHtml .= '<h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">' . $title . '</h3>';
@@ -113,7 +113,7 @@ if ($partenairesPage) {
         $name = addslashes($p->title()->or('Partenaire'));
         if ($logoUrl) {
             $partenairesHtml .= '<div style="display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;">';
-            $partenairesHtml .= '<img src="' . $logoUrl . '" alt="' . $name . '" style="max-width: 100%; max-height: 80px; object-fit: contain;">';
+            $partenairesHtml .= '<img src="' . $logoUrl . '" alt="' . $name . '" style="max-width: 100%; max-height: 80px; object-fit: contain;" loading="lazy">';
             $partenairesHtml .= '</div>';
         }
     }

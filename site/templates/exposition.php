@@ -90,7 +90,7 @@ $jsonLd = [
 <section class="exposition-detail">
     <?php if($flyerFile): ?>
     <div class="expo-flyer">
-        <img src="<?= $flyerFile->url() ?>" alt="<?= html($title) ?> flyer">
+        <img src="<?= $flyerFile->url() ?>" alt="<?= html($title) ?> flyer" loading="lazy">
     </div>
     <?php endif; ?>
     
@@ -112,7 +112,7 @@ $jsonLd = [
     <div class="expo-gallery">
         <?php foreach($galleryFiles as $f): ?>
         <figure>
-            <img src="<?= $f->url() ?>" alt="<?= html($title) ?>">
+            <img src="<?= $f->url() ?>" alt="<?= html($title) ?>" loading="lazy">
             <?php if($f->caption()->isNotEmpty()): ?>
             <figcaption><?= $f->caption()->value() ?></figcaption>
             <?php endif; ?>
