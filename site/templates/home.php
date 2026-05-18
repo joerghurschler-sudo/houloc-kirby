@@ -5,14 +5,16 @@
         <p class="subtitle"><?= $site->description() ?></p>
     </header>
 
-    <?php if ($page->eventTitle()->isNotEmpty() && $page->showEventBox()->toBool()): ?>
+    <?php if ($page->eventTitle()->isNotEmpty()): ?>
     <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
         <h3 class="uppercase-label"><?= $page->eventLabel()->or('Prochainement') ?></h3>
         <h2 itemprop="name"><?= $page->eventTitle() ?></h2>
         <p><time itemprop="startDate" datetime="<?= $page->eventDate() ?>"><?= $page->eventDate()->toDate('d F Y') ?></time></p>
+        <?php if ($page->showPopup()->toBool()): ?>
         <div class="morph-container">
             <span class="morph-text"><span>p</span><span>l</span><span>u</span><span>s</span><span>&nbsp;</span><span>d</span><span>'</span><span>i</span><span>n</span><span>f</span><span>o</span><span>r</span><span>m</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span><span>s</span></span>
         </div>
+        <?php endif ?>
         <meta itemprop="location" content="Le Houloc, 18 Rue Jules Ferry, 93120 La Courneuve">
         <meta itemprop="organizer" content="Le Houloc">
     </article>
@@ -72,14 +74,28 @@
 </div>
 
 <?php
-// Get event image via Kirby Files API
+// Event-Bild via Kirby UUID (type: files) — Kirby-Style
 $eventImgUrl = '';
-$eventImgFile = $page->eventImage()->toFiles()->first();
-if ($eventImgFile) {
-    $eventImgUrl = $eventImgFile->url();
+try {
+    $eventImgFile = $page->eventImage()->toFiles()->first();
+    if ($eventImgFile) {
+        $eventImgUrl = $eventImgFile->url();
+    }
+} catch (\Throwable $e) {
+    $eventImgFile = null;
+}
+if (!$eventImgUrl) {
+    // Fallback: erstes Bild aus Page-Ordner (wenn UUID nicht aufgelöst)
+    foreach ($page->files()->sortBy('modified', 'desc') as $f) {
+        $ext = strtolower($f->extension());
+        if (in_array($ext, ['jpg','jpeg','png','webp'])) {
+            $eventImgUrl = $f->url();
+            break;
+        }
+    }
 }
 $eventJsonLd = '';
-if ($page->eventTitle()->isNotEmpty() && $page->showEventBox()->toBool()) {
+if ($page->eventTitle()->isNotEmpty()) {
     $eventDate = $page->eventDate()->isNotEmpty() ? date('c', $page->eventDate()->toDate()) : date('c');
     $eventJsonLd = json_encode([
         '@context' => 'https://schema.org',
@@ -114,10 +130,19 @@ if ($page->eventTitle()->isNotEmpty() && $page->showEventBox()->toBool()) {
 window.kirbyEventData = {
     title: "<?= addslashes($page->eventTitle()) ?>",
     lieu: "<?= addslashes($page->eventLieu()->or('Le Houloc, La Courneuve')) ?>",
-    date: "<?= addslashes($page->eventDate()->toDate('d F Y')) ?>",
+    date: "<?php
+        // Französische Monatsnamen (kein intl extension)
+        $frMonths = ['', 'janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+        $ts = $page->eventDate()->toDate();
+        $d = date('j', $ts);
+        $m = (int)date('n', $ts);
+        $y = date('Y', $ts);
+        echo addslashes($d . ' ' . $frMonths[$m] . ' ' . $y);
+    ?>",
     vernissage: "<?= addslashes($page->eventVernissage()) ?>",
     image: "<?= addslashes($eventImgUrl) ?>",
-    text: "<?= addslashes($page->eventText()) ?>"
+    text: "<?= addslashes($page->eventText()) ?>",
+    showPopup: <?= json_encode($page->showPopup()->toBool()) ?>
 };
 </script>
 <script src="<?= $site->url() ?>/media/script.js?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/script.js') ?>"></script>

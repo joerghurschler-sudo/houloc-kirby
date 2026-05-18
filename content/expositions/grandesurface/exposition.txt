@@ -10,6 +10,10 @@ Eventdate: 2021-06-10
 
 ----
 
+Flyer: - file://z0cx3eqteqdtcszn
+
+----
+
 Info: Exposition du 10 au 15 juin 2021
 
 ----
@@ -22,43 +26,41 @@ Text: <div style='margin-bottom: 12px;'>Grande Surface est un lieu créé par di
 
 ----
 
-Flyer: expo-grandesurface-08.jpg
+Gallery:
+
+- 
+  image:
+    - file://37o0rzonzpuwv7aw
+  caption: ""
+- 
+  image:
+    - file://d6gukzci5f5u55za
+  caption: ""
+- 
+  image:
+    - file://kofqhwrl28sihwd3
+  caption: ""
+- 
+  image:
+    - file://plhxnslwe9nkap36
+  caption: ""
+- 
+  image:
+    - file://szzoskvixkdht7mt
+  caption: ""
+- 
+  image:
+    - file://osyjdvaikpcvws2i
+  caption: ""
+- 
+  image:
+    - file://z0cx3eqteqdtcszn
+  caption: ""
+- 
+  image:
+    - file://mdlcdnowxbljj4qa
+  caption: ""
 
 ----
 
 Uuid: hxwq85zrlc2f0kvl
-----
-Gallery:
-
--
-  image:
-    - expo-grandesurface-01.jpg
-  caption: 
--
-  image:
-    - expo-grandesurface-02.jpg
-  caption: 
--
-  image:
-    - expo-grandesurface-03.jpg
-  caption: 
--
-  image:
-    - expo-grandesurface-04.jpg
-  caption: 
--
-  image:
-    - expo-grandesurface-05.jpg
-  caption: 
--
-  image:
-    - expo-grandesurface-06.jpg
-  caption: 
--
-  image:
-    - expo-grandesurface-07.jpg
-  caption: 
--
-  image:
-    - expo-grandesurface-08.jpg
-  caption: 

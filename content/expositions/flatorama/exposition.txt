@@ -10,6 +10,10 @@ Eventdate: 2024-04-12
 
 ----
 
+Flyer: - file://vknj86lfztrvz3pe
+
+----
+
 Info: Exposition du 12 au 16 avril 2024
 
 ----
@@ -22,39 +26,37 @@ Text: Flat-o-rama met à plat le principe d'un appartement et propose un espace 
 
 ----
 
-Flyer: expo-flat-o-rama-flyer.jpg
+Gallery:
+
+- 
+  image:
+    - file://rrx30y96wmhvrll9
+  caption: ""
+- 
+  image:
+    - file://yzgoz4xk2nmyoaev
+  caption: ""
+- 
+  image:
+    - file://kzg3flq6bysnssk5
+  caption: ""
+- 
+  image:
+    - file://f2f4xyjbhqyh5ln5
+  caption: ""
+- 
+  image:
+    - file://uq3hstjqarym28dw
+  caption: ""
+- 
+  image:
+    - file://vknj86lfztrvz3pe
+  caption: ""
+- 
+  image:
+    - file://yylrqq1wf5zuym9z
+  caption: ""
 
 ----
 
 Uuid: nrtmwckmfvrnvm8i
-----
-Gallery:
-
--
-  image:
-    - expo-flat-o-rama-01.jpg
-  caption: 
--
-  image:
-    - expo-flat-o-rama-03.jpg
-  caption: 
--
-  image:
-    - expo-flat-o-rama-05.jpg
-  caption: 
--
-  image:
-    - expo-flat-o-rama-06.jpg
-  caption: 
--
-  image:
-    - expo-flat-o-rama-07.jpg
-  caption: 
--
-  image:
-    - expo-flat-o-rama-08.jpg
-  caption: 
--
-  image:
-    - expo-flat-o-rama-flyer.jpg
-  caption: 

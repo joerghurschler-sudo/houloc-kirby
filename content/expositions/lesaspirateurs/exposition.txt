@@ -10,6 +10,10 @@ Eventdate: 2024-04-12
 
 ----
 
+Flyer: - file://zgnn0mkgelmcrenj
+
+----
+
 Info: Exposition du 12 au 16 avril 2024
 
 ----
@@ -22,39 +26,37 @@ Text: Jeu d'associations, récit non linéaire ou grand livre d'une histoire des
 
 ----
 
-Flyer: expo-les-aspirateurs-flyer.jpg
+Gallery:
+
+- 
+  image:
+    - file://2oa5hgdxbioz7vr5
+  caption: ""
+- 
+  image:
+    - file://zgnn0mkgelmcrenj
+  caption: ""
+- 
+  image:
+    - file://upsdwdrrwgufahf7
+  caption: ""
+- 
+  image:
+    - file://6gjsqkzsmx5ssgjv
+  caption: ""
+- 
+  image:
+    - file://nz1suuepyerbtiv8
+  caption: ""
+- 
+  image:
+    - file://l7ymrdc6xhgqblzv
+  caption: ""
+- 
+  image:
+    - file://vmiuz2t4nq6hdq6i
+  caption: ""
 
 ----
 
 Uuid: xmtu8evhophxv6fr
-----
-Gallery:
-
--
-  image:
-    - expo-les-aspirateurs-flyer.jpg
-  caption: 
--
-  image:
-    - expo-lesaspirateurs-02.jpg
-  caption: 
--
-  image:
-    - expo-lesaspirateurs-03.jpg
-  caption: 
--
-  image:
-    - expo-lesaspirateurs-04.jpg
-  caption: 
--
-  image:
-    - expo-lesaspirateurs-05.jpg
-  caption: 
--
-  image:
-    - expo-lesaspirateurs-06.jpg
-  caption: 
--
-  image:
-    - expo-lesaspirateurs-07.jpg
-  caption: 

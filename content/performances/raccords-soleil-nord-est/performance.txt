@@ -10,6 +10,10 @@ Eventdate: 2020-11-01
 
 ----
 
+Flyer: - file://h0agdlibjthixbts
+
+----
+
 Info: novembre 2020
 
 ----
@@ -22,48 +26,44 @@ Text: <div style='margin-bottom: 12px;'>Dix-huit artistes pour un музыкан
 
 ----
 
-Flyer: perf-raccords-soleil-nord-est-02.avif
-
-----
-
 Gallery:
 
--
+- 
   image:
-    - perf-raccords-soleil-nord-est-03.avif
-  caption: 
--
+    - file://hwpqh2w7zjoeqe3g
+  caption: ""
+- 
   image:
-    - perf-raccords-soleil-nord-est-04.avif
-  caption: 
--
+    - file://wmq9yuj0eixwxdzg
+  caption: ""
+- 
   image:
-    - perf-raccords-soleil-nord-est-05.avif
-  caption: 
--
+    - file://auvo824xv9n4m9hh
+  caption: ""
+- 
   image:
-    - perf-raccords-soleil-nord-est-06.avif
-  caption: 
--
+    - file://zij7z1kcadxcbwh2
+  caption: ""
+- 
   image:
-    - perf-raccords-soleil-nord-est-07.avif
-  caption: 
--
+    - file://szgmqdqglqm2dlw0
+  caption: ""
+- 
   image:
-    - perf-raccords-soleil-nord-est-08.avif
-  caption: 
--
+    - file://t2nojpnhwkkgpq95
+  caption: ""
+- 
   image:
-    - perf-raccords-soleil-nord-est-09.avif
-  caption: 
--
+    - file://8hhwxoyguhkgln8g
+  caption: ""
+- 
   image:
-    - perf-raccords-soleil-nord-est-10.avif
-  caption: 
--
+    - file://vz8r3tdeqjsgazv5
+  caption: ""
+- 
   image:
-    - perf-raccords-soleil-nord-est-11.avif
-  caption: 
+    - file://hc7y4tsbgvh0vasg
+  caption: ""
 
 ----
 

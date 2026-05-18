@@ -4,21 +4,3 @@ fields:
   title:
     label: Title
     type: text
-  address:
-    label: Address
-    type: textarea
-  email:
-    label: Email
-    type: email
-  instagram:
-    label: Instagram URL
-    type: url
-  facebook:
-    label: Facebook URL
-    type: url
-  openingHours:
-    label: Opening Hours
-    type: textarea
-  newsletterAction:
-    label: Newsletter Form Action URL
-    type: text

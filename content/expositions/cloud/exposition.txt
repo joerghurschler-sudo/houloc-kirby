@@ -10,6 +10,10 @@ Eventdate: 2023-06-02
 
 ----
 
+Flyer: - file://3ivfumowyunsqm1b
+
+----
+
 Info: Exposition du 2 au 6 juin 2023
 
 ----
@@ -22,55 +26,49 @@ Text: Pour cette exposition, Capsule Collectif propose Cloud, une installation p
 
 ----
 
-Flyer: expo-cloud-01.jpg
+Gallery:
+
+- 
+  image:
+    - file://3ivfumowyunsqm1b
+  caption: ""
+- 
+  image:
+    - file://7w5krhleoogaqloq
+  caption: ""
+- 
+  image:
+    - file://d2odyqdyqqszrjgz
+  caption: ""
+- 
+  image:
+    - file://mbnjpnfwahhv4sau
+  caption: ""
+- 
+  image:
+    - file://3pkgwvadza3vmqet
+  caption: ""
+- 
+  image:
+    - file://kn4izhbsowob2lwv
+  caption: ""
+- 
+  image:
+    - file://igb1nlg3f4itsijk
+  caption: ""
+- 
+  image:
+    - file://rdmogljp2gv1bbow
+  caption: ""
+- 
+  image:
+    - file://jzk1yuikj4irlmyb
+  caption: ""
+- 
+  image:
+    - file://lsmho5lnbqhby5bc
+  caption: ""
 
 ----
 
 Uuid: z8s3fv5v25nzdvkm
-----
-Gallery:
-
--
-  image:
-    - expo-cloud-01.jpg
-  caption: 
--
-  image:
-    - expo-cloud-02.jpg
-  caption: 
--
-  image:
-    - expo-cloud-03.jpg
-  caption: 
--
-  image:
-    - expo-cloud-04.jpg
-  caption: 
--
-  image:
-    - expo-cloud-05.jpg
-  caption: 
--
-  image:
-    - expo-cloud-06.jpg
-  caption: 
--
-  image:
-    - expo-cloud-07.jpg
-  caption: 
--
-  image:
-    - expo-cloud-08.jpg
-  caption: 
--
-  image:
-    - expo-cloud-09.jpg
-  caption: 
--
-  image:
-    - expo-cloud-10.jpg
-  caption: 
--
-  image:
-    - expo-cloud-flyer.jpg
-  caption: 

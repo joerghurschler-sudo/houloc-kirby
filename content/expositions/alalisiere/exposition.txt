@@ -10,6 +10,10 @@ Eventdate: 2022-10-01
 
 ----
 
+Flyer: - file://9ojxpwhzrobo0elh
+
+----
+
 Info: Événement du 1er octobre 2022
 
 ----
@@ -22,15 +26,13 @@ Text: <div style='margin-bottom: 12px;'>Carte blanche à Sandra Barré, commissa
 
 ----
 
-Flyer: expo-a-la-lisiere-01.png
+Gallery:
+
+- 
+  image:
+    - file://9ojxpwhzrobo0elh
+  caption: ""
 
 ----
 
 Uuid: povo2vxmiipalang
-----
-Gallery:
-
--
-  image:
-    - expo-a-la-lisiere-01.png
-  caption: 

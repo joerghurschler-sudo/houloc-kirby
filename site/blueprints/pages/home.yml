@@ -1,15 +1,10 @@
 title: Home
-preset: page
+preset: custom
 files:
   type: files
   label: Images
   help: Les images uploadées sont auto-converties en AVIF.
 fields:
-  showEventBox:
-    label: Afficher la eventbox
-    type: toggle
-    default: true
-    text: "Oui, afficher la eventbox"
   eventboxHeader:
     label: Eventbox
     type: info
@@ -29,6 +24,11 @@ fields:
     label: Pop-up
     type: info
     text: Champs affichés dans la fenêtre pop-up de l'événement
+  showPopup:
+    label: Afficher le pop-up
+    type: toggle
+    default: true
+    text: "Oui, afficher le lien « plus d'informations » et le pop-up"
   eventText:
     label: Description de l'événement
     type: textarea
@@ -43,7 +43,3 @@ fields:
   eventVernissage:
     label: Heure de vernissage
     type: text
-  archiverLink:
-    label: Archiver l'événement
-    type: info
-    text: "<a href=\"http://localhost/plainkit/houloc/archiver?type=expositions\" target=\"_blank\">Ouvrir la page d'archivage →</a>"

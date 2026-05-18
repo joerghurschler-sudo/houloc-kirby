@@ -17,7 +17,7 @@
     <section id="box-mid-artistes" class="shape">
         <nav>
             <ul>
-                <li><a href="<?= $site->url() ?>/current">Current</a></li>
+                <li><a href="<?= $site->url() ?>">Current</a></li>
                 <li><a href="<?= $site->url() ?>/archives">Archives</a></li>
                 <li><a href="<?= $site->url() ?>/info">Infos</a></li>
             </ul>

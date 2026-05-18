@@ -10,6 +10,10 @@ Eventdate: 2025-05-02
 
 ----
 
+Flyer: - file://hqed6mcijoply1fw
+
+----
+
 Info: Exposition collective du 22 mars au 2 mai 2025
 
 ----
@@ -22,43 +26,41 @@ Text: Cette exposition collective investissait temporairement un ancien magasin 
 
 ----
 
-Flyer: Equinox-sunrise_h_2.jpg
+Gallery:
+
+- 
+  image:
+    - file://usnd5mvkrwxymmhl
+  caption: ""
+- 
+  image:
+    - file://9ybqjvtvrux6hnym
+  caption: ""
+- 
+  image:
+    - file://nmsy3ss0apwrqgeg
+  caption: ""
+- 
+  image:
+    - file://a2yxg5u75e0cjbwf
+  caption: ""
+- 
+  image:
+    - file://ponxq8zfmvoozg7y
+  caption: ""
+- 
+  image:
+    - file://hqed6mcijoply1fw
+  caption: ""
+- 
+  image:
+    - file://bgs6dqhsqqd7hpms
+  caption: ""
+- 
+  image:
+    - file://lupgxdukrdmllne9
+  caption: ""
 
 ----
 
 Uuid: dxypkmb0jgrbwg4x
-----
-Gallery:
-
--
-  image:
-    - Equinox-sunrise_1.jpg
-  caption: 
--
-  image:
-    - Equinox-sunrise_3.jpg
-  caption: 
--
-  image:
-    - Equinox-sunrise_4.jpg
-  caption: 
--
-  image:
-    - Equinox-sunrise_5.jpg
-  caption: 
--
-  image:
-    - Equinox-sunrise_6.jpg
-  caption: 
--
-  image:
-    - Equinox-sunrise_8.jpg
-  caption: 
--
-  image:
-    - Equinox-sunrise_h_2.jpg
-  caption: 
--
-  image:
-    - Equinox-sunrise_h_7.jpg
-  caption: 

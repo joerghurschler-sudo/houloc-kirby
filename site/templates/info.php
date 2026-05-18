@@ -4,33 +4,121 @@ $aproposPage = $kirby->page('apropos');
 $pressePage = $kirby->page('presse');
 $partenairesPage = $kirby->page('partenaires');
 
-$aproposTitle = $aproposPage ? $aproposPage->title()->or('À PROPOS') : 'À PROPOS';
-$aproposLines = $aproposPage ? $aproposPage->text()->split('|') : [];
 $newsletterAction = $infoPage ? $infoPage->newsletterAction()->or('') : '';
 
-// Get press articles from subpages
-$articlesArr = [];
+// --- À PROPOS image ---
+$aproposImgUrl = '';
+try {
+    $coverFile = $aproposPage ? $aproposPage->cover()->toFile() : null;
+    if ($coverFile) {
+        $aproposImgUrl = $coverFile->url();
+    }
+} catch (\Throwable $e) {}
+if (!$aproposImgUrl && $aproposPage) {
+    foreach ($aproposPage->files()->sortBy('modified', 'desc') as $f) {
+        $ext = strtolower($f->extension());
+        if (in_array($ext, ['jpg','jpeg','png','webp','avif'])) {
+            $aproposImgUrl = $f->url();
+            break;
+        }
+    }
+}
+$aproposText = $aproposPage ? $aproposPage->text()->value() : '';
+
+// --- PRESSE articles ---
+$presseHtml = '<div class="presse-container" style="display: flex; flex-direction: column; gap: 40px;">';
 if ($pressePage) {
     foreach ($pressePage->children()->sortBy('title', 'asc') as $article) {
-        $articlesArr[] = [
-            'image' => $article->cover()->value(),
-            'title' => $article->title()->value(),
-            'publication' => $article->publication()->value(),
-            'description' => $article->description()->value(),
-            'linkText' => $article->linkText()->value(),
-            'linkUrl' => $article->linkUrl()->value(),
-            'isPdf' => $article->isPdf()->toBool()
-        ];
+        // Cover image URL
+        $imgUrl = '';
+        try {
+            $coverFile = $article->cover()->toFile();
+            if ($coverFile) $imgUrl = $coverFile->url();
+        } catch (\Throwable $e) {}
+        if (!$imgUrl) {
+            foreach ($article->files()->sortBy('modified', 'desc') as $f) {
+                $ext = strtolower($f->extension());
+                if (in_array($ext, ['jpg','jpeg','png','webp','avif'])) {
+                    $imgUrl = $f->url();
+                    break;
+                }
+            }
+        }
+
+        $title = addslashes($article->title()->value());
+        $author = addslashes($article->author()->value());
+        $desc = addslashes($article->description()->value());
+        $linkType = strtolower($article->linktype()->value());
+        $linkUrl = $article->linkurl()->value();
+
+        // Link button
+        $linkHtml = '';
+        if ($linkType === 'pdf') {
+            // Try to get the PDF file URL
+            $pdfUrl = '';
+            try {
+                $pdfFile = $article->linkfile()->toFile();
+                if ($pdfFile) $pdfUrl = $pdfFile->url();
+            } catch (\Throwable $e) {}
+            if (!$pdfUrl && $linkUrl) $pdfUrl = $linkUrl;
+            if ($pdfUrl) {
+                $linkHtml = '<a href="' . $pdfUrl . '" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">📄 Télécharger le PDF</a>';
+            }
+        } elseif ($linkType === 'podcast') {
+            if ($linkUrl) {
+                $linkHtml = '<a href="' . $linkUrl . '" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Écouter le podcast →</a>';
+            }
+        } else {
+            if ($linkUrl) {
+                $linkHtml = '<a href="' . $linkUrl . '" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Lire l&rsquo;article →</a>';
+            }
+        }
+
+        $presseHtml .= '<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;">';
+        if ($imgUrl) {
+            $presseHtml .= '<img src="' . $imgUrl . '" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">';
+        }
+        $presseHtml .= '<div style="flex: 1;">';
+        $presseHtml .= '<h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">' . $title . '</h3>';
+        if ($author) {
+            $presseHtml .= '<small style="color: #666;">' . $author . '</small>';
+        }
+        if ($desc) {
+            $presseHtml .= '<p style="margin-top: 12px; font-size: .95rem; line-height: 1.7; text-align: justify; hyphens: auto;">' . $desc . '</p>';
+        }
+        $presseHtml .= $linkHtml;
+        $presseHtml .= '</div></div>';
     }
 }
+$presseHtml .= '</div>';
 
-// Get partenaires from subpages
-$partenairesArr = [];
+// --- PARTENAIRES ---
+$partenairesHtml = '<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 30px;">';
 if ($partenairesPage) {
     foreach ($partenairesPage->children() as $p) {
-        $partenairesArr[] = $p->logo()->value();
+        $logoUrl = '';
+        try {
+            $logoFile = $p->logo()->toFile();
+            if ($logoFile) $logoUrl = $logoFile->url();
+        } catch (\Throwable $e) {}
+        if (!$logoUrl) {
+            foreach ($p->files()->sortBy('modified', 'desc') as $f) {
+                $ext = strtolower($f->extension());
+                if (in_array($ext, ['jpg','jpeg','png','webp','avif'])) {
+                    $logoUrl = $f->url();
+                    break;
+                }
+            }
+        }
+        $name = addslashes($p->title()->or('Partenaire'));
+        if ($logoUrl) {
+            $partenairesHtml .= '<div style="display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;">';
+            $partenairesHtml .= '<img src="' . $logoUrl . '" alt="' . $name . '" style="max-width: 100%; max-height: 80px; object-fit: contain;">';
+            $partenairesHtml .= '</div>';
+        }
     }
 }
+$partenairesHtml .= '</div>';
 ?>
 <?php snippet('header') ?>
 <main class="info-page-container">
@@ -110,6 +198,56 @@ if ($partenairesPage) {
     </div>
 </div>
 
+<script>
+window.kirbyInfoData = {
+    apropos: {
+        title: "À PROPOS",
+        content: `<?= addslashes($aproposImgUrl ? '<img src="' . $aproposImgUrl . '" style="width:100%; border-radius: 20px; margin-top: 20px; margin-bottom:20px;">' : '') ?>
+            <p style="font-size: 1.2rem; line-height: 1.7; text-align: justify; hyphens: auto;"><?= addslashes($aproposText) ?></p>
+            <p style="font-size: 1rem; line-height: 1.7; text-align: justify; hyphens: auto; font-style: italic; padding-bottom: 3rem;">* Le houloc est un singe homininoïde de la famille des hylobatidés.</p>
+        `
+    },
+    presse: {
+        title: "PRESSE",
+        content: `<?= addslashes($presseHtml) ?>`
+    },
+    partenaires: {
+        title: "PARTENAIRES",
+        content: `<?= addslashes($partenairesHtml) ?>`
+    },
+    newsletter: {
+        title: "NEWSLETTER",
+        content: `<?= addslashes('
+            <form action="' . $newsletterAction . '" 
+                  method="post" 
+                  id="mc-embedded-subscribe-form" 
+                  name="mc-embedded-subscribe-form" 
+                  target="_blank"
+                  style="display:flex; flex-direction:column; gap:15px;">
+                
+                <input type="text" name="FNAME" id="mce-FNAME" placeholder="NAME" style="padding:10px; border:2px solid black; font-family: inherit;">
+                
+                <input type="email" name="EMAIL" id="mce-EMAIL" placeholder="EMAIL" required style="padding:10px; border:2px solid black; font-family: inherit;">
+                
+                <div style="position: absolute; left: -5000px;" aria-hidden="true">
+                    <input type="text" name="b_e83fb1aca63e44cad455f534b_acb9de1311" tabindex="-1" value="">
+                </div>
+
+                <label style="font-size: 12px; display: flex; gap: 10px; align-items: center; cursor: pointer;">
+                    <input type="checkbox" name="AGREE" required style="cursor: pointer;">
+                    <span>J\'accepte de recevoir votre newsletter</span>
+                </label>
+
+                <button type="submit" name="subscribe" id="mc-embedded-subscribe" style="background:black; color:white; padding:10px; cursor:pointer; border:none; font-weight:bold;">S\'ABONNER</button>
+                
+                <div id="newsletter-message" style="margin-top: 10px; font-size: 14px; font-weight: bold; display: none; color: black;">
+                    Merci ! Vous êtes inscrit.
+                </div>
+            </form>
+        ') ?>`
+    }
+};
+</script>
 <script src="<?= $site->url() ?>/media/script.js?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/script.js') ?>"></script>
 </body>
 </html>

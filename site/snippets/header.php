@@ -4,6 +4,7 @@
     <?php $site = site(); $page = page(); ?>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="<?= $site->url() ?>/favicon.ico">
     <title><?= $site->title() ?> | <?= $page->title() ?></title>
     <meta name="description" content="<?= $site->description() ?>">
     <meta name="author" content="Le Houloc">
@@ -15,6 +16,27 @@
     <meta property="og:title" content="<?= $site->title() ?> | <?= $page->title() ?>">
     <meta property="og:description" content="<?= $site->description() ?>">
     <meta property="og:url" content="<?= $site->url() ?>/<?= $page->uri() ?>">
+    <meta property="og:image" content="<?php
+        // Use apropos image as default og:image
+        $ogImg = $site->url() . '/media/img/instagram-icon.svg';
+        $apropos = $kirby->page('apropos');
+        if ($apropos) {
+            try {
+                $f = $apropos->cover()->toFile();
+                if ($f) $ogImg = $f->url();
+            } catch (\Throwable $e) {}
+            if (!$ogImg || strpos($ogImg, 'instagram-icon') !== false) {
+                foreach ($apropos->files()->sortBy('modified', 'desc') as $f) {
+                    $ext = strtolower($f->extension());
+                    if (in_array($ext, ['jpg','jpeg','png','webp','avif'])) {
+                        $ogImg = $f->url();
+                        break;
+                    }
+                }
+            }
+        }
+        echo $ogImg;
+    ?>">
 
     <!-- Geo / MRO -->
     <meta name="geo.position" content="48.9266;2.4691">
@@ -61,7 +83,7 @@
     }
     </script>
 
-    <link rel="stylesheet" href="<?= $site->url() ?>/media/style.css">
+    <link rel="stylesheet" href="<?= $site->url() ?>/media/style.css?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/style.css') ?>">
 </head>
 <body>
 <?php snippet('info-data') ?>

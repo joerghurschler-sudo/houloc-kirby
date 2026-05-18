@@ -10,6 +10,10 @@ Eventdate: 2023-06-18
 
 ----
 
+Flyer: - file://dmvxfir95lhoacn7
+
+----
+
 Info: Exposition du 12 mai au 18 juin 2023
 
 ----
@@ -22,75 +26,69 @@ Text: <div style='margin-bottom: 12px;'>Investir un espace, puis le quitter, et 
 
 ----
 
-Flyer: expo-mues-flyer.jpg
+Gallery:
+
+- 
+  image:
+    - file://qqlaqs6ffabder96
+  caption: ""
+- 
+  image:
+    - file://9h41gysmr1s0umne
+  caption: ""
+- 
+  image:
+    - file://05xoajezelmaoimu
+  caption: ""
+- 
+  image:
+    - file://moveapgr3edahxwv
+  caption: ""
+- 
+  image:
+    - file://prsi0kjllusfgbmp
+  caption: ""
+- 
+  image:
+    - file://tsrm5pdumtt0lvdb
+  caption: ""
+- 
+  image:
+    - file://wnhiqvlspqavl0xm
+  caption: ""
+- 
+  image:
+    - file://dytnar64pxzoijqq
+  caption: ""
+- 
+  image:
+    - file://9rqfdhdcaloroq9z
+  caption: ""
+- 
+  image:
+    - file://rklng5xwyw8sagzz
+  caption: ""
+- 
+  image:
+    - file://pswjrylutsdnreoq
+  caption: ""
+- 
+  image:
+    - file://k0sefstwivt2hdxv
+  caption: ""
+- 
+  image:
+    - file://to0appg6ul2pupbm
+  caption: ""
+- 
+  image:
+    - file://quptqbwsfwdmqlde
+  caption: ""
+- 
+  image:
+    - file://dmvxfir95lhoacn7
+  caption: ""
 
 ----
 
 Uuid: qbckkh0p3mcigsu6
-----
-Gallery:
-
--
-  image:
-    - expo-mues-01.jpg
-  caption: 
--
-  image:
-    - expo-mues-02.jpg
-  caption: 
--
-  image:
-    - expo-mues-03.jpg
-  caption: 
--
-  image:
-    - expo-mues-04.jpg
-  caption: 
--
-  image:
-    - expo-mues-05.jpg
-  caption: 
--
-  image:
-    - expo-mues-06.jpg
-  caption: 
--
-  image:
-    - expo-mues-07.jpg
-  caption: 
--
-  image:
-    - expo-mues-08.jpg
-  caption: 
--
-  image:
-    - expo-mues-09.jpg
-  caption: 
--
-  image:
-    - expo-mues-10.jpg
-  caption: 
--
-  image:
-    - expo-mues-11.jpg
-  caption: 
--
-  image:
-    - expo-mues-12.jpg
-  caption: 
--
-  image:
-    - expo-mues-13.jpg
-  caption: 
--
-  image:
-    - expo-mues-14.jpg
-  caption: 
--
-  image:
-    - expo-mues-15.jpg
-  caption: 
--
-  image:
-    - expo-mues-flyer.jpg
-  caption: 

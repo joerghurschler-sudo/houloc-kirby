@@ -2,38 +2,36 @@ Title: Home
 
 ----
 
-Showeventbox: true
-
-----
-
 Eventlabel: Prochainement
 
 ----
 
-Eventtitle:
+Eventtitle: La Nuit Blanche
 
 ----
 
-Eventdate:
+Eventdate: 2026-06-06
 
 ----
 
-Eventtext:
+Showpopup: false
 
 ----
 
-Eventimage:
+Eventtext: m,asfd,mfadsm
 
 ----
 
-Eventlieu:
+Eventimage: - file://ombvuq3lbl9vqrjb
 
 ----
 
-Eventvernissage:
+Eventlieu: Le  Houloc
+
+----
+
+Eventvernissage: ckdsk
 
 ----
 
 Uuid: cmhdafdqm5i4taa1
-
-----

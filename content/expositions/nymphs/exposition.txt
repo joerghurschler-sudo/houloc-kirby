@@ -10,6 +10,10 @@ Eventdate: 2025-10-02
 
 ----
 
+Flyer: - file://itlhoim5qs7bhnzr
+
+----
+
 Info: Exposition du 2 au 16 octobre 2025
 
 ----
@@ -22,71 +26,69 @@ Text: Nymphs just wanna have fun viendra marquer la dernière programmation du H
 
 ----
 
-Flyer: Nymphs-just-wanna-have-fun_18.jpg
+Gallery:
+
+- 
+  image:
+    - file://trywz9uyym499j5b
+  caption: ""
+- 
+  image:
+    - file://itlhoim5qs7bhnzr
+  caption: ""
+- 
+  image:
+    - file://d8gqxyguacing8b3
+  caption: ""
+- 
+  image:
+    - file://rvriggzxcnipfd0k
+  caption: ""
+- 
+  image:
+    - file://2obvpkiwaisriij0
+  caption: ""
+- 
+  image:
+    - file://k4tpypwbw6z45ofj
+  caption: ""
+- 
+  image:
+    - file://regeq6b3dwdjmju1
+  caption: ""
+- 
+  image:
+    - file://7vulqyful1ztwzn9
+  caption: ""
+- 
+  image:
+    - file://ufvao7mcex5uhezn
+  caption: ""
+- 
+  image:
+    - file://iymxridjy9xjnxo6
+  caption: ""
+- 
+  image:
+    - file://emmpjrvqrx4onr24
+  caption: ""
+- 
+  image:
+    - file://lcltdlhdinoqdwna
+  caption: ""
+- 
+  image:
+    - file://rt0mdmvvdbqvxilk
+  caption: ""
+- 
+  image:
+    - file://blorbqal2bxhfkln
+  caption: ""
+- 
+  image:
+    - file://fgktpaga0h8szvxj
+  caption: ""
 
 ----
 
 Uuid: lazamkp491eiavgb
-----
-Gallery:
-
--
-  image:
-    - Nymphs-just-wanna-have-fun_2.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_3.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_4.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_5.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_6.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_7.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_8.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_10.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_11.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_12.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_13.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_14.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_15.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_17.jpg
-  caption: 
--
-  image:
-    - Nymphs-just-wanna-have-fun_18.jpg
-  caption: 
