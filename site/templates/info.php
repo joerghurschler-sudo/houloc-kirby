@@ -248,6 +248,55 @@ window.kirbyInfoData = {
     }
 };
 </script>
+<!-- JSON-LD: FAQ -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Qu'est-ce que Le Houloc ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le Houloc est une association d'artistes et un lieu de diffusion culturelle à La Courneuve, fondé en 2016. Il regroupe 33 artistes aux pratiques variées : sculpture, photographie, peinture, écriture, installation et vidéo."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Où se trouve Le Houloc ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "18 Rue Jules Ferry, 93120 La Courneuve, France."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Comment visiter Le Houloc ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le Houloc est ouvert lors des événements et vernissages. Consultez la page d'accueil pour les prochaines dates."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Comment contacter Le Houloc ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Par email à le.houloc@gmail.com ou via Instagram et Facebook."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Puis-je exposer au Houloc ?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le Houloc accueille régulièrement des propositions extérieures. Contactez l'association par email pour toute proposition."
+            }
+        }
+    ]
+}
+</script>
 <script src="<?= $site->url() ?>/media/script.js?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/script.js') ?>"></script>
 </body>
 </html>

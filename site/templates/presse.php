@@ -94,5 +94,53 @@ $presseArticles = $page->children()->map(function ($a) {
         </div>
     </section>
 </div>
+
+<!-- JSON-LD: Article for each press piece -->
+<script type="application/ld+json">
+[
+<?php $first = true; foreach ($presseArticles as $article):
+    $imgUrl = '';
+    try { $f = $article->cover()->toFile(); if ($f) $imgUrl = $f->url(); } catch (\Throwable $e) {}
+    if (!$imgUrl) {
+        foreach ($article->files() as $f) {
+            if (in_array($f->extension(), ['jpg','jpeg','png','gif','webp','avif'])) {
+                $imgUrl = $f->url(); break;
+            }
+        }
+    }
+    $dateStr = $article->date()->value() ?: '2020-01-01';
+    $dateParts = explode('/', $dateStr);
+    $isoDate = count($dateParts) === 3 ? $dateParts[2] . '-' . $dateParts[1] . '-' . $dateParts[0] : $dateStr;
+    $authorName = $article->author()->isNotEmpty() ? $article->author()->value() : 'Le Houloc';
+    $artTitle = addslashes($article->title()->value());
+    $artDesc = addslashes(strip_tags($article->description()->value()));
+    $artUrl = $article->url();
+    if (!$first) echo ',';
+    $first = false;
+?>
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "<?= $artTitle ?>",
+    "description": "<?= $artDesc ?>",
+    "author": {
+        "@type": "Person",
+        "name": "<?= addslashes($authorName) ?>"
+    },
+    "datePublished": "<?= $isoDate ?>",
+    "image": "<?= $imgUrl ?>",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Le Houloc",
+        "url": "<?= $site->url() ?>"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "<?= $artUrl ?>"
+    }
+}
+<?php endforeach; ?>
+]
+</script>
 </body>
 </html>
