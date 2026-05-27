@@ -1,4 +1,15 @@
 <!DOCTYPE html>
+
+<!--
+  Website created by Joerg Hurschler
+  https://www.joerghurschler.com
+
+          \       |       /
+        -   \  ( ^ _ ^ )  /   -
+       ──────     |     ──────
+          /       |       \
+-->
+
 <html lang="fr">
 <head>
     <?php $site = site(); $page = page(); ?>
@@ -17,6 +28,7 @@
     <meta name="description" content="<?= esc($metaDesc) ?>">
     <meta name="author" content="Le Houloc">
     <meta name="robots" content="index, follow">
+
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -123,12 +135,10 @@
             <?php endforeach; ?>
         ]
     }
-    </script>
+   </script>
     <?php endif; ?>
 
-    <link rel="stylesheet" href="<?= $site->url() ?>/media/style.css?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/style.css') ?>">
+    <link rel="stylesheet" href="<?= $site->url() ?>/media/style.css?v=<?= filemtime($kirby->root('index') . '/media/style.css') ?>">
 </head>
 <body>
 <?php snippet('info-data') ?>
-</body>
-</html>

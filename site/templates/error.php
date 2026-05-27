@@ -7,5 +7,4 @@
         <a href="<?= $site->url() ?>" style="display: inline-block; background: var(--blue-bg); color: white; padding: 1rem 2.5rem; border-radius: 3rem; text-decoration: none; font-weight: 800; text-transform: uppercase; font-size: 1.1rem; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">Retour à l'accueil</a>
     </div>
 </div>
-</body>
-</html>
+<?php snippet('footer') ?>

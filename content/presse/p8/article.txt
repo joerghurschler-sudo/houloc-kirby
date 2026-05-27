@@ -14,7 +14,7 @@ Cover: presse-boys-dont-cry-2020.jpg
 
 ----
 
-Description: "Podcast avec Jean Claracq, Lenny Rébéré, Mathieu Roquigny et Romain Vicari. \"Il ne faudrait pas pleurer, ne pas jouer à la poupée, ne jamais se montrer vulnérable, ne pas être trop féminin, ne pas avoir peur.\""
+Description: Podcast avec Jean Claracq, Lenny Rébéré, Mathieu Roquigny et Romain Vicari. "Il ne faudrait pas pleurer, ne pas jouer à la poupée, ne jamais se montrer vulnérable, ne pas être trop féminin, ne pas avoir peur."
 
 ----
 

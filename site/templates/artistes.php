@@ -122,9 +122,7 @@ $artistJson[] = [
 
 <script>
 window.kirbyArtistData = <?= json_encode($artistJson, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>;
+window.kirbyMediaUrl = '<?= $site->url() ?>/media';
 </script>
 
-<script src="<?= $site->url() ?>/media/script.js"></script>
-
-</body>
-</html>
+<?php snippet('footer') ?>

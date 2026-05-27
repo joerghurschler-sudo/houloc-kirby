@@ -28,7 +28,15 @@ $aproposText = $aproposPage ? $aproposPage->text()->value() : '';
 // --- PRESSE articles ---
 $presseHtml = '<div class="presse-container" style="display: flex; flex-direction: column; gap: 40px;">';
 if ($pressePage) {
-    foreach ($pressePage->children()->sortBy('title', 'asc') as $article) {
+    $presseArticles = $pressePage->children()->values();
+    usort($presseArticles, function ($a, $b) {
+        $dateA = explode('/', $a->date()->or('01/01/1970'));
+        $dateB = explode('/', $b->date()->or('01/01/1970'));
+        $tsA = mktime(0, 0, 0, (int)$dateA[1], (int)$dateA[0], (int)$dateA[2]);
+        $tsB = mktime(0, 0, 0, (int)$dateB[1], (int)$dateB[0], (int)$dateB[2]);
+        return $tsB - $tsA;
+    });
+    foreach ($presseArticles as $article) {
         // Cover image URL
         $imgUrl = '';
         try {
@@ -45,9 +53,9 @@ if ($pressePage) {
             }
         }
 
-        $title = addslashes($article->title()->value());
-        $author = addslashes($article->author()->value());
-        $desc = addslashes($article->description()->value());
+        $title = esc($article->title()->value());
+        $author = esc($article->author()->value());
+        $desc = esc($article->description()->value());
         $linkType = strtolower($article->linktype()->value());
         $linkUrl = $article->linkurl()->value();
 
@@ -297,6 +305,4 @@ window.kirbyInfoData = {
     ]
 }
 </script>
-<script src="<?= $site->url() ?>/media/script.js?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/script.js') ?>"></script>
-</body>
-</html>
+<?php snippet('footer') ?>

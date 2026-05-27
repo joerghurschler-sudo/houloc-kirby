@@ -63,6 +63,13 @@
             </a>
         </div>
     </div>
+
+    <div id="icon-list-desktop" class="shape">
+        <a href="https://maps.app.goo.gl/RqLSPvRZpQ97soY88" target="_blank"><img src="<?= $site->url() ?>/media/img/map-icon.svg" alt="Map"></a>
+        <a href="https://www.instagram.com/le.houloc/" target="_blank"><img src="<?= $site->url() ?>/media/img/instagram-icon.svg" alt="Instagram"></a>
+        <a href="https://www.facebook.com/LeHouloc/" target="_blank"><img src="<?= $site->url() ?>/media/img/facebook-icon.svg" alt="Facebook"></a>
+        <a href="mailto:le.houloc@gmail.com"><img src="<?= $site->url() ?>/media/img/mail-icon.svg" alt="Mail"></a>
+    </div>
 </div>
 
 <div id="event-overlay">
@@ -127,24 +134,23 @@ if ($page->eventTitle()->isNotEmpty()) {
 
 <?= $eventJsonLd ? '<script type="application/ld+json">' . $eventJsonLd . '</script>' : '' ?>
 <script>
-window.kirbyEventData = {
-    title: "<?= addslashes($page->eventTitle()) ?>",
-    lieu: "<?= addslashes($page->eventLieu()->or('Le Houloc, La Courneuve')) ?>",
-    date: "<?php
-        // Französische Monatsnamen (kein intl extension)
-        $frMonths = ['', 'janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
-        $ts = $page->eventDate()->toDate();
-        $d = date('j', $ts);
-        $m = (int)date('n', $ts);
-        $y = date('Y', $ts);
-        echo addslashes($d . ' ' . $frMonths[$m] . ' ' . $y);
-    ?>",
-    vernissage: "<?= addslashes($page->eventVernissage()) ?>",
-    image: "<?= addslashes($eventImgUrl) ?>",
-    text: "<?= addslashes($page->eventText()) ?>",
-    showPopup: <?= json_encode($page->showPopup()->toBool()) ?>
-};
+<?php
+$frMonths = ['', 'janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+$ts = $page->eventDate()->toDate();
+$d = date('j', $ts);
+$m = (int)date('n', $ts);
+$y = date('Y', $ts);
+$formattedDate = $d . ' ' . ($frMonths[$m] ?? '') . ' ' . $y;
+?>
+window.kirbyEventData = <?= json_encode([
+    'title' => $page->eventTitle()->value(),
+    'lieu' => $page->eventLieu()->or('Le Houloc, La Courneuve')->value(),
+    'subtitle' => $page->eventSubtitle()->value(),
+    'date' => $formattedDate,
+    'vernissage' => $page->eventVernissage()->value(),
+    'image' => $eventImgUrl,
+    'text' => $page->eventText()->value(),
+    'showPopup' => $page->showPopup()->toBool(),
+], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
 </script>
-<script src="<?= $site->url() ?>/media/script.js?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/script.js') ?>"></script>
-</body>
-</html>
+<?php snippet('footer') ?>

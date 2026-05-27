@@ -18,7 +18,7 @@
     <meta property="og:description" content="<?= esc($metaDesc) ?>">
     <meta property="og:url" content="<?= $site->url() ?>/<?= $page->uri() ?>">
     <title>Le Houloc | <?= $page->title() ?></title>
-    <link rel="stylesheet" href="<?= $site->url() ?>/media/style.css?v=<?= filemtime('C:/xampp/htdocs/plainkit/media/style.css') ?>">
+   <link rel="stylesheet" href="<?= $site->url() ?>/media/style.css?v=<?= filemtime($kirby->root('index') . '/media/style.css') ?>">
 </head>
 <body>
 <div class="page-wrapper">
@@ -37,11 +37,15 @@
     <section id="presse-list" class="shape">
         <div class="presse-container">
 <?php
-$presseArticles = $page->children()->map(function ($a) {
-    $dateParts = explode('/', $a->content()->get('date')->or('01/01/1970'));
-    $timestamp = mktime(0, 0, 0, (int)$dateParts[1], (int)$dateParts[0], (int)$dateParts[2]);
-    return ['article' => $a, 'timestamp' => $timestamp];
-})->sortBy('timestamp', 'desc')->pluck('article');
+// Presse-Artikel sortieren: neueste zuerst (PHP usort, da Kirby sortBy mit Closure nicht stabil)
+$presseArticles = $page->children()->values();
+usort($presseArticles, function ($a, $b) {
+    $dateA = explode('/', $a->content()->get('date')->or('01/01/1970'));
+    $dateB = explode('/', $b->content()->get('date')->or('01/01/1970'));
+    $tsA = mktime(0, 0, 0, (int)$dateA[1], (int)$dateA[0], (int)$dateA[2]);
+    $tsB = mktime(0, 0, 0, (int)$dateB[1], (int)$dateB[0], (int)$dateB[2]);
+    return $tsB - $tsA;
+});
 ?>
 <?php foreach ($presseArticles as $article): ?>
             <div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
@@ -80,7 +84,7 @@ $presseArticles = $page->children()->map(function ($a) {
     $label = $labels[$lt] ?? 'Lire la suite →';
     if ($lt === 'pdf') {
         $linkFile = $article->linkFile()->toFile();
-        $linkHref = $linkFile ? $linkFile->url() : '';
+        $linkHref = $linkFile ? $linkFile->url() : $article->linkUrl()->value();
     } else {
         $linkHref = $article->linkUrl()->value();
     }
@@ -97,8 +101,9 @@ $presseArticles = $page->children()->map(function ($a) {
 
 <!-- JSON-LD: Article for each press piece -->
 <script type="application/ld+json">
-[
-<?php $first = true; foreach ($presseArticles as $article):
+<?php
+$articles = [];
+foreach ($presseArticles as $article):
     $imgUrl = '';
     try { $f = $article->cover()->toFile(); if ($f) $imgUrl = $f->url(); } catch (\Throwable $e) {}
     if (!$imgUrl) {
@@ -112,35 +117,30 @@ $presseArticles = $page->children()->map(function ($a) {
     $dateParts = explode('/', $dateStr);
     $isoDate = count($dateParts) === 3 ? $dateParts[2] . '-' . $dateParts[1] . '-' . $dateParts[0] : $dateStr;
     $authorName = $article->author()->isNotEmpty() ? $article->author()->value() : 'Le Houloc';
-    $artTitle = addslashes($article->title()->value());
-    $artDesc = addslashes(strip_tags($article->description()->value()));
-    $artUrl = $article->url();
-    if (!$first) echo ',';
-    $first = false;
+    $articles[] = [
+        '@context' => 'https://schema.org',
+        '@type' => 'Article',
+        'headline' => $article->title()->value(),
+        'description' => strip_tags($article->description()->value()),
+        'author' => [
+            '@type' => 'Person',
+            'name' => $authorName
+        ],
+        'datePublished' => $isoDate,
+        'image' => $imgUrl,
+        'publisher' => [
+            '@type' => 'Organization',
+            'name' => 'Le Houloc',
+            'url' => $site->url()
+        ],
+        'mainEntityOfPage' => [
+            '@type' => 'WebPage',
+            '@id' => $article->url()
+        ]
+    ];
+endforeach;
+echo json_encode($articles, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
 ?>
-{
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "<?= $artTitle ?>",
-    "description": "<?= $artDesc ?>",
-    "author": {
-        "@type": "Person",
-        "name": "<?= addslashes($authorName) ?>"
-    },
-    "datePublished": "<?= $isoDate ?>",
-    "image": "<?= $imgUrl ?>",
-    "publisher": {
-        "@type": "Organization",
-        "name": "Le Houloc",
-        "url": "<?= $site->url() ?>"
-    },
-    "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "<?= $artUrl ?>"
-    }
-}
-<?php endforeach; ?>
-]
 </script>
 </body>
 </html>

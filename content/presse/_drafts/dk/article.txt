@@ -1,0 +1,33 @@
+Title: dk
+
+----
+
+Author: 
+
+----
+
+Date: 
+
+----
+
+Cover: 
+
+----
+
+Description: 
+
+----
+
+Linktype: article
+
+----
+
+Linkurl: 
+
+----
+
+Linkfile: 
+
+----
+
+Uuid: oxw7ow5xwkfukm81

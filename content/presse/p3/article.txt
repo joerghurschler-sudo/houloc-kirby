@@ -10,11 +10,11 @@ Date: 22/01/2022
 
 ----
 
-Cover: presse-partir-du-lieu-malakoff-2022.jpg
+Cover: - file://zz4nr4mpd0sv26ji
 
 ----
 
-Description: "De fait, l'invitation du centre d'art au Houloc pour investir le site de la maison des arts vient naturellement poursuivre ce travail d'observation en lien avec la pratique des collectifs. Le titre de leur projet « Partir du lieu » dévoiler une complicité qu'iels nous proposent."
+Description: De fait, l'invitation du centre d'art au Houloc pour investir le site de la maison des arts vient naturellement poursuivre ce travail d'observation en lien avec la pratique des collectifs. Le titre de leur projet « Partir du lieu » dévoiler une complicité qu'iels nous proposent.
 
 ----
 
@@ -22,7 +22,11 @@ Linktype: pdf
 
 ----
 
-Linkurl: Presse/DP_Houloc_29_11_2021.pdf
+Linkurl: 
+
+----
+
+Linkfile: - file://e9asurlwfscmfnm3
 
 ----
 

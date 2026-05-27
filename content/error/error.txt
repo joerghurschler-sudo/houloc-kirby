@@ -2,6 +2,10 @@ Title: Page non trouvée
 
 ----
 
+Status: unlisted
+
+----
+
 Text: La page que vous cherchez n'existe pas ou a été déplacée.
 
 ----

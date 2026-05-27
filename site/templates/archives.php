@@ -220,7 +220,4 @@ echo json_encode([
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
 ?>;
 </script>
-<script src="<?= $site->url() ?>/media/script.js"></script>
-
-</body>
-</html>
+<?php snippet('footer') ?>

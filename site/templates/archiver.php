@@ -56,5 +56,4 @@
         <?php endif ?>
     </section>
 </div>
-</body>
-</html>
+<?php snippet('footer') ?>

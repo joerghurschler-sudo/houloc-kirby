@@ -16,6 +16,9 @@ fields:
   eventTitle:
     label: Titre de l'événement
     type: text
+  eventSubtitle:
+    label: Sous-titre de l'événement
+    type: text
   eventDate:
     label: Date de l'événement
     type: date

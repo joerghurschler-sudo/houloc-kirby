@@ -73,11 +73,14 @@ if ($pressePage) {
     // Skip if currently rendering the presse page itself (avoids recursion)
     $currentPage = page();
     if (!$currentPage || $currentPage->uri() !== 'presse') {
-    $presseArticles = $pressePage->children()->map(function ($a) {
-    $dateParts = explode('/', $a->date()->or('01/01/1970'));
-    $timestamp = mktime(0, 0, 0, (int)$dateParts[1], (int)$dateParts[0], (int)$dateParts[2]);
-    return ['article' => $a, 'timestamp' => $timestamp];
-})->sortBy('timestamp', 'desc')->pluck('article');
+    $presseArticles = $pressePage->children()->values();
+    usort($presseArticles, function ($a, $b) {
+    $dateA = explode('/', $a->date()->or('01/01/1970'));
+    $dateB = explode('/', $b->date()->or('01/01/1970'));
+    $tsA = mktime(0, 0, 0, (int)$dateA[1], (int)$dateA[0], (int)$dateA[2]);
+    $tsB = mktime(0, 0, 0, (int)$dateB[1], (int)$dateB[0], (int)$dateB[2]);
+    return $tsB - $tsA;
+    });
 
 $presseContent = "<div class=\"presse-container\" style=\"display: flex; flex-direction: column; gap: 40px;\">";
 foreach ($presseArticles as $a) {
