@@ -71,6 +71,25 @@
             </a>
         </div>
     </div>
+
+    <div id="icon-list-desktop" class="shape">
+        <a href="https://maps.app.goo.gl/RqLSPvRQ97soY88" target="_blank"><img src="<?= $site->url() ?>/media/img/map-icon.svg" alt="Map"></a>
+        <a href="https://www.instagram.com/le.houloc/" target="_blank"><img src="<?= $site->url() ?>/media/img/instagram-icon.svg" alt="Instagram"></a>
+        <a href="https://www.facebook.com/LeHouloc/" target="_blank"><img src="<?= $site->url() ?>/media/img/facebook-icon.svg" alt="Facebook"></a>
+        <a href="mailto:le.houloc@gmail.com"><img src="<?= $site->url() ?>/media/img/mail-icon.svg" alt="Mail"></a>
+    </div>
+    <style>
+        @media screen and (min-width: 1025px) {
+            #icon-list-desktop {
+                grid-column: 5 / 10 !important;
+                grid-row: 7 / 9 !important;
+                margin-top: 5rem;
+            }
+            #box-top-artistes {
+                margin-top: 0.85rem;
+            }
+        }
+    </style>
 </div>
 
 <div id="artist-overlay" class="overlay">
