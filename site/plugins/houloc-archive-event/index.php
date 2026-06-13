@@ -342,13 +342,7 @@ HTML;
 
     Kirby::plugin('houloc/archive-event', [
         'routes' => [
-            [
-                'pattern' => 'archiver/verser-aux-archives',
-                'method'  => 'GET',
-                'action'  => function () {
-                    return new Response(HoulocArchiveEvent::renderPage(null), 'text/html');
-                },
-            ],
+            // Public POST endpoint for the form submit (form lives in renderPage())
             [
                 'pattern' => 'archiver/verser-aux-archives',
                 'method'  => 'POST',
@@ -364,6 +358,25 @@ HTML;
                     }
                 },
             ],
+        ],
+        'areas' => [
+            'archiver' => function ($kirby) {
+                return [
+                    // Show in the main panel menu (sidebar)
+                    'menu' => true,
+                    'icon' => 'archive',
+                    'label' => 'Archiver',
+                    // The view that opens when the menu entry is clicked
+                    'views' => [
+                        'archiver' => [
+                            'pattern' => 'archiver/verser-aux-archives',
+                            'action'  => function () {
+                                return new Response(HoulocArchiveEvent::renderPage(null), 'text/html');
+                            },
+                        ],
+                    ],
+                ];
+            },
         ],
     ]);
 }

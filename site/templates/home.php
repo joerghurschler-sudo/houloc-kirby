@@ -153,7 +153,4 @@ window.kirbyEventData = <?= json_encode([
     'showPopup' => $page->showPopup()->toBool(),
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
 </script>
-<?php if ($kirby->user()): ?>
-<script>window.kirbyPanelUser = true;</script>
-<?php endif ?>
 <?php snippet('footer') ?>
