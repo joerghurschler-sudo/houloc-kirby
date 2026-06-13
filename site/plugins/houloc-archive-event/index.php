@@ -368,7 +368,9 @@ HTML;
                     'label' => 'Archiver',
                     // The view that opens when the menu entry is clicked
                     'views' => [
-                        'archiver' => [
+                        // View-key must match the URL segment AFTER the area name.
+                        // URL: /panel/<area>/<view> -> area=archiver, view=verser-aux-archives
+                        'verser-aux-archives' => [
                             'pattern' => 'archiver/verser-aux-archives',
                             'action'  => function () {
                                 return new Response(HoulocArchiveEvent::renderPage(null), 'text/html');
