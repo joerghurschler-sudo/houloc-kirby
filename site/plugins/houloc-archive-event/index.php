@@ -91,6 +91,7 @@ if (!class_exists('HoulocArchiveEvent')) {
             $newPage = $parent->createChild([
                 'slug'     => $slug,
                 'template' => $cfg['template'],
+                'isDraft'  => false,
                 'content'  => [
                     'title'       => $title,
                     'eventdate'   => $dateRaw,
@@ -155,7 +156,7 @@ if (!class_exists('HoulocArchiveEvent')) {
             return $flyerFilename;
         }
 
-        public static function renderPage(?string $error = null): string
+        public static function renderPage(?string $error = null, ?string $success = null): string
         {
             $kirby = App::instance();
             $home  = $kirby->page('home');
@@ -182,6 +183,13 @@ if (!class_exists('HoulocArchiveEvent')) {
             if ($error !== null) {
                 $errorHtml = '<div style="background:#fee2e2;border:1px solid #ef4444;border-radius:6px;padding:1rem;margin-bottom:1.5rem;color:#991b1b;font-size:0.9rem;">
                     <strong>Erreur:</strong> ' . $h($error) . '
+                </div>';
+            }
+
+            $successHtml = '';
+            if ($success !== null) {
+                $successHtml = '<div style="background:#dcfce7;border:1px solid #22c55e;border-radius:6px;padding:1rem;margin-bottom:1.5rem;color:#166534;font-size:0.9rem;">
+                    <strong>OK:</strong> Page archivée — ' . $h($success) . '
                 </div>';
             }
 
@@ -297,6 +305,7 @@ if (!class_exists('HoulocArchiveEvent')) {
         <h1>Verser aux archives</h1>
 
         {$errorHtml}
+        {$successHtml}
 
         <div class="info-box">
             <strong>Cet outil crée une nouvelle page dans les archives</strong>
@@ -352,6 +361,7 @@ HTML;
                     // POST handler for creating archive pages (runs with panel auth context)
                     'requests' => [
                         'archiver/verser-aux-archives' => [
+                            'pattern' => 'archiver/verser-aux-archives',
                             'method' => 'POST',
                             'action' => function () {
                                 $kirby   = kirby();
@@ -360,10 +370,28 @@ HTML;
 
                                 try {
                                     $newPage = HoulocArchiveEvent::createFromHome($target);
-                                    $panelUrl = $kirby->url() . '/panel/pages/' . $newPage->slug() . '/edit';
-                                    return Response::redirect($panelUrl);
+
+                                    // Clear event fields on home page after archiving
+                                    $home = $kirby->page('home');
+                                    if ($home) {
+                                        $home->update([
+                                            'eventTitle'     => '',
+                                            'eventSubtitle'  => '',
+                                            'eventText'      => '',
+                                            'eventImage'     => '',
+                                            'eventDate'      => '',
+                                            'eventLieu'      => '',
+                                            'eventVernissage'=> '',
+                                            'eventLabel'     => '',
+                                            'showPopup'      => '',
+                                        ]);
+                                    }
+
+                                    $typeLabel = HoulocArchiveEvent::TARGETS[$target]['label'] ?? $target;
+                                    $title = addslashes($newPage->title()->value());
+                                    return Response::redirect($kirby->url('panel') . '/archiver?success=1&title=' . urlencode($title) . '&type=' . urlencode($typeLabel));
                                 } catch (\Throwable $e) {
-                                    return Response::redirect($kirby->url() . '/panel/archiver?error=' . urlencode($e->getMessage()));
+                                    return Response::redirect($kirby->url('panel') . '/archiver?error=' . urlencode($e->getMessage()));
                                 }
                             },
                         ],
@@ -374,14 +402,26 @@ HTML;
                         'archiver' => [
                             'pattern' => 'archiver',
                             'action'  => function () {
-                                return new Response(HoulocArchiveEvent::renderPage(null), 'text/html');
+                                $kirby = kirby();
+                                $req = $kirby->request();
+                                $error = $req->query()->get('error');
+                                $success = $req->query()->get('success') === '1'
+                                    ? ($req->query()->get('title') ?? '') . ' — ' . ($req->query()->get('type') ?? '')
+                                    : null;
+                                return new Response(HoulocArchiveEvent::renderPage($error, $success), 'text/html');
                             },
                         ],
                         // Sub-view: /panel/archiver/verser-aux-archives
                         'verser-aux-archives' => [
                             'pattern' => 'archiver/verser-aux-archives',
                             'action'  => function () {
-                                return new Response(HoulocArchiveEvent::renderPage(null), 'text/html');
+                                $kirby = kirby();
+                                $req = $kirby->request();
+                                $error = $req->query()->get('error');
+                                $success = $req->query()->get('success') === '1'
+                                    ? ($req->query()->get('title') ?? '') . ' — ' . ($req->query()->get('type') ?? '')
+                                    : null;
+                                return new Response(HoulocArchiveEvent::renderPage($error, $success), 'text/html');
                             },
                         ],
                     ],

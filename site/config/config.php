@@ -1,6 +1,6 @@
 <?php
 return [
-    'debug' => false,
+    'debug' => true,
     'panel' => [
         'url' => '/plainkit/panel',
     ],
