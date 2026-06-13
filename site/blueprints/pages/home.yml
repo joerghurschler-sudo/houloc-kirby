@@ -46,3 +46,11 @@ fields:
   eventVernissage:
     label: Heure de vernissage
     type: text
+  archiverLink:
+    label: Archiver l'événement
+    type: info
+    text: >
+      <a href="<?= $site->url() ?>/archiver/verser-aux-archives" target="_blank"
+         style="display:inline-block;background:#8a7c68;color:#faf9f7;padding:10px 20px;border-radius:4px;text-decoration:none;font-weight:500;">
+         Verser aux archives →
+      </a>
