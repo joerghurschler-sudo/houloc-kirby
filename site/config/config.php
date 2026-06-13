@@ -1,6 +1,10 @@
 <?php
 return [
     'debug' => false,
+    'panel' => [
+        'url' => '/plainkit/panel',
+    ],
+    'url' => 'http://localhost/plainkit',
     'routes' => [
         [
             'pattern' => 'feed.xml',

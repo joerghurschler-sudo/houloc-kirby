@@ -318,7 +318,7 @@ if (!class_exists('HoulocArchiveEvent')) {
             </table>
         </div>
 
-        <form method="POST" action="{$siteUrl}/archiver/verser-aux-archives">
+        <form method="POST" action="{$siteUrl}/panel/archiver/verser-aux-archives">
             <div class="card">
                 <h2>Type de page</h2>
                 {$targetHtml}
@@ -341,24 +341,7 @@ HTML;
     }
 
     Kirby::plugin('houloc/archive-event', [
-        'routes' => [
-            // Public POST endpoint for the form submit (form lives in renderPage())
-            [
-                'pattern' => 'archiver/verser-aux-archives',
-                'method'  => 'POST',
-                'action'  => function () {
-                    $request = kirby()->request();
-                    $target  = trim((string) $request->get('target', ''));
-
-                    try {
-                        $newPage = HoulocArchiveEvent::createFromHome($target);
-                        return Response::redirect($newPage->panelUrl() . 'edit');
-                    } catch (\Throwable $e) {
-                        return new Response(HoulocArchiveEvent::renderPage($e->getMessage()), 'text/html');
-                    }
-                },
-            ],
-        ],
+        'routes' => [],
         'areas' => [
             'archiver' => function ($kirby) {
                 return [
@@ -366,6 +349,25 @@ HTML;
                     'menu' => true,
                     'icon' => 'archive',
                     'label' => 'Archiver',
+                    // POST handler for creating archive pages (runs with panel auth context)
+                    'requests' => [
+                        'archiver/verser-aux-archives' => [
+                            'method' => 'POST',
+                            'action' => function () {
+                                $kirby   = kirby();
+                                $request = $kirby->request();
+                                $target  = trim((string) $request->get('target', ''));
+
+                                try {
+                                    $newPage = HoulocArchiveEvent::createFromHome($target);
+                                    $panelUrl = $kirby->url() . '/panel/pages/' . $newPage->slug() . '/edit';
+                                    return Response::redirect($panelUrl);
+                                } catch (\Throwable $e) {
+                                    return Response::redirect($kirby->url() . '/panel/archiver?error=' . urlencode($e->getMessage()));
+                                }
+                            },
+                        ],
+                    ],
                     // The view that opens when the menu entry is clicked
                     'views' => [
                         // Area root: /panel/archiver -> show the form directly
