@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // Direct click handler for event-box
     if (eventBox) {
         eventBox.addEventListener("click", (e) => {
+            if (window.kirbyEventData?.annule) return;
             e.preventDefault();
             e.stopPropagation();
             openEvent();
@@ -903,7 +904,7 @@ document.addEventListener("click", (e) => {
 
     // Event box click handler for "plus d'information"
     const eventBox = e.target.closest("#event-box");
-    if (eventBox) {
+    if (eventBox && !window.kirbyEventData?.annule) {
         e.preventDefault();
         openEvent();
     }
