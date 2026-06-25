@@ -46,3 +46,17 @@ fields:
   eventVernissage:
     label: Heure de vernissage
     type: text
+  annulationHeader:
+    label: Annulation
+    type: info
+    text: Si l'événement est annulé
+  eventAnnule:
+    label: Événement annulé
+    type: toggle
+    default: false
+    text: "Oui, l'événement est annulé"
+  eventAnnuleText:
+    label: Texte d'annulation
+    type: text
+    default: "Annulé"
+    help: "Sera affiché en rouge, p.ex. « Annulé à cause du canicule »"

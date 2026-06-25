@@ -8,9 +8,12 @@
     <?php if ($page->eventTitle()->isNotEmpty()): ?>
     <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
         <h3 class="uppercase-label"><?= $page->eventLabel()->or('Prochainement') ?></h3>
-        <h2 itemprop="name"><?= $page->eventTitle() ?></h2>
-        <p><time itemprop="startDate" datetime="<?= $page->eventDate() ?>"><?= $page->eventDate()->toDate('d F Y') ?></time></p>
-        <?php if ($page->showPopup()->toBool()): ?>
+        <h2 itemprop="name"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px; margin-bottom: 0.5rem;"' : '' ?>><?= $page->eventTitle() ?></h2>
+        <?php if ($page->eventAnnule()->toBool() && $page->eventAnnuleText()->isNotEmpty()): ?>
+        <p style="color: red; font-weight: bold; text-transform: uppercase; margin: 0 0 0.3rem 0;"><?= $page->eventAnnuleText() ?></p>
+        <?php endif ?>
+        <p><time itemprop="startDate" datetime="<?= $page->eventDate() ?>"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px;"' : '' ?>><?= $page->eventDate()->toDate('d F Y') ?></time></p>
+        <?php if ($page->showPopup()->toBool() && !$page->eventAnnule()->toBool()): ?>
         <div class="morph-container">
             <span class="morph-text"><span>p</span><span>l</span><span>u</span><span>s</span><span>&nbsp;</span><span>d</span><span>'</span><span>i</span><span>n</span><span>f</span><span>o</span><span>r</span><span>m</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span><span>s</span></span>
         </div>
@@ -151,6 +154,8 @@ window.kirbyEventData = <?= json_encode([
     'image' => $eventImgUrl,
     'text' => $page->eventText()->value(),
     'showPopup' => $page->showPopup()->toBool(),
+    'annule' => $page->eventAnnule()->toBool(),
+    'annuleText' => $page->eventAnnuleText()->value(),
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
 </script>
 <?php snippet('footer') ?>

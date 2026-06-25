@@ -38,4 +38,12 @@ Eventvernissage:
 
 ----
 
+Eventannule: true
+
+----
+
+Eventannuletext: Annulation à cause du canicule
+
+----
+
 Uuid: cmhdafdqm5i4taa1
