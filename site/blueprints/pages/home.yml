@@ -59,4 +59,4 @@ fields:
     label: Texte d'annulation
     type: text
     default: "Annulé"
-    help: "Sera affiché en rouge, p.ex. « Annulé à cause du canicule »"
+    help: "Sera affiché en rouge, p.ex. « Annulé en raison de la canicule »"
