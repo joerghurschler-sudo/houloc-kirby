@@ -2,31 +2,6 @@ Title: Lucie Douriaud
 
 ----
 
-Gallery:
-
--
-  image:
-    - Lucie-Douriaud_Quand un océan meurt_2021.jpg
-  caption: Quand un océan meurt, une montagne naît, 2021, moulage, plâtre, plastiques et coquillages broyés, bois brûlé, acier, 150 x 240 x 300 cm, © Salim Santa Lucia
--
-  image:
-    - Lucie-Douriaud-The next oil_2_2023.jpg
-  caption: The next oil #2, 2023, moulage, pâte de verre, acier, laiton, cuivre, installation aux dimensions variables, © Salim Santa Lucia
--
-  image:
-    - Lucie-Douriaud-The next oil_2b_2023.jpg
-  caption: The next oil #2, 2023, © Salim Santa Lucia
--
-  image:
-    - Lucie-Douriaud_Abies Nordmanniana_2024.jpg
-  caption: Abies Nordmanniana #2, 2024, aiguilles d'un sapin de Noël broyées, tubes PVC cristal, fils métalliques, tourillons brûlés, © Salim Santa Lucia
--
-  image:
-    - Lucie-Douriaud_Nouer le Dur_2024.jpg
-  caption: Nourer le Dur, 2024, feutre et encre sur papier Bristol, tressage aux fils métalliques, bois brûlé, © Mathieu Roquigny
-
-----
-
 Bio: <div style='margin-bottom: 12px;'>« Ne rien extraire ni prélever, faire avec l'existant : telle serait la devise de <strong>Lucie Douriaud</strong>, dont l'économie de production observe une éthique de la sobriété reposant sur la récupération des chutes et déchets, leur pulverisation et réemploi. »</div><div style='margin-bottom: 12px;'>« L'extractivisme sans borne qui ravage les écosystèmes, la production accélérée et massive des déchets débordent donc les préoccupations des années 1970. Habituée dès la primaire à faire des nettoyages de printemps en forêt, l'artiste appartient à cette génération saisie par l'éco-anxiété et la solastalgie, ce sentiment d'impuissante tristesse face à la disparition d'un paysage ou d'une saison.</div><div style='margin-bottom: 12px;'>Témoin de la fuite de carburants dans les océans et de plastiques dans les organismes, <strong>Douriaud</strong> pense certaines sculptures comme de véritables pièges, capables d'incorporer des particules de matière dans la course effrénée qui les propulse de la mine à la décharge, de leur site d'extraction à celui de leur enfouissement. »</div><div style='margin-top: 12px; font-style: italic;'>— Hélène Meisel, Collecter, trier, pulveriser, piéger. La méthode Douriaud, bourse Ekphrasis ADAGP, novembre 2024</div>
 
 ----
@@ -36,6 +11,41 @@ Website: https://luciedouriaud.fr/
 ----
 
 Instagram: https://www.instagram.com/lucie.douriaud/
+
+----
+
+Gallery:
+
+- 
+  image:
+    - file://q4xi4oshxhi7ucrd
+  caption: >
+    Quand un océan meurt, une montagne
+    naît, 2021, moulage, plâtre,
+    plastiques et coquillages broyés, bois
+    brûlé, acier, 150 x 240 x 300 cm, ©
+    Salim Santa Lucia
+- 
+  image:
+    - file://qxkcgmj1clnarsls
+  caption: 'The Next Oil  #2, 2023 moulage, pâte de verre, soudure, plâtre, verre, acier, laiton, cuivre Photo © Salim Santa Lucia et Lucie Douriaud '
+- 
+  image:
+    - file://3ewyclz5wzo42wyl
+  caption: 'The Next Oil #2, 2023 moulage, pâte de verre, soudure, plâtre, verre, acier, laiton, cuivre Photo © Salim Santa Lucia et Lucie Douriaud '
+- 
+  image:
+    - file://i1jqgn0rsw7s7p0l
+  caption: "Abies Nordmannina #2, 2024 aiguilles d'un sapin de Noël broyées, tubes PVC cristal, fils mtétalliques, tourillons brûlés Photo © Salim Santa Lucia "
+- 
+  image:
+    - file://j0q8kafubmtnlbqx
+  caption: >
+    Nouer le dur, 2024, dessin feutre et
+    encres, tressage, bois brûlé, papier
+    Bristol, fils plastiques et
+    métalliques, bois Photo © Mathieu
+    Roquigny
 
 ----
 

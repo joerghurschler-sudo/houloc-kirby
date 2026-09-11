@@ -10,7 +10,7 @@ Date: 22/01/2021
 
 ----
 
-Cover: presse-banlieue-espace-liberte-2021.jpg
+Cover: - file://hi30zoxjrue07hex
 
 ----
 
@@ -22,7 +22,11 @@ Linktype: pdf
 
 ----
 
-Linkurl: Presse/QDA_2021-01-22.pdf
+Linkurl: 
+
+----
+
+Linkfile: - file://hqovi2k60xx8ecwu
 
 ----
 

@@ -10,7 +10,7 @@ Date: 29/09/2022
 
 ----
 
-Cover: presse-artais-art-contemporain-2022.jpg
+Cover: - file://20pekhvfcidzwaad
 
 ----
 
@@ -22,7 +22,11 @@ Linktype: pdf
 
 ----
 
-Linkurl: Presse/Le Houloc - Artais Artcontemporain - 29 septembre 2022.pdf
+Linkurl: 
+
+----
+
+Linkfile: - file://du5z4tpsfgeooksa
 
 ----
 

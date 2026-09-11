@@ -1,0 +1,95 @@
+Title: NUIT BLANCHE 2026
+
+----
+
+Eventdate: 2026-06-06
+
+----
+
+Flyer: - file://zhyrfubzy7jccgp1
+
+----
+
+Info: Inauguration du nouveau lieu & exposition collective – 06.06.2026
+
+----
+
+Description:
+
+<div style='margin-bottom: 12px;'><b>ARTISTES :</b> <span class='archive-artist-name'>Anaïs Benguigui, Mehdi Benainous, Salomé Botella,  Mélissa Boucher, Marta Budkiewicz, Marion Chaillou,  Elisa Chaveneau, Célia Coëtte, Agathe Dos Santos,  Lucie Douriaud, Jules Dumoulin, Hugo Ferretto,  Mathilde Geldhof, Charlotte Heninger, Joerg Hurschler, Vojtech Janyska, Vanina Langer, Eloïse Le Gallo,  Clémence Mauger, Audrey Matt-Aubert, Mikaël Monchicourt,  Lenny Rébéré, Mathieu Roquigny, Laura Rouzet,  Kevin Rouillard, Mercedes Semino, Lise Stoufflet,  Laure Tiberghien, Raphaël Tiberghien, Pauline Toyer, Victor Vaysse, Romain Vicari, Noémie Vincent-Maudry.
+</span></div><div><b>COMMISSARIAT :</b> <span class='archive-artist-name'>Nous sommes au regret (Jeanne Mathas et Laure Saffroy-Lepesqueur)</span></div>
+
+----
+
+Text:
+
+« Pour l’amour de l’art. L’expression est usée, presque ironique — et c’est précisément là que réside son intérêt. Elle porte en elle une ambivalence que le Houloc revendique : celle d’un collectif qui choisit de faire, malgré tout.<br>
+Que ne ferait-on pas ? Déménager dix ans de pensée et de création, s’embarquer à trente-trois dans une aventure sans filet, mettre son travail en pause pour que chacun·e trouve sa place.<br>
+Cette exposition ne cherche pas à célébrer des génies solitaires — elle raconte le groupe, la bande. Un dedans partagé où l’on compose à plusieurs cœurs. Les conditions matérielles de la création ne sont pas anecdotiques : elles sont ici les étais.<br>
+Quelque chose se révèle à mesure que la nuit avance — pas dans l’éclat d’un coup de projecteur, mais dans l’accumulation patiente des gestes, des présences, des fatigues. C’est aux bords que les collectifs inventent, depuis toujours, de nouveaux archipels.<br>
+L’amour de l’art n’est plus une posture romantique. C’est un entêtement politique. »<br>
+
+<br>
+
+<i>- Jeanne Mathas et Laure Saffroy-Lepesqueur, Nous sommes au regret. -</i>
+
+----
+
+Gallery:
+
+- 
+  image:
+    - file://pi6ecxayxpcpq68c
+  caption: ""
+- 
+  image:
+    - file://3wd3nuomydvbvz99
+  caption: ""
+- 
+  image:
+    - file://qkiif0txqyaggusm
+  caption: ""
+- 
+  image:
+    - file://orrgemt6bqgvf3uq
+  caption: ""
+- 
+  image:
+    - file://mtuhmul7n7paem1e
+  caption: ""
+- 
+  image:
+    - file://1jxmmehhabtd5p56
+  caption: ""
+- 
+  image:
+    - file://x56r6ro8p6c1oskr
+  caption: ""
+- 
+  image:
+    - file://sgsdlbxm3llqxlhv
+  caption: ""
+- 
+  image:
+    - file://e862yogj3yvwa1bc
+  caption: ""
+- 
+  image:
+    - file://n5dlycnidihvg9um
+  caption: ""
+- 
+  image:
+    - file://fewbfnpwqr3cbkbj
+  caption: ""
+- 
+  image:
+    - file://gtjp9jvsaanzzkvb
+  caption: ""
+- 
+  image:
+    - file://xm3lmejrozgbylgj
+  caption: ""
+
+----
+
+Uuid: amm7ju7ryw7aagns

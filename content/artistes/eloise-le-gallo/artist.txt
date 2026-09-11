@@ -1,29 +1,4 @@
-Title: Eloïse Le Gallo
-
-----
-
-Gallery:
-
--
-  image:
-    - Eloise-Le-Gallo_Julia Borderie_Bleu_silico_2022.jpeg
-  caption: Bleu Silico, Eloïse Le Gallo & Julia Borderie, 2022, film 16 mm et HD 16'
--
-  image:
-    - Eloise-Le-Gallo_Julia Borderie_Remontage_Lithostase et Tachychronie_2024_©FredMargueron.jpeg
-  caption: "Remontage : Lithostase et Tachychronie, Eloïse Le Gallo & Julia Borderie, 2024, films 16 mm numérisés, 11'55 et 9'"
--
-  image:
-    - Eloise-Le-Gallo_Julia Borderie_Æquo_2023.jpeg
-  caption: ÆQUO, Eloïse Le Gallo & Julia Borderie, 2023, film 16 mm et 3D, 20'
--
-  image:
-    - Eloise-Le-Gallo_Julia Borderie_Troisieme_main_2021_©Nicolas Brasseur.jpeg
-  caption: La troisième main, Eloïse Le Gallo & Julia Borderie, 2021, Verre, métal, plâtre, 120 x 30 x 40 cm
--
-  image:
-    - Eloise-Le-Gallo_Julia Borderie_yec_silex_2021_©RachaelWoodson.jpeg
-  caption: Yec silex, 2021, Silex, 22,5 x 28 x 7 cm
+Title: Eloïse Le Gallo & Julia Borderie
 
 ----
 
@@ -36,6 +11,31 @@ Website: http://www.eloiselegallo.com/index.html
 ----
 
 Instagram: https://www.instagram.com/borderielegallo/
+
+----
+
+Gallery:
+
+- 
+  image:
+    - file://gupffrktkmjm0g0x
+  caption: "Bleu Silico, Eloïse Le Gallo & Julia Borderie, 2022, film 16 mm et HD 16'"
+- 
+  image:
+    - file://4nhw1rvnbte1p8tl
+  caption: "Remontage : Lithostase et Tachychronie, Eloïse Le Gallo & Julia Borderie, 2024, films 16 mm numérisés, 11'55 et 9'"
+- 
+  image:
+    - file://pe7urhnde9rsqiu8
+  caption: "ÆQUO, Eloïse Le Gallo & Julia Borderie, 2023, film 16 mm et 3D, 20'"
+- 
+  image:
+    - file://egn9bkvqzpgmjlrq
+  caption: 'La troisième main, Eloïse Le Gallo & Julia Borderie, 2021, Verre, métal, plâtre, 120 x 30 x 40 cm'
+- 
+  image:
+    - file://b2ftlwzut5qivmo3
+  caption: Yec silex, 2021, Silex, 22,5 x 28 x 7 cm
 
 ----
 
