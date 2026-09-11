@@ -13,7 +13,8 @@ document.addEventListener("DOMContentLoaded", () => {
     // Direct click handler for event-box
     if (eventBox) {
         eventBox.addEventListener("click", (e) => {
-            if (window.kirbyEventData?.annule) return;
+            // Popup nur bei aktivem "plus d'informations" (showPopup) und nicht annulliert
+            if (window.kirbyEventData?.annule || !window.kirbyEventData?.showPopup) return;
             e.preventDefault();
             e.stopPropagation();
             openEvent();
@@ -904,7 +905,7 @@ document.addEventListener("click", (e) => {
 
     // Event box click handler for "plus d'information"
     const eventBox = e.target.closest("#event-box");
-    if (eventBox && !window.kirbyEventData?.annule) {
+    if (eventBox && window.kirbyEventData?.showPopup && !window.kirbyEventData?.annule) {
         e.preventDefault();
         openEvent();
     }
