@@ -1,4 +1,12 @@
 <?php snippet('header') ?>
+<?php
+// Französische Datumsformatierung (ohne intl-Extension)
+$frMonths = ['', 'janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+$eventTs  = $page->eventDate()->toDate();
+$eventDateFr = ($eventTs !== false && $eventTs !== null)
+    ? date('j', $eventTs) . ' ' . ($frMonths[(int)date('n', $eventTs)] ?? '') . ' ' . date('Y', $eventTs)
+    : '';
+?>
 <div class="page-wrapper">
     <header id="box-top" class="shape">
         <h1>Le<br>Houloc</h1>
@@ -12,7 +20,7 @@
         <?php if ($page->eventAnnule()->toBool() && $page->eventAnnuleText()->isNotEmpty()): ?>
         <p style="color: red; font-weight: bold; text-transform: uppercase; margin: 0 0 0.3rem 0;"><?= $page->eventAnnuleText() ?></p>
         <?php endif ?>
-        <p><time itemprop="startDate" datetime="<?= $page->eventDate() ?>"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px;"' : '' ?>><?= $page->eventDate()->toDate('d F Y') ?></time></p>
+        <p><time itemprop="startDate" datetime="<?= $page->eventDate() ?>"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px;"' : '' ?>><?= $eventDateFr ?></time></p>
         <?php if ($page->showPopup()->toBool() && !$page->eventAnnule()->toBool()): ?>
         <div class="morph-container">
             <span class="morph-text"><span>p</span><span>l</span><span>u</span><span>s</span><span>&nbsp;</span><span>d</span><span>'</span><span>i</span><span>n</span><span>f</span><span>o</span><span>r</span><span>m</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span><span>s</span></span>
@@ -137,19 +145,11 @@ if ($page->eventTitle()->isNotEmpty()) {
 
 <?= $eventJsonLd ? '<script type="application/ld+json">' . $eventJsonLd . '</script>' : '' ?>
 <script>
-<?php
-$frMonths = ['', 'janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
-$ts = $page->eventDate()->toDate();
-$d = date('j', $ts);
-$m = (int)date('n', $ts);
-$y = date('Y', $ts);
-$formattedDate = $d . ' ' . ($frMonths[$m] ?? '') . ' ' . $y;
-?>
 window.kirbyEventData = <?= json_encode([
     'title' => $page->eventTitle()->value(),
     'lieu' => $page->eventLieu()->or('Le Houloc, La Courneuve')->value(),
     'subtitle' => $page->eventSubtitle()->value(),
-    'date' => $formattedDate,
+    'date' => $eventDateFr,
     'vernissage' => $page->eventVernissage()->value(),
     'image' => $eventImgUrl,
     'text' => $page->eventText()->value(),
