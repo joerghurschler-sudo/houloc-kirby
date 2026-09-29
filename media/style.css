@@ -558,12 +558,12 @@ transform: translateY(0.3rem) scale(1.02);
     transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
     will-change: transform;
     /* -3rem (-48px) schnitt 15px in #info-nav-box, -1rem (+32px) war zu tief.
-       -1.5rem = Mitte: 9px Luft zur Nav-Box. Hover-Regel mitziehen! */
-    transform: translateY(-1.5rem);
+       -1.75rem = 5px Luft zur Nav-Box. Hover-Regel mitziehen! */
+    transform: translateY(-1.75rem);
 }
 
 #info-socials-info:hover {
-transform:  translateY(-1.5rem) scale(1.02);
+transform:  translateY(-1.75rem) scale(1.02);
 }
 
 #box-bottom-info {
