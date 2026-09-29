@@ -440,7 +440,9 @@ transform:  translateY(-45px) scale(1.02);
 }
 
 #box-top-info {
-    grid-column: 6 / 14;
+    /* war 6 / 14: Spalte 6 geht an #info-menu, damit die Nav-Leiste nach rechts
+       breiter wird (479 -> 581px) und die drei Woerter Luft bekommen. */
+    grid-column: 7 / 14;
     grid-row: 1 / 6;
     padding: 2.5rem;
     border-radius: 6.25rem 1.25rem 8.75rem 6.25rem;
@@ -457,7 +459,7 @@ transform:  translateY(-45px) scale(1.02);
 }
 
 #info-menu {
-    grid-column: 1 / 6;
+    grid-column: 1 / 7;
     grid-row: 3 / 3;
     display: flex;
     flex-direction: column;
@@ -476,12 +478,12 @@ transform:  translateY(-45px) scale(1.02);
         transform: translateY(-1rem);
 }
 
-/* Engerer Abstand als der generische `nav ul { gap: 2.5rem }`: die drei Woerter
-   (Current/Artistes/Archives) fuellen die Box bei 1.8rem fast ganz aus, mit 40px
-   Abstand lief die Liste links/rechts aus der Box. ID-Selektor gewinnt gegen
+/* Engerer Abstand als der generische `nav ul { gap: 2.5rem }`, aber genug Luft:
+   seit #info-menu Spalte 6 mitbenutzt (1 / 7), hat die Leiste Platz fuer 24px
+   zwischen den Woertern plus ~40px Rand links/rechts. ID-Selektor gewinnt gegen
    `nav ul` — die Kopfzeilen-Nav bleibt unberuehrt. */
 #info-menu ul {
-    gap: 0.625rem;
+    gap: 1.5rem;
 }
 
 #info-menu:hover {
@@ -3486,6 +3488,14 @@ nav a:hover {
     }
     h1 {
         font-size: clamp(3.5rem, 8vw, 4.5rem) !important;
+    }
+    /* Nur Info-Seite: seit #box-top-info Spalte 6 an #info-menu abgibt (7 / 14)
+       ist die Box 102px schmaler. "INFORMATIONS" braucht bei 4.5rem 531px und
+       klippte damit in Fenstern unter ~1200px am Rand. 5.7vw laesst die Schrift
+       dort mitschrumpfen; ab ~1263px greift weiterhin die 4.5rem-Grenze, auf
+       breiten Schirmen aendert sich also nichts. */
+    #box-top-info h1 {
+        font-size: clamp(3.5rem, 5.5vw, 4.5rem) !important;
     }
     .subtitle {
         font-size: 0.9rem !important;
