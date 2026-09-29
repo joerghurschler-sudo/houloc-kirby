@@ -1697,6 +1697,20 @@ nav a:hover {
     margin-bottom: 15px !important;
 }
 
+/* Schmale Desktop-Fenster (1025-1200px): die drei Woerter fuellen die Nav-Box so
+   stark, dass der erste Buchstabe in die grosse linke Kurve laeuft und
+   abgeschnitten wirkt. #info-menu hat border-radius 6.25rem = 100px; bei 108px
+   Boxhoehe beisst die Kurve auf Hoehe des Text-Oberrandes ~23px in die Box.
+   Rechnung (verifiziert: Box = (Fenster-400)/2 + 150): die Woerter brauchen bei
+   1.8rem 477px, die Box muss also >=547px sein -> das ist erst ab ~1194px der
+   Fall. Unter 1200px daher 1.4rem (wie im Tablet-Block) -> 382px, Rand ~40px.
+   Ab 1200px bleibt alles wie bisher. */
+@media screen and (min-width: 1025px) and (max-width: 1200px) {
+    #info-menu li a {
+        font-size: 1.4rem;
+    }
+}
+
 /* ===========================================
    MEDIA QUERIES - TABLET/LAPTOP 1024px
    =========================================== */
@@ -1855,12 +1869,18 @@ nav a:hover {
         display: flex;
         flex-direction: row;
         justify-content: center;
-        flex-wrap: nowrap;
+        /* jetzt umbrechen statt abschneiden. Vorher: flex-wrap: nowrap +
+           overflow-x: auto -> war der Inhalt breiter als die Box (schmales
+           Handy, andere Font-Metriken), wurde der Listenanfang links STUMM
+           weggeklippt ("das C von CURRENT ist abgeschnitten") und war auch
+           nicht scrollbar. overflow-x ist jetzt visible, gewrappt wird nur
+           wenn es tatsaechlich nicht passt. */
+        flex-wrap: wrap;
         gap: 1.5rem;
         padding: 0;
         margin: 0;
         list-style: none;
-        overflow-x: auto;
+        overflow-x: visible;
     }
 
     #info-menu li a {
