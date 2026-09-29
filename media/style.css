@@ -1996,11 +1996,14 @@ nav a:hover {
 
     #box-mid ul {
         display: flex;
-        flex-wrap: nowrap;
+        /* Wie #info-menu ul: nowrap + overflow-x: auto schnitt den Listenanfang
+           links STUMM ab, sobald der Inhalt breiter war als die Box (schmales
+           Handy, hochskalierte Systemschrift). Jetzt umbrechen statt klippen. */
+        flex-wrap: wrap;
         justify-content: center;
         gap: 1.5rem;
         padding: 0;
-        overflow-x: auto;
+        overflow-x: visible;
     }
 
     #box-mid li a {
@@ -2168,12 +2171,13 @@ nav a:hover {
 
     #archive-menu ul {
         display: flex;
-        flex-wrap: nowrap;
+        /* dito #info-menu ul: umbrechen statt links abschneiden */
+        flex-wrap: wrap;
         justify-content: center;
         gap: 1.5rem;
         padding: 0;
         list-style: none;
-        overflow-x: auto;
+        overflow-x: visible;
     }
 
     #archive-menu a {
@@ -2313,13 +2317,14 @@ nav a:hover {
 
     #box-mid-artistes ul {
         display: flex;
-        flex-wrap: nowrap;
+        /* dito #info-menu ul: umbrechen statt links abschneiden */
+        flex-wrap: wrap;
         justify-content: center;
         gap: 1.5rem;
         padding: 0;
         margin: 0;
         list-style: none;
-        overflow-x: auto;
+        overflow-x: visible;
     }
 
     #box-mid-artistes li a, #box-mid li a, #archive-menu li a, #info-menu li a {
