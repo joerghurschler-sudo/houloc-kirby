@@ -3653,7 +3653,7 @@ nav a:hover {
 .partner-card a {
     display: block;
     width: 100%;
-    max-width: 160px;
+    max-width: 110px;
     margin: 0 auto;
     /* Hausstil: alle interaktiven Boxen der Site nutzen scale(1.02) mit dieser
        Kurve (Referenz #archive-menu) — hier NICHT abweichen. */
@@ -3665,11 +3665,19 @@ nav a:hover {
     transform: scale(1.02);
 }
 
+/* Gleiche SICHTBARE Breite fuer alle Logos. Vorher 160x80 + object-fit:
+   contain -> die BOX war gleich, das Logo nicht: quadratische Logos 80px breit,
+   Wortmarken volle 160px (gemessen 80.0 / 80.3 / 100.6 / 160 / 160 / 160).
+   Mit QUADRATISCHER Box und object-fit: contain ist die sichtbare Breite fuer
+   jedes Seitenverhaeltnis >= 1 identisch (die Boxhoehe begrenzt dann nur die
+   Hoehe). Alle sechs Partner liegen bei AR 1.00 - 4.44 -> jetzt alle exakt
+   110px breit, nur die Hoehe variiert (27-110px). aspect-ratio haelt die Box
+   quadratisch, auch wenn die Spalte schmaler wird (Mobile). */
 .partner-logo {
     display: block;
     width: 100%;
-    max-width: 160px;
-    height: 80px;
+    max-width: 110px;
+    aspect-ratio: 1 / 1;
     margin: 0 auto;
     object-fit: contain;
 }
