@@ -119,9 +119,22 @@ if ($partenairesPage) {
             }
         }
         $name = addslashes($p->title()->or('Partenaire'));
+        $partnerLink = trim((string)$p->link()->value());
         if ($logoUrl) {
-            $partenairesHtml .= '<div style="display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;">';
-            $partenairesHtml .= '<img src="' . $logoUrl . '" alt="' . $name . '" style="max-width: 100%; max-height: 80px; object-fit: contain;" loading="lazy">';
+            $logoImg = '<img class="partner-logo" src="' . $logoUrl . '" alt="' . $name
+                     . '" loading="lazy">';
+            $partenairesHtml .= '<div class="partner-card">';
+            if ($partnerLink !== '') {
+                // Klick aufs Logo oeffnet die Partner-Website in neuem Tab.
+                // rel=noopener verhindert, dass die Zielseite window.opener nutzen kann.
+                $partenairesHtml .= '<a href="' . esc($partnerLink)
+                                  . '" target="_blank" rel="noopener noreferrer" title="'
+                                  . $name . '">' . $logoImg . '</a>';
+            } else {
+                // Ohne gepflegten Link bewusst KEIN <a>: ein leeres href waere ein
+                // toter Link (klickbar, tut nichts) — genau das war der Fehler.
+                $partenairesHtml .= $logoImg;
+            }
             $partenairesHtml .= '</div>';
         }
     }

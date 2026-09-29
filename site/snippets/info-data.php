@@ -59,8 +59,18 @@ if ($partenairesPage) {
                 $logoUrl = $site->url() . '/media/img/' . rawurlencode($logoFile ?? $p->logo()->value());
             }
             if ($logoUrl) {
-                $partenairesContent .= "<div style=\"display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;\">";
-                $partenairesContent .= "<img src=\"{$logoUrl}\" alt=\"Partenaire\" style=\"max-width: 100%; max-height: 80px; object-fit: contain;\">";
+                // Gleiche Markup-/Klassen-Struktur wie info.php: eine gemeinsame
+                // Logo-Box (max 160x80, object-fit:contain) + echter Link in neuem Tab.
+                $partnerLink = trim((string)$p->link()->value());
+                $partnerImg = "<img class=\"partner-logo\" src=\"{$logoUrl}\" alt=\"Partenaire\" loading=\"lazy\">";
+                $partenairesContent .= "<div class=\"partner-card\">";
+                if ($partnerLink !== '') {
+                    $partenairesContent .= "<a href=\"" . esc($partnerLink)
+                                         . "\" target=\"_blank\" rel=\"noopener noreferrer\">"
+                                         . $partnerImg . "</a>";
+                } else {
+                    $partenairesContent .= $partnerImg;
+                }
                 $partenairesContent .= "</div>";
             }
         }
