@@ -3681,3 +3681,13 @@ nav a:hover {
     margin: 0 auto;
     object-fit: contain;
 }
+
+/* Mobile: Logos ruecken enger zusammen. Der Abstand zwischen zwei Logos ist
+   Card-Padding unten + Grid-gap (30px, Inline-Style in info.php/info-data.php)
+   + Card-Padding oben = 20+30+20 = 70px. Auf dem Handy zu luftig -> Padding 8px
+   macht 8+30+8 = 46px. Desktop bleibt bei 20px. */
+@media screen and (max-width: 1024px) {
+    .partner-card {
+        padding: 8px;
+    }
+}
