@@ -151,11 +151,16 @@ h1 {
         inset 0 0 0 4px rgba(0, 0, 0, 1),
         0 8px 20px rgba(0, 0, 0, 0.12),
         0 20px 50px rgba(0, 0, 0, 0.15);
-        transform: translateY(1rem);
+        /* 1rem nach rechts: die Hover-Skalierung waechst um den Mittelpunkt und
+           schob die linke Kante 6.2px nach aussen -> sie stiess an den
+           Viewport-Rand (6.4px Padding - 6.2px = 0.2px). Mit Versatz:
+           Ruhe 22.4px, Hover 16.2px -> nie am Rand. Nur Desktop; im
+           Mobile-Block sind die Hover-Bewegungen abgeschaltet. */
+        transform: translate(1rem, 1rem);
 }
 
 #box-mid:hover {
-    transform: translateY(1rem) scale(1.02);
+    transform: translate(1rem, 1rem) scale(1.02);
 }
 
 #box-bottom {
