@@ -1508,166 +1508,16 @@ document.addEventListener('DOMContentLoaded', () => {
     // loadTimelineEvents(); — events-data.json existiert nicht im Kirby-Projekt
 });
 
-const infoData = {
-    apropos: {
-        title: "À PROPOS",
-        content: `
-            <img src="img/Le-Houloc_La_Courneuve_1.jpg" style="width:100%; border-radius: 20px; margin-top: 20px; margin-bottom:20px;">
-            <p style="font-size: 1.2rem; line-height: 1.7; text-align: justify; hyphens: auto;">Le Houloc est une association loi 1901 ayant pour objet le soutien de la création et de la recherche artistique, ainsi que sa diffusion.</p>
-            <p style="font-size: 1.2rem; line-height: 1.7; text-align: justify; hyphens: auto;">Le Houloc a été créé en 2016 par un ensemble d'artistes émergents, désireux de travailler ensemble, de partager recherches et savoirs. Installée dans une ancienne menuiserie d'Aubervilliers, l'association a rassemblé au fil des années 22 artistes poursuivant chacun des pratiques singulières, allant de la sculpture à la photographie en passant par la peinture, l'écriture, ou encore l'installation et la vidéo. Cet éventail pluridisciplinaire est le socle sur lequel repose une volonté d'échange et de mise en commun des points de vue et des compétences dans le but de tirer profit de leur complémentarité.</p>
-            <p style="font-size: 1.2rem; line-height: 1.7; text-align: justify; hyphens: auto;">Le Houloc a déménagé début 2026 à La Courneuve, dans un nouveau lieu plus vaste. L'association compte aujourd'hui 33 artistes et continue de s'organiser selon la même dynamique fondatrice : un espace géré par les artistes eux-mêmes, composé d'ateliers personnels et partagés dont les spécificités permettent à chacun d'expérimenter, d'approfondir différentes techniques et de mener à terme ses projets. Un espace dédié aux expositions offre la possibilité d'une ouverture au-delà de l'association, permettant à ses membres de partager leurs recherches et d'accueillir des propositions émanant de l'extérieur.</p>
-            <p style="font-size: 1rem; line-height: 1.7; text-align: justify; hyphens: auto; font-style: italic; padding-bottom: 3rem;">* Le houloc est un singe homininoïde de la famille des hylobatidés.</p>
-        `
-    },
-    presse: {
-        title: "PRESSE",
-        content: `
-            <div class="presse-container" style="display: flex; flex-direction: column; gap: 40px;">
-                
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; margin-top: 20px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
-<img src="img/presse-atelier-collectif-2024.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">LE HOULOC, UN ATELIER COLLECTIF FACE À L'INCERTITUDE DE SON AVENIR</h3>
-                        <small style="color: #666;">Par Thibault Bissirier - 11/12/2024</small>
-<p style="margin-top: 12px; font-size: .95rem; line-height: 1.7; text-align: justify; hyphens: auto;">"Après huit ans passés à Aubervilliers, les artistes du Houloc sont contraints de quitter leurs locaux en 2025. Un tournant pour ce collectif qui doit, comme beaucoup d'ateliers basés en banlieue parisienne, se plier à la pression immobilière des promoteurs."</p>
-                        <a href="https://laperle-paris.com/article_actualites/le-houloc-un-atelier-collectif-face-a-lincertitude-de-son-avenir/" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Lire l'article →</a>
-                    </div>
-                </div>
-
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
-<img src="img/presse-artais-art-contemporain-2022.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">LE HOULOC - ARTAIS ART CONTEMPORAIN</h3>
-                        <small style="color: #666;">Par Alexia Pierre - 29/09/2022</small>
-                        <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;">"Un tabouret s'octroie le rôle de piédestal. Un fauteuil celui de chevalet. Sur chacun des meubles ainsi réinventés, une œuvre repose en équilibre. Le Houloc s'est infiltré loin des murs de son refuge, ancienne menuiserie d'Aubervilliers."</p>
-                        <a href="Presse/Le Houloc - Artais Artcontemporain - 29 septembre 2022.pdf" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">📄 Télécharger le PDF</a>
-                    </div>
-                </div>
-
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
-<img src="img/presse-partir-du-lieu-malakoff-2022.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">PARTIR DU LIEU</h3>
-                        <small style="color: #666;">Par Aude Cartier - 22/01/2022</small>
-                        <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;">"De fait, l'invitation du centre d'art au Houloc pour investir le site de la maison des arts vient naturellement poursuivre ce travail d'observation en lien avec la pratique des collectifs. Le titre de leur projet « Partir du lieu » dévoile une complicité qu'iels nous proposent."</p>
-                        <a href="Presse/DP_Houloc_29_11_2021.pdf" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">📄 Télécharger le PDF</a>
-                    </div>
-                </div>
-
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
-<img src="img/presse-rebelote-quatre-manches-2020.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">REBELOTE EN QUATRE MANCHES</h3>
-                        <small style="color: #666;">Par Sandra Barré - 11/07/2020</small>
-                        <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;">"Comment bien se sortir du confinement ? Les quatre manches de l'exposition Rebelote au Houloc mélangent chaque semaine les cartes (quatre commissaires, dix-neuf artistes), rappelant le plaisir du jeu et la richesse des rencontres."</p>
-                        <a href="https://www.artpress.com/2020/07/11/rebelote-en-quatre-manches/" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Lire l'article →</a>
-                    </div>
-                </div>
-
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
-<img src="img/presse-banlieue-espace-liberte-2021.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">LA BANLIEUE, ESPACE DE LIBERTÉ POUR L'ART</h3>
-                        <small style="color: #666;">Par Roxana Azimi, Magali Lesauvage et Marine Vazzoler - 22/01/2021</small>
-                        <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;">"Si depuis plusieurs décennies déjà, les lieux d'art autour de Paris sont d'indispensables sémaphores de la création, ils ont longtemps été isolés de leur contexte. Aujourd'hui, la périphérie n'est plus à considérer comme un « territoire vierge à conquérir », mais un espace d'expérimentation et d'imaginaires privilégié."</p>
-                        <a href="Presse/QDA_2021-01-22.pdf" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">📄 Télécharger le PDF</a>
-                    </div>
-                </div>
-
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
-<img src="img/presse-sutures-pour-raccords-2020.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">SUTURES POUR RACCORDS</h3>
-                        <small style="color: #666;">Par Arnaud Idelon - 12/11/2020</small>
-                        <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;">"Et puis elle vient, enfin elle vient, furieuse et invoquée, elle vient, dans nos corps rendus tacites et les gestes que l'on lance dans le cube, dans les rondes et demies-lunes, elle vient la danse, comme trop retenue."</p>
-                        <a href="https://yaci-international.com/sutures-pour-raccords/" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Lire l'article →</a>
-                    </div>
-                </div>
-
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
-<img src="img/presse-succes-houloc-2020.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">AUBERVILLIERS, LE SUCCÈS DU "HOULOC"</h3>
-                        <small style="color: #666;">Par Marianne Dollo - 31/08/2020</small>
-                        <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;">"Cet éventail pluridisciplinaire est le fondement de l'état d'esprit des protagonistes animés par une volonté farouche de mutualisation, eux diraient plutôt mise en commun, de leurs compétences, mettant ainsi leurs complémentarités au service de la création et de la créativité."</p>
-                        <a href="https://www.yellowoverpurple.com/blog/aubervilliers-le-succes-du-houloc-atelier-collectif-de-17-artistes-qui-reinventent-en-continu-les-cooperations-au-service-de-la-creation/" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Lire l'article →</a>
-                    </div>
-                </div>
-
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; padding-bottom: 30px; border-bottom: 1px solid #eee;">
-<img src="img/presse-boys-dont-cry-2020.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">PRÉSENT.E #13 - BOYS DON'T CRY</h3>
-                        <small style="color: #666;">Par Camille Bardin - 03/07/2020</small>
-                        <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;">Podcast avec Jean Claracq, Lenny Rébéré, Mathieu Roquigny et Romain Vicari. "Il ne faudrait pas pleurer, ne pas jouer à la poupée, ne jamais se montrer vulnérable, ne pas être trop féminin, ne pas avoir peur."</p>
-                        <a href="https://soundcloud.com/camillebardin/jean-clarcq-lenny-rebere-mathieu-roquigny-et-romain-vicari-13" target="_blank" style="color: #0047ff; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Écouter le podcast →</a>
-                    </div>
-                </div>
-
-<div class="presse-item" style="display: flex; align-items: flex-start; gap: 25px; padding-bottom: 30px;">
-<img src="img/presse-soleil-nord-est-2020.jpg" style="width: 270px; height: 175px; object-fit: cover; flex-shrink: 0;">
-                    <div style="flex: 1;">
-                        <h3 style="font-size: 1.1rem; margin-top: 0; margin-bottom: 8px; text-transform: uppercase;">SOLEIL NORD-EST : CE QUI NOUS FAIT COMMUNS</h3>
-                        <small style="color: #666;">Par Arnaud Idelon - 18/06/2020</small>
-                        <p style="margin-top: 12px; font-size: 0.95rem; line-height: 1.6; text-align: justify; hyphens: auto;">Interview croisé des équipes à l'occasion du festival inter-lieux Soleil Nord Est. "La Station - Gare des Mines, DOC, le Shakirail, Zone Sensible - Ferme Urbaine de Saint-Denis, le Houloc et le Cirque Électrique ont décidé de coopérer pour produire un événement qui soit le reflet de leurs visions d'une ville réinventée."</p>
-                    </div>
-                </div>
-
-            </div>
-        `
-    },
-    newsletter: {
-    title: "NEWSLETTER",
-    content: `
-        <form action="https://weebly.us17.list-manage.com/subscribe/post?u=e83fb1aca63e44cad455f534b&id=acb9de1311&f_id=008fc8e3f0" 
-              method="post" 
-              id="mc-embedded-subscribe-form" 
-              name="mc-embedded-subscribe-form" 
-              target="_blank"
-              style="display:flex; flex-direction:column; gap:15px;">
-            
-            <input type="text" name="FNAME" id="mce-FNAME" placeholder="NAME" style="padding:10px; border:2px solid black; font-family: inherit;">
-            
-            <input type="email" name="EMAIL" id="mce-EMAIL" placeholder="EMAIL" required style="padding:10px; border:2px solid black; font-family: inherit;">
-            
-            <div style="position: absolute; left: -5000px;" aria-hidden="true">
-                <input type="text" name="b_e83fb1aca63e44cad455f534b_acb9de1311" tabindex="-1" value="">
-            </div>
-
-            <label style="font-size: 12px; display: flex; gap: 10px; align-items: center; cursor: pointer;">
-                <input type="checkbox" name="AGREE" required style="cursor: pointer;">
-                <span>J'accepte de recevoir votre newsletter</span>
-            </label>
-
-            <button type="submit" name="subscribe" id="mc-embedded-subscribe" style="background:black; color:white; padding:10px; cursor:pointer; border:none; font-weight:bold;">S'ABONNER</button>
-            
-            <div id="newsletter-message" style="margin-top: 10px; font-size: 14px; font-weight: bold; display: none; color: black;">
-                Merci ! Vous êtes inscrit.
-            </div>
-        </form>
-    `
-},
-    partenaires: {
-    title: "PARTENAIRES",
-    content: `
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 30px;">
-            <div style="display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;">
-                <img src="img/logo-fondation-france.avif" alt="Fondation de France" style="max-width: 100%; max-height: 80px; object-fit: contain;">
-            </div>
-           
-            <div style="display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;">
-                <img src="img/logo-drac.avif" alt="DRAC Île-de-France" style="max-width: 100%; max-height: 80px; object-fit: contain;">
-            </div>
-            <div style="display: flex; align-items: center; justify-content: center; padding: 20px; background: white; border-radius: 10px;">
-                <img src="img/logo-tram.avif" alt="TRAM" style="max-width: 100%; max-height: 80px; object-fit: contain;">
-            </div>
-        </div>
-    `
-}
-};
-
 function openInfoPopup(id) {
-    const infoSource = window.kirbyInfoData || infoData;
+    const infoSource = window.kirbyInfoData;
+    if (!infoSource) {
+        // Kein stiller Fallback mehr (2026-09-29 entfernt): der hartcodierte
+        // Ersatz war veraltet (9 statt 11 Presse-Artikel, altes TRAM-Logo) und
+        // haette einen Fehler in info.php mit falschen Inhalten zugedeckt.
+        // Lieber sichtbar scheitern.
+        console.error("window.kirbyInfoData fehlt — info.php nicht gerendert? Info-Popup bleibt zu.");
+        return;
+    }
     const data = infoSource[id];
     const target = document.getElementById("info-content-target");
     const overlay = document.getElementById("info-overlay");
@@ -1739,7 +1589,8 @@ document.addEventListener("DOMContentLoaded", () => {
     
     if (prevBtn) {
         prevBtn.addEventListener('click', () => {
-            const infoSource = window.kirbyInfoData || infoData;
+            const infoSource = window.kirbyInfoData;
+            if (!infoSource) return;
             const infoKeys = Object.keys(infoSource);
             const currentTarget = document.querySelector("#info-content-target h1");
             if (currentTarget) {
@@ -1762,7 +1613,8 @@ document.addEventListener("DOMContentLoaded", () => {
     
     if (nextBtn) {
         nextBtn.addEventListener('click', () => {
-            const infoSource = window.kirbyInfoData || infoData;
+            const infoSource = window.kirbyInfoData;
+            if (!infoSource) return;
             const infoKeys = Object.keys(infoSource);
             const currentTarget = document.querySelector("#info-content-target h1");
             if (currentTarget) {
