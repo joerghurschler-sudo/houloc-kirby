@@ -2,7 +2,7 @@ Title: TRAM
 
 ----
 
-Logo: logo-tram.avif
+Logo: - file://rohrkhrvcj4axilf
 
 ----
 
