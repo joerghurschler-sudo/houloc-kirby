@@ -11,7 +11,10 @@
 <div class="page-wrapper">
     <header id="box-top-artistes" class="shape">
         <h1>Les<br>Artistes</h1>
-        <p class="subtitle">Atelier d'artistes et lieu de diffusion</p>
+        <?php /* Untertitel aus dem Content (content/artistes/artistes.txt -> Subtitle),
+                 wie bei archives.php und presse.php. Vorher stand hier der Site-Claim
+                 fest im Code, deshalb war er nicht im Panel editierbar. */ ?>
+        <p class="subtitle"><?= $page->subtitle() ?></p>
     </header>
 
     <section id="box-mid-artistes" class="shape">
