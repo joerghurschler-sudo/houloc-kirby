@@ -14,26 +14,18 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
     </header>
 
     <?php if ($page->eventTitle()->isNotEmpty()): ?>
-    <?php /* Kasten- und Schriftfarbe pro Besuch: fuenf knallige Farben, Hues aus
-             dem marokkanischen Referenzbild, auf volle Saettigung gezogen.
-             Jedes Paar ist [Hintergrund, Schrift] — die Schrift ist pro Farbe
-             die lesbare (weiss oder dunkelgruen), sonst waere Weiss auf Mint,
-             Limette und Orange praktisch unsichtbar.
+    <?php /* Kastenfarbe pro Besuch: vier knallige Farben, Hues aus dem
+             marokkanischen Referenzbild, auf volle Saettigung gezogen.
+             Schrift bleibt weiss wie bisher (Joergs Entscheid).
              Palette hier erweitern/kuerzen; das Skript laeuft VOR dem Kasten,
-             damit nichts aufblitzt. Variablen sind in style.css definiert. */ ?>
-    <?php $eventFarben = [
-        ['#00FA9A', '#002d1a'],   // Mint      - dunkelgruen 10.9:1
-        ['#FF0080', '#002d1a'],   // Magenta   - dunkelgruen  4.0:1
-        ['#FF8000', '#002d1a'],   // Orange    - dunkelgruen  6.0:1
-        ['#4CD900', '#002d1a'],   // Limette   - dunkelgruen  8.1:1
-        ['#B026FF', '#ffffff'],   // Violett   - weiss        4.6:1
-    ]; ?>
+             damit nichts aufblitzt. --event-bg ist in style.css definiert. */ ?>
+    <?php $eventFarben = ['#00FA9A', '#FF0080', '#B026FF', '#FFE800']; ?>
     <script>
         (function () {
             var farben = <?= json_encode($eventFarben) ?>;
-            var f = farben[Math.floor(Math.random() * farben.length)];
-            document.documentElement.style.setProperty('--event-bg', f[0]);
-            document.documentElement.style.setProperty('--event-fg', f[1]);
+            document.documentElement.style.setProperty(
+                '--event-bg', farben[Math.floor(Math.random() * farben.length)]
+            );
         })();
     </script>
     <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
