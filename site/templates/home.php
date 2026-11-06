@@ -14,17 +14,26 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
     </header>
 
     <?php if ($page->eventTitle()->isNotEmpty()): ?>
-    <?php /* Kastenfarbe pro Besuch: Mint, Knallrosa, Elektro-Lila — knallig im
-             Spirit des Hausgrüns. Palette hier erweitern/kuerzen.
-             Das Skript laeuft VOR dem Kasten, damit nichts aufblitzt;
-             --event-bg ist in style.css definiert. */ ?>
-    <?php $eventFarben = ['#00FA9A', '#FF2E93', '#B026FF']; ?>
+    <?php /* Kasten- und Schriftfarbe pro Besuch: fuenf knallige Farben, Hues aus
+             dem marokkanischen Referenzbild, auf volle Saettigung gezogen.
+             Jedes Paar ist [Hintergrund, Schrift] — die Schrift ist pro Farbe
+             die lesbare (weiss oder dunkelgruen), sonst waere Weiss auf Mint,
+             Limette und Orange praktisch unsichtbar.
+             Palette hier erweitern/kuerzen; das Skript laeuft VOR dem Kasten,
+             damit nichts aufblitzt. Variablen sind in style.css definiert. */ ?>
+    <?php $eventFarben = [
+        ['#00FA9A', '#002d1a'],   // Mint      - dunkelgruen 10.9:1
+        ['#FF0080', '#002d1a'],   // Magenta   - dunkelgruen  4.0:1
+        ['#FF8000', '#002d1a'],   // Orange    - dunkelgruen  6.0:1
+        ['#4CD900', '#002d1a'],   // Limette   - dunkelgruen  8.1:1
+        ['#B026FF', '#ffffff'],   // Violett   - weiss        4.6:1
+    ]; ?>
     <script>
         (function () {
             var farben = <?= json_encode($eventFarben) ?>;
-            document.documentElement.style.setProperty(
-                '--event-bg', farben[Math.floor(Math.random() * farben.length)]
-            );
+            var f = farben[Math.floor(Math.random() * farben.length)];
+            document.documentElement.style.setProperty('--event-bg', f[0]);
+            document.documentElement.style.setProperty('--event-fg', f[1]);
         })();
     </script>
     <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
