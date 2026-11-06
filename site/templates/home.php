@@ -14,6 +14,19 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
     </header>
 
     <?php if ($page->eventTitle()->isNotEmpty()): ?>
+    <?php /* Kastenfarbe pro Besuch: Mint, Knallrosa, Elektro-Lila — knallig im
+             Spirit des Hausgrüns. Palette hier erweitern/kuerzen.
+             Das Skript laeuft VOR dem Kasten, damit nichts aufblitzt;
+             --event-bg ist in style.css definiert. */ ?>
+    <?php $eventFarben = ['#00FA9A', '#FF2E93', '#B026FF']; ?>
+    <script>
+        (function () {
+            var farben = <?= json_encode($eventFarben) ?>;
+            document.documentElement.style.setProperty(
+                '--event-bg', farben[Math.floor(Math.random() * farben.length)]
+            );
+        })();
+    </script>
     <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
         <h3 class="uppercase-label"><?= $page->eventLabel()->or('Prochainement') ?></h3>
         <h2 itemprop="name"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px; margin-bottom: 0.5rem;"' : '' ?>><?= $page->eventTitle() ?></h2>
