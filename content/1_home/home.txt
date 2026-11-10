@@ -22,6 +22,10 @@ Showpopup: true
 
 ----
 
+ParticipeLink: https://www.helloasso.com/associations/le-houloc/evenements/diner-de-noel-10-ans-du-houloc
+
+----
+
 Eventtext:
 
 Que ne ferait-on pas ? Déménager dix ans de pensée et de création, s’embarquer à trente-trois dans une aventure sans filet, mettre son travail en pause pour que chacun·e trouve sa place.<br>
@@ -40,10 +44,6 @@ Eventlieu: Le  Houloc
 ----
 
 Eventvernissage: 19h30
-
-----
-
-ParticipeLink: https://www.helloasso.com/associations/le-houloc/evenements/diner-de-noel-10-ans-du-houloc
 
 ----
 
