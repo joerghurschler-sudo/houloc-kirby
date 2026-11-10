@@ -263,7 +263,9 @@ h1 {
 }
 
 #event-box .participe-link {
-    margin-top: 0.9rem;
+    /* gleiche Optik wie «plus d'informations» (Template setzt zusaetzlich
+       .morph-text), nur mit leichtem Abstand darunter */
+    margin-top: 0.35rem;
     color: var(--participe-in-box, #B026FF);
 }
 

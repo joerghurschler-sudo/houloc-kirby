@@ -13,6 +13,10 @@ document.addEventListener("DOMContentLoaded", () => {
     // Direct click handler for event-box
     if (eventBox) {
         eventBox.addEventListener("click", (e) => {
+            // Der «participe»-Link liegt im Kasten und muss normal navigieren -
+            // dieser Handler wuerde sonst Klick schlucken (preventDefault +
+            // stopPropagation) und nur das Pop-up oeffnen.
+            if (e.target.closest(".participe-link")) return;
             // Popup nur bei aktivem "plus d'informations" (showPopup) und nicht annulliert
             if (window.kirbyEventData?.annule || !window.kirbyEventData?.showPopup) return;
             e.preventDefault();
@@ -905,6 +909,8 @@ document.addEventListener("click", (e) => {
 
     // Event box click handler for "plus d'information"
     const eventBox = e.target.closest("#event-box");
+    // (Klicks im Kasten werden vom direkten Handler oben behandelt, der
+    //  mit stopPropagation hier gar nicht ankommt.)
     if (eventBox && window.kirbyEventData?.showPopup && !window.kirbyEventData?.annule) {
         e.preventDefault();
         openEvent();
@@ -1038,7 +1044,7 @@ function openEvent() {
             ${data.text || ""}
         </div>
 
-        ${data.participe ? `<p style="margin: 34px 0 0 0;"><a class="participe-link" href="${data.participe}" target="_blank" rel="noopener">participe</a></p>` : ""}
+        ${data.participe ? `<p style="margin: 34px 0 0 0;"><a class="participe-link" href="${data.participe}" target="_blank" rel="noopener">PARTICIPE</a></p>` : ""}
 
         <div style="margin-top: 100px; padding-bottom: 20px; display: flex; flex-direction: column; align-items: center;">
             <div style="width: 60px; height: 3px; background: black;"></div>

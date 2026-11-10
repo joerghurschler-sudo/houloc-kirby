@@ -45,7 +45,9 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
         </div>
         <?php endif ?>
         <?php if ($page->participeLink()->isNotEmpty() && !$page->eventAnnule()->toBool()): ?>
-        <a class="participe-link" href="<?= $page->participeLink()->esc() ?>" target="_blank" rel="noopener">participe</a>
+        <?php /* .morph-text gibt dem Link dieselbe Optik wie «plus d'informations»
+                 (Groesse, Gewicht, Unterstrich, Kursiv, responsive Stufen). */ ?>
+        <a class="morph-text participe-link" href="<?= $page->participeLink()->esc() ?>" target="_blank" rel="noopener">participe</a>
         <?php endif ?>
         <meta itemprop="location" content="Le Houloc, 18 Rue Jules Ferry, 93120 La Courneuve">
         <meta itemprop="organizer" content="Le Houloc">
