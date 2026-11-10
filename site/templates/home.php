@@ -177,7 +177,6 @@ window.kirbyEventData = <?= json_encode([
     'showPopup' => $page->showPopup()->toBool(),
     'annule' => $page->eventAnnule()->toBool(),
     'annuleText' => $page->eventAnnuleText()->value(),
-    'participe' => $page->participeLink()->value(),
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
 </script>
 <?php snippet('footer') ?>

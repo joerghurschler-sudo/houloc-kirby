@@ -1044,8 +1044,6 @@ function openEvent() {
             ${data.text || ""}
         </div>
 
-        ${data.participe ? `<p style="margin: 34px 0 0 0;"><a class="participe-link" href="${data.participe}" target="_blank" rel="noopener">PARTICIPE</a></p>` : ""}
-
         <div style="margin-top: 100px; padding-bottom: 20px; display: flex; flex-direction: column; align-items: center;">
             <div style="width: 60px; height: 3px; background: black;"></div>
         </div>
