@@ -246,6 +246,27 @@ h1 {
     color: var(--plum-accent);
 }
 
+/* Link « participe » (Billetterie, z.B. HelloAsso) — im Event-Kasten auf der
+   Startseite UND unten im Pop-up. Fett, unterstrichen, im Lila der Palette.
+   Im Kasten weicht die Farbe auf Weiss aus, wenn der Kasten selbst gerade
+   lila ist (sonst waere der Link unsichtbar) — gesteuert von home.php. */
+.participe-link {
+    display: inline-block;
+    color: #B026FF;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.participe-link:hover {
+    color: #8A1FD0;
+}
+
+#event-box .participe-link {
+    margin-top: 0.9rem;
+    color: var(--participe-in-box, #B026FF);
+}
+
 #green-dots {
     grid-column: 4/ 7;
     grid-row:  7 / 7;

@@ -32,6 +32,10 @@ fields:
     type: toggle
     default: true
     text: "Oui, afficher le lien « plus d'informations » et le pop-up"
+  participeLink:
+    label: Lien « participe »
+    type: url
+    help: "S'affiche sous « plus d'informations » (page d'accueil) et en bas du pop-up — p.ex. la billetterie HelloAsso"
   eventText:
     label: Description de l'événement
     type: textarea

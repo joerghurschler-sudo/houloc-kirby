@@ -1,0 +1,58 @@
+Title: Home
+
+----
+
+Eventlabel: Le 11 décembre 2026
+
+----
+
+Eventtitle: Dîner de Noël
+
+----
+
+Eventsubtitle: LE HOULOC FÊTE NOËL ET SES 10 ANS !
+
+----
+
+Eventdate: 2026-12-11
+
+----
+
+Showpopup: true
+
+----
+
+Eventtext:
+
+Que ne ferait-on pas ? Déménager dix ans de pensée et de création, s’embarquer à trente-trois dans une aventure sans filet, mettre son travail en pause pour que chacun·e trouve sa place.<br>
+
+Le vendredi 11 décembre 2026, Le Houloc vous invite à une soirée exceptionnelle pour célébrer Noël, ses dix années d’existence et sa première année à La Courneuve. Pour l’occasion, nous invitons Pectine, duo d’artistes culinaires, qui imaginera un dîner inédit, entre création gastronomique et expérience artistique.
+Comme le veut la tradition, chaque convive repartira avec un cadeau réalisé spécialement pour l’occasion par les artistes du Houloc.
+
+----
+
+Eventimage: - file://i41hiwi4iuryl4ly
+
+----
+
+Eventlieu: Le  Houloc
+
+----
+
+Eventvernissage: 19h30
+
+----
+
+ParticipeLink: https://www.helloasso.com/associations/le-houloc/evenements/diner-de-noel-10-ans-du-houloc
+
+----
+
+Eventannule: false
+
+----
+
+Eventannuletext: Annulé en raison de la canicule
+
+----
+
+Uuid: cmhdafdqm5i4taa1

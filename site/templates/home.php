@@ -23,9 +23,13 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
     <script>
         (function () {
             var farben = <?= json_encode($eventFarben) ?>;
-            document.documentElement.style.setProperty(
-                '--event-bg', farben[Math.floor(Math.random() * farben.length)]
-            );
+            var farbe = farben[Math.floor(Math.random() * farben.length)];
+            document.documentElement.style.setProperty('--event-bg', farbe);
+            /* Kasten gerade lila? Dann den Participe-Link weiss setzen,
+               sonst waere lila auf lila unsichtbar. */
+            if (farbe === '#B026FF') {
+                document.documentElement.style.setProperty('--participe-in-box', '#ffffff');
+            }
         })();
     </script>
     <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
@@ -39,6 +43,9 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
         <div class="morph-container">
             <span class="morph-text"><span>p</span><span>l</span><span>u</span><span>s</span><span>&nbsp;</span><span>d</span><span>'</span><span>i</span><span>n</span><span>f</span><span>o</span><span>r</span><span>m</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span><span>s</span></span>
         </div>
+        <?php endif ?>
+        <?php if ($page->participeLink()->isNotEmpty() && !$page->eventAnnule()->toBool()): ?>
+        <a class="participe-link" href="<?= $page->participeLink()->esc() ?>" target="_blank" rel="noopener">participe</a>
         <?php endif ?>
         <meta itemprop="location" content="Le Houloc, 18 Rue Jules Ferry, 93120 La Courneuve">
         <meta itemprop="organizer" content="Le Houloc">
@@ -170,6 +177,7 @@ window.kirbyEventData = <?= json_encode([
     'showPopup' => $page->showPopup()->toBool(),
     'annule' => $page->eventAnnule()->toBool(),
     'annuleText' => $page->eventAnnuleText()->value(),
+    'participe' => $page->participeLink()->value(),
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
 </script>
 <?php snippet('footer') ?>
