@@ -262,15 +262,21 @@ h1 {
     color: #8A1FD0;
 }
 
-/* Im Kasten: wie «plus d'informations» — weiss, kursiv, ohne Unterstrich,
-   mit demselben Hover-Morph (Template setzt .morph-container/.morph-text). */
+/* Im Kasten: wie «plus d'informations» — weiss, kursiv, unterstrichen, mit
+   demselben Hover-Morph (Template setzt .morph-container/.morph-text). */
 #event-box .participe-container {
-    margin-top: 0.35rem;
+    margin-top: 0;
+}
+
+/* Abstand zu «participe» halbieren: der obere Morph hat 2rem unten, dazu
+   0.35rem des Containers -> sichtbar 37.6px. Folgt direkt ein Participe-
+   Container, wird der obere Abstand auf die Haelfte (1.175rem) gesetzt. */
+#event-box .morph-container:has(+ .participe-container) .morph-text {
+    margin-bottom: 1.175rem;
 }
 
 #event-box .participe-link {
     color: var(--white);
-    text-decoration: none;
     margin-bottom: 0;
 }
 
