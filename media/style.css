@@ -283,10 +283,13 @@ h1 {
 #event-box .participe-link {
     color: var(--white);
     margin-bottom: 0;
-    /* Unterstrich explizit und sichtbar (1px weiss auf Farbflaeche verschwindet) */
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.18em;
+    /* Unterstrich als BORDER, nicht als text-decoration: die Buchstaben sind
+       inline-block-Spans, und text-decoration wird von Firefox/Safari nicht in
+       inline-block-Kinder durchgezeichnet (Chrome zeichnet es, daher sah die
+       Messung im Chrome gut aus). currentColor = weiss wie die Schrift. */
+    text-decoration: none;
+    border-bottom: 2px solid currentColor;
+    padding-bottom: 0.08em;
 }
 
 #green-dots {
