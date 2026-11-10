@@ -25,11 +25,6 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
             var farben = <?= json_encode($eventFarben) ?>;
             var farbe = farben[Math.floor(Math.random() * farben.length)];
             document.documentElement.style.setProperty('--event-bg', farbe);
-            /* Kasten gerade lila? Dann den Participe-Link weiss setzen,
-               sonst waere lila auf lila unsichtbar. */
-            if (farbe === '#B026FF') {
-                document.documentElement.style.setProperty('--participe-in-box', '#ffffff');
-            }
         })();
     </script>
     <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
@@ -45,9 +40,12 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
         </div>
         <?php endif ?>
         <?php if ($page->participeLink()->isNotEmpty() && !$page->eventAnnule()->toBool()): ?>
-        <?php /* .morph-text gibt dem Link dieselbe Optik wie «plus d'informations»
-                 (Groesse, Gewicht, Unterstrich, Kursiv, responsive Stufen). */ ?>
-        <a class="morph-text participe-link" href="<?= $page->participeLink()->esc() ?>" target="_blank" rel="noopener">participe</a>
+        <?php /* Gleiche Optik UND gleicher Hover-Morph wie «plus d'informations»:
+                 weiss, kursiv, ohne Unterstrich, Buchstaben einzeln in <span>
+                 (die Animation haengt an .morph-container:hover). */ ?>
+        <div class="morph-container participe-container">
+            <a class="morph-text participe-link" href="<?= $page->participeLink()->esc() ?>" target="_blank" rel="noopener"><span>p</span><span>a</span><span>r</span><span>t</span><span>i</span><span>c</span><span>i</span><span>p</span><span>e</span></a>
+        </div>
         <?php endif ?>
         <meta itemprop="location" content="Le Houloc, 18 Rue Jules Ferry, 93120 La Courneuve">
         <meta itemprop="organizer" content="Le Houloc">
