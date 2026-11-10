@@ -234,7 +234,9 @@ h1 {
     line-height: 0.9;
     font-weight: 900;
     margin-top: 3rem;
-    margin-bottom: 3rem;
+    /* Abstand zum Datum um einen Drittel verkleinert: 3rem -> 1.8rem,
+       gemessen 58px -> 38.8px (p hat zusaetzlich 0.625rem oben) */
+    margin-bottom: 1.8rem;
     text-transform: uppercase;
     color: var(--plum-accent);
 }
