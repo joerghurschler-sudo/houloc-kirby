@@ -268,11 +268,16 @@ h1 {
     margin-top: 0;
 }
 
-/* Abstand zu «participe» halbieren: der obere Morph hat 2rem unten, dazu
-   0.35rem des Containers -> sichtbar 37.6px. Folgt direkt ein Participe-
-   Container, wird der obere Abstand auf die Haelfte (1.175rem) gesetzt. */
+/* Datum -> «plus d'informations»: das Datums-<p> hatte 22.4px unten, dazu
+   20.8px des Containers = 43.2px. Ohne das <p>-Margin sind es 20.8px. */
+#event-box p:has(time) {
+    margin-bottom: 0;
+}
+
+/* «plus d'informations» -> «participe»: nur noch ein knapper Zeilenabstand
+   (vorher 32px + 5.6px = 37.6px, dann 18.8px, jetzt 0.4rem = 6.4px). */
 #event-box .morph-container:has(+ .participe-container) .morph-text {
-    margin-bottom: 1.175rem;
+    margin-bottom: 0.4rem;
 }
 
 #event-box .participe-link {
