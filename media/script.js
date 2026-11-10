@@ -1015,7 +1015,7 @@ function openEvent() {
 
     innerContainer.innerHTML = `
     <div id="event-top-anchor" style="height: 1px;"></div>
-        <hr id="event-top" style="border:0; border-top:3px solid black; margin: 0 0 clamp(0.3rem, 1.5vw, 1rem) 0; width: 100%;">
+        <hr id="event-top" style="border:0; border-top:3px solid black; margin: 0 0 clamp(0.6rem, 2vw, 1.6rem) 0; width: 100%;">
         
         <h1 style="text-transform: uppercase; font-size: clamp(2.5rem, 6vw, 4rem); margin: 0 0 25px 0; line-height: 1;${data.annule ? ' text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px;' : ''}">
             ${data.title || "Événement"}
