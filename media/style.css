@@ -221,6 +221,7 @@ h1 {
 
 #event-box h3.uppercase-label {
     font-size: 1.5rem;
+    text-decoration: underline;
 
     color: var(--magenta-accent);
     margin: 0;
