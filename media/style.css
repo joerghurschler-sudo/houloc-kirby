@@ -231,7 +231,9 @@ h1 {
 #event-box h2 {
     font-size: 2.5rem;
     margin: 0;
-    line-height: 0.9;
+    /* 0.9 war zu knapp: bei Uppercase stiessen die Akzente (É in
+       « ÉVÉNEMENTS ») an die Zeile darüber. */
+    line-height: 1.15;
     font-weight: 900;
     margin-top: 3rem;
     /* Abstand zum Datum um einen Drittel verkleinert: 3rem -> 1.8rem,
@@ -307,6 +309,24 @@ h1 {
 
 #event-box .random-artist:hover {
     color: var(--morph-hover);
+}
+
+/* Kleine Fensterhoehen: der Leerlauf-Kasten (3-zeiliger Titel) ist hoeher
+   als ein normaler Event-Kasten und lief unten aus dem 100vh-Raster heraus. */
+@media (max-height: 780px) {
+    #event-box.standby h3.uppercase-label {
+        margin-top: 0.8rem;
+    }
+
+    #event-box.standby h2 {
+        font-size: 2.2rem;
+        margin-top: 1.6rem;
+        margin-bottom: 1.2rem;
+    }
+
+    #event-box.standby .standby-artist {
+        margin-top: 0.9rem;
+    }
 }
 
 #green-dots {

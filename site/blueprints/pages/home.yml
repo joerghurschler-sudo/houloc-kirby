@@ -9,6 +9,20 @@ fields:
     label: Eventbox
     type: info
     text: Champs affichés dans le cadre vert sur la page d'accueil
+  standbyHeader:
+    label: Aucun événement (veille)
+    type: info
+    text: "Rien de programmé ? Activer la veille : le cadre affiche « Prochainement », le titre ci-dessous et un artiste au hasard (lien vers sa fiche)."
+  standbyMode:
+    label: Activer la veille
+    type: toggle
+    default: false
+    text: "Oui, afficher « On prépare les prochains événements » + un artiste au hasard (les champs de l'événement sont ignorés)"
+  standbyTitle:
+    label: Titre en mode veille
+    type: text
+    default: On prépare les prochains événements
+    help: "S'affiche à la place du titre de l'événement quand la veille est activée"
   eventLabel:
     label: Étiquette de l'événement
     type: text

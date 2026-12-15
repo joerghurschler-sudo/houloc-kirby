@@ -7,15 +7,24 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
     ? date('j', $eventTs) . ' ' . ($frMonths[(int)date('n', $eventTs)] ?? '') . ' ' . date('Y', $eventTs)
     : '';
 
-// Kein Datum im Panel = Leerlauf zwischen zwei Programmen: der Kasten zeigt
-// «On prépare les prochains événements» + einen zufaelligen Kuenstler-Link.
+// Leerlauf zwischen zwei Programmen: der Kasten zeigt « On prépare les
+// prochains événements » + einen zufaelligen Kuenstler-Link.
+// Zwei Wege hinein: Schalter im Panel (standbyMode) ODER kein Datum gesetzt.
 $hasEventDate = $page->eventDate()->isNotEmpty();
+$isStandby = $page->standbyMode()->toBool() || !$hasEventDate;
 
 // Kuenstler-Liste fuer den Zufalls-Link (Name + URL).
+// Nur Künstler mit Text UND mindestens einem Bild aus dem Overlay-Datensatz.
 $standbyArtists = [];
 $artistesPage = $site->find('artistes');
 if ($artistesPage) {
     foreach ($artistesPage->children()->published() as $artist) {
+        if ($artist->bio()->isEmpty()) continue;
+        $hatBild = false;
+        foreach ($artist->gallery()->toStructure() as $item) {
+            if ($item->image()->toFile()) { $hatBild = true; break; }
+        }
+        if (!$hatBild) continue;
         $standbyArtists[] = [
             'name' => $artist->title()->value(),
             // Künstler-Seiten sind ein Overlay auf /artistes (kein eigener
@@ -34,7 +43,7 @@ $standbyArtist = $standbyArtists
         <p class="subtitle"><?= $site->description() ?></p>
     </header>
 
-    <?php if ($page->eventTitle()->isNotEmpty()): ?>
+    <?php if ($isStandby || $page->eventTitle()->isNotEmpty()): ?>
     <?php /* Kastenfarbe pro Besuch: vier knallige Farben, Hues aus dem
              marokkanischen Referenzbild, auf volle Saettigung gezogen.
              Schrift bleibt weiss wie bisher (Joergs Entscheid).
@@ -48,13 +57,13 @@ $standbyArtist = $standbyArtists
             document.documentElement.style.setProperty('--event-bg', farbe);
         })();
     </script>
-    <article id="event-box" class="green-shape<?= $hasEventDate ? '' : ' standby' ?>" itemscope itemtype="https://schema.org/Event">
-        <h3 class="uppercase-label"><?= $page->eventLabel()->or('Prochainement') ?></h3>
-        <h2 itemprop="name"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px; margin-bottom: 0.5rem;"' : '' ?>><?= $page->eventTitle()->or('On prépare les prochains événements') ?></h2>
+    <article id="event-box" class="green-shape<?= $isStandby ? ' standby' : '' ?>" itemscope itemtype="https://schema.org/Event">
+        <h3 class="uppercase-label"><?= $isStandby ? 'Prochainement' : $page->eventLabel()->or('Prochainement') ?></h3>
+        <h2 itemprop="name"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px; margin-bottom: 0.5rem;"' : '' ?>><?= $isStandby ? $page->standbyTitle()->or('On prépare les prochains événements') : $page->eventTitle() ?></h2>
         <?php if ($page->eventAnnule()->toBool() && $page->eventAnnuleText()->isNotEmpty()): ?>
         <p style="color: red; font-weight: bold; text-transform: uppercase; margin: 0 0 0.3rem 0;"><?= $page->eventAnnuleText() ?></p>
         <?php endif ?>
-        <?php if ($hasEventDate): ?>
+        <?php if (!$isStandby): ?>
         <p><time itemprop="startDate" datetime="<?= $page->eventDate() ?>"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px;"' : '' ?>><?= $eventDateFr ?></time></p>
         <?php if ($page->showPopup()->toBool() && !$page->eventAnnule()->toBool()): ?>
         <div class="morph-container">
@@ -173,7 +182,7 @@ if (!$eventImgUrl) {
     }
 }
 $eventJsonLd = '';
-if ($hasEventDate && $page->eventTitle()->isNotEmpty()) {
+if (!$isStandby && $hasEventDate && $page->eventTitle()->isNotEmpty()) {
     $eventDate = $page->eventDate()->isNotEmpty() ? date('c', $page->eventDate()->toDate()) : date('c');
     $eventJsonLd = json_encode([
         '@context' => 'https://schema.org',
@@ -213,7 +222,7 @@ window.kirbyEventData = <?= json_encode([
     'vernissage' => $page->eventVernissage()->value(),
     'image' => $eventImgUrl,
     'text' => $page->eventText()->value(),
-    'showPopup' => $hasEventDate && $page->showPopup()->toBool(),
+    'showPopup' => !$isStandby && $hasEventDate && $page->showPopup()->toBool(),
     'annule' => $page->eventAnnule()->toBool(),
     'annuleText' => $page->eventAnnuleText()->value(),
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
