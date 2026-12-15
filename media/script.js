@@ -954,9 +954,19 @@ function setupMobileMenu() {
     }
 }
 
+// Deep-Link aus dem Event-Kasten der Startseite: /artistes#<slug> oeffnet
+// direkt den Künstler-Overlay (es gibt keine eigenen Künstler-Seiten).
+function openArtistFromHash() {
+    const slug = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+    if (!slug || !window.kirbyArtistData) return;
+    const entry = window.kirbyArtistData.find(a => a.slug === slug);
+    if (entry) openArtist(entry.title);
+}
+
 window.addEventListener("DOMContentLoaded", () => {
     setupSidebar();
     setupMobileMenu();
+    openArtistFromHash();
 });
 
 function showFullImage(src) {

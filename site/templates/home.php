@@ -16,7 +16,12 @@ $standbyArtists = [];
 $artistesPage = $site->find('artistes');
 if ($artistesPage) {
     foreach ($artistesPage->children()->published() as $artist) {
-        $standbyArtists[] = ['name' => $artist->title()->value(), 'url' => $artist->url()];
+        $standbyArtists[] = [
+            'name' => $artist->title()->value(),
+            // Künstler-Seiten sind ein Overlay auf /artistes (kein eigener
+            // Template) -> Link als Deep-Link auf den Hash.
+            'url'  => $site->url() . '/artistes#' . $artist->slug(),
+        ];
     }
 }
 $standbyArtist = $standbyArtists
@@ -44,9 +49,7 @@ $standbyArtist = $standbyArtists
         })();
     </script>
     <article id="event-box" class="green-shape<?= $hasEventDate ? '' : ' standby' ?>" itemscope itemtype="https://schema.org/Event">
-        <?php if ($hasEventDate): ?>
         <h3 class="uppercase-label"><?= $page->eventLabel()->or('Prochainement') ?></h3>
-        <?php endif ?>
         <h2 itemprop="name"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px; margin-bottom: 0.5rem;"' : '' ?>><?= $page->eventTitle()->or('On prépare les prochains événements') ?></h2>
         <?php if ($page->eventAnnule()->toBool() && $page->eventAnnuleText()->isNotEmpty()): ?>
         <p style="color: red; font-weight: bold; text-transform: uppercase; margin: 0 0 0.3rem 0;"><?= $page->eventAnnuleText() ?></p>
