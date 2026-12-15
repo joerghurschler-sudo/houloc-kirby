@@ -14,17 +14,17 @@ $hasEventDate = $page->eventDate()->isNotEmpty();
 $isStandby = $page->standbyMode()->toBool() || !$hasEventDate;
 
 // Kuenstler-Liste fuer den Zufalls-Link (Name + URL).
-// Nur Künstler mit Text UND mindestens einem Bild aus dem Overlay-Datensatz.
+// Nur Künstler, die im Overlay etwas zeigen: Text ODER mindestens ein Bild.
+// Ohne beides steht dort nur « Plus d'infos à venir bientôt ».
 $standbyArtists = [];
 $artistesPage = $site->find('artistes');
 if ($artistesPage) {
     foreach ($artistesPage->children()->published() as $artist) {
-        if ($artist->bio()->isEmpty()) continue;
         $hatBild = false;
         foreach ($artist->gallery()->toStructure() as $item) {
             if ($item->image()->toFile()) { $hatBild = true; break; }
         }
-        if (!$hatBild) continue;
+        if ($artist->bio()->isEmpty() && !$hatBild) continue;
         $standbyArtists[] = [
             'name' => $artist->title()->value(),
             // Künstler-Seiten sind ein Overlay auf /artistes (kein eigener
