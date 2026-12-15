@@ -2,27 +2,23 @@ Title: Home
 
 ----
 
-Eventlabel: Le 11 décembre 2026
+Eventlabel: Prochainement
 
 ----
 
-Eventtitle: Dîner de Noël
+Eventtitle: On prépare les prochains événements
 
 ----
 
-Eventsubtitle: LE HOULOC FÊTE NOËL ET SES 10 ANS !
+Eventsubtitle: 
 
 ----
 
-Eventdate: 2026-12-11
+Eventdate: 
 
 ----
 
-Showpopup: true
-
-----
-
-ParticipeLink: https://www.helloasso.com/associations/le-houloc/evenements/diner-de-noel-10-ans-du-houloc
+Showpopup: false
 
 ----
 

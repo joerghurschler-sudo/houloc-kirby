@@ -6,6 +6,22 @@ $eventTs  = $page->eventDate()->toDate();
 $eventDateFr = ($eventTs !== false && $eventTs !== null)
     ? date('j', $eventTs) . ' ' . ($frMonths[(int)date('n', $eventTs)] ?? '') . ' ' . date('Y', $eventTs)
     : '';
+
+// Kein Datum im Panel = Leerlauf zwischen zwei Programmen: der Kasten zeigt
+// «On prépare les prochains événements» + einen zufaelligen Kuenstler-Link.
+$hasEventDate = $page->eventDate()->isNotEmpty();
+
+// Kuenstler-Liste fuer den Zufalls-Link (Name + URL).
+$standbyArtists = [];
+$artistesPage = $site->find('artistes');
+if ($artistesPage) {
+    foreach ($artistesPage->children()->published() as $artist) {
+        $standbyArtists[] = ['name' => $artist->title()->value(), 'url' => $artist->url()];
+    }
+}
+$standbyArtist = $standbyArtists
+    ? $standbyArtists[array_rand($standbyArtists)]
+    : ['name' => 'Artistes', 'url' => $site->url() . '/artistes'];
 ?>
 <div class="page-wrapper">
     <header id="box-top" class="shape">
@@ -27,12 +43,13 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
             document.documentElement.style.setProperty('--event-bg', farbe);
         })();
     </script>
-    <article id="event-box" class="green-shape" itemscope itemtype="https://schema.org/Event">
+    <article id="event-box" class="green-shape<?= $hasEventDate ? '' : ' standby' ?>" itemscope itemtype="https://schema.org/Event">
         <h3 class="uppercase-label"><?= $page->eventLabel()->or('Prochainement') ?></h3>
-        <h2 itemprop="name"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px; margin-bottom: 0.5rem;"' : '' ?>><?= $page->eventTitle() ?></h2>
+        <h2 itemprop="name"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px; margin-bottom: 0.5rem;"' : '' ?>><?= $page->eventTitle()->or('On prépare les prochains événements') ?></h2>
         <?php if ($page->eventAnnule()->toBool() && $page->eventAnnuleText()->isNotEmpty()): ?>
         <p style="color: red; font-weight: bold; text-transform: uppercase; margin: 0 0 0.3rem 0;"><?= $page->eventAnnuleText() ?></p>
         <?php endif ?>
+        <?php if ($hasEventDate): ?>
         <p><time itemprop="startDate" datetime="<?= $page->eventDate() ?>"<?= $page->eventAnnule()->toBool() ? ' style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 4px;"' : '' ?>><?= $eventDateFr ?></time></p>
         <?php if ($page->showPopup()->toBool() && !$page->eventAnnule()->toBool()): ?>
         <div class="morph-container">
@@ -46,6 +63,23 @@ $eventDateFr = ($eventTs !== false && $eventTs !== null)
         <div class="morph-container participe-container">
             <a class="morph-text participe-link" href="<?= $page->participeLink()->esc() ?>" target="_blank" rel="noopener"><span>p</span><span>a</span><span>r</span><span>t</span><span>i</span><span>c</span><span>i</span><span>p</span><span>e</span></a>
         </div>
+        <?php endif ?>
+        <?php else: ?>
+        <?php /* Leerlauf: kein Datum im Panel -> «On prépare…» + Zufalls-Kuenstler.
+                 Der Wechsel passiert im Browser (nicht in PHP), weil die Seite im
+                 LWS-Edge-Cache liegt und sonst alle Besucher denselben Namen saehen. */ ?>
+        <p class="standby-artist">En attendant, découvrez l’un de nos artistes&nbsp;:<br><a class="random-artist" href="<?= $standbyArtist['url'] ?>"><?= $standbyArtist['name'] ?></a></p>
+        <script>
+            (function () {
+                var artistes = <?= json_encode($standbyArtists, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
+                if (!artistes.length) return;
+                var artiste = artistes[Math.floor(Math.random() * artistes.length)];
+                var link = document.querySelector('#event-box .random-artist');
+                if (!link) return;
+                link.href = artiste.url;
+                link.textContent = artiste.name;
+            })();
+        </script>
         <?php endif ?>
         <meta itemprop="location" content="Le Houloc, 18 Rue Jules Ferry, 93120 La Courneuve">
         <meta itemprop="organizer" content="Le Houloc">
@@ -134,7 +168,7 @@ if (!$eventImgUrl) {
     }
 }
 $eventJsonLd = '';
-if ($page->eventTitle()->isNotEmpty()) {
+if ($hasEventDate && $page->eventTitle()->isNotEmpty()) {
     $eventDate = $page->eventDate()->isNotEmpty() ? date('c', $page->eventDate()->toDate()) : date('c');
     $eventJsonLd = json_encode([
         '@context' => 'https://schema.org',
@@ -174,7 +208,7 @@ window.kirbyEventData = <?= json_encode([
     'vernissage' => $page->eventVernissage()->value(),
     'image' => $eventImgUrl,
     'text' => $page->eventText()->value(),
-    'showPopup' => $page->showPopup()->toBool(),
+    'showPopup' => $hasEventDate && $page->showPopup()->toBool(),
     'annule' => $page->eventAnnule()->toBool(),
     'annuleText' => $page->eventAnnuleText()->value(),
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
