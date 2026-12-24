@@ -14,7 +14,7 @@ Info: 11 décembre 2026
 
 ----
 
-Description: <div style='margin-bottom: 12px;'>PENSÉ PAR <a href='https://www.instagram.com/pectinestudio/' target='_blank'>PECTINE</a>, DUO D'ARTISTES CULINAIRES — LES 10 ANS DU HOULOC</div>
+Description: <div style='margin-bottom: 12px;'>PENSÉ PAR <a href='https://www.instagram.com/pectinestudio/' target='_blank'>PECTINE</a>, DUO D'ARTISTES CULINAIRES</div>
 
 ----
 
