@@ -3886,3 +3886,19 @@ nav a:hover {
         margin-bottom: 1rem !important;
     }
 }
+
+/* Mobil: Abstand vorletzte -> letzte Box auf allen Seiten 0.7rem (11.2px)
+   wie im Archiv. Vorher: Current 16px, Infos 12.8px, Artistes 15px. */
+@media screen and (max-width: 768px) {
+    #event-box {
+        margin-bottom: 0.7rem !important;
+    }
+
+    #info-nav-box {
+        margin-bottom: 0.7rem !important;
+    }
+
+    #artist-container {
+        margin-bottom: 0.7rem !important;
+    }
+}
