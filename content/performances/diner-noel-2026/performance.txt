@@ -1,0 +1,90 @@
+Title: DÎNER DE NOËL 2026 - 10 ANS DU HOULOC
+
+----
+
+Slug: diner-noel-2026
+
+----
+
+Eventdate: 2026-12-11
+
+----
+
+Info: 11 décembre 2026
+
+----
+
+Description: <div style='margin-bottom: 12px;'>PENSÉ PAR PECTINE, DUO D'ARTISTES CULINAIRES — LES 10 ANS DU HOULOC</div>
+
+----
+
+Text: Le vendredi 11 décembre 2026, Le Houloc a fêté Noël, ses dix ans d'existence et sa première année à La Courneuve. Pour l'occasion, Pectine, duo d'artistes culinaires, a imaginé un dîner inédit, entre création gastronomique et expérience artistique. Comme le veut la tradition, chaque convive est reparti avec un cadeau réalisé spécialement pour l'occasion par les artistes du Houloc.
+
+----
+
+Flyer: perf-diner-noel-2026-01.jpg
+
+----
+
+Gallery:
+
+-
+  image:
+    - perf-diner-noel-2026-02.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-03.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-04.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-05.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-06.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-07.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-08.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-09.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-10.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-11.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-12.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-13.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-14.jpg
+  caption: 
+-
+  image:
+    - perf-diner-noel-2026-15.jpg
+  caption: 
+
+----
+
+Uuid: k7m2xq9wrt4bnz3c
