@@ -2506,7 +2506,9 @@ nav a:hover {
     }
 
     #archive-content-target a {
-        font-size: clamp(0.8rem, 2.5vw, 1.1rem) !important;
+        /* Links erben die Schriftgroesse des umgebenden Textes
+           (Pectine-Link war im Smartphone-View kleiner als der Rest). */
+        font-size: inherit !important;
     }
 
     #archive-content-target img {
@@ -2949,7 +2951,7 @@ nav a:hover {
     }
 
     #archive-content-target a {
-        font-size: 0.75rem !important;
+        font-size: inherit !important;
     }
 
     #archive-content-target .caption,
