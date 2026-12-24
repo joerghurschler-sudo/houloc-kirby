@@ -3830,3 +3830,30 @@ nav a:hover {
         transform: translate(-50%, -50%) scale(1.15) !important;
     }
 }
+
+/* Info-Seite mobil: .info-page-container hatte padding-top 2.1875rem (35px),
+   waehrend .page-wrapper (Current/Artistes/Archives) 1.25rem bzw. 1.5rem hat
+   -> die erste Box stand tiefer. Jetzt dieselben Werte pro Breakpoint. */
+@media screen and (max-width: 1024px) {
+    .info-page-container {
+        padding: 1.25rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .info-page-container {
+        padding: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .info-page-container {
+        padding: 1.25rem;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .info-page-container {
+        padding: 0.15rem;
+    }
+}
