@@ -3857,3 +3857,20 @@ nav a:hover {
         padding: 0.15rem;
     }
 }
+
+/* Mobil: Abstand zwischen erster Box und Navigation auf allen Seiten gleich
+   wie im Archiv (#archive-menu margin-top: 0.7rem = 11.2px).
+   Vorher: Current 5px, Artistes 16px, Infos 8px. */
+@media screen and (max-width: 768px) {
+    #box-top {
+        margin-bottom: 0.7rem !important;
+    }
+
+    #box-mid-artistes {
+        margin-top: 0.7rem !important;
+    }
+
+    #box-top-info {
+        margin-bottom: 0.7rem !important;
+    }
+}
