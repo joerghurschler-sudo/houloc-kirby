@@ -3874,3 +3874,15 @@ nav a:hover {
         margin-bottom: 0.7rem !important;
     }
 }
+
+/* Mobil: Abstand zweite -> dritte Box auf allen Seiten 1rem (16px) wie im
+   Archiv/Current. Vorher: Infos 20.8px, Artistes 15px. */
+@media screen and (max-width: 768px) {
+    #info-menu {
+        margin-bottom: 1rem !important;
+    }
+
+    #box-mid-artistes {
+        margin-bottom: 1rem !important;
+    }
+}
