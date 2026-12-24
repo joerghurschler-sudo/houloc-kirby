@@ -2531,10 +2531,11 @@ nav a:hover {
         font-size: clamp(0.8rem, 2.5vw, 1.1rem) !important;
     }
 
-    /* INFO POPUP */
+    /* INFO POPUP — padding-top ohne !important, damit die Mobile-Blöcke
+       (768/480/320) dieselbe Oberkante wie #archive-overlay setzen koennen. */
     #info-overlay {
         align-items: flex-start !important;
-        padding-top: 4.5rem !important;
+        padding-top: 4.5rem;
     }
 
     #info-content-target h1 {
@@ -2641,10 +2642,10 @@ nav a:hover {
    =========================================== */
 @media screen and (max-width: 768px) {
 
-    /* Overlay positioning */
+    /* Overlay positioning — gleiche Oberkante wie #archive-overlay (3rem) */
     #info-overlay, #artist-overlay, #event-overlay {
         align-items: flex-start !important;
-        padding-top: 3.75rem;
+        padding-top: 3rem;
     }
 
     .artist-close-button,
@@ -3006,7 +3007,7 @@ nav a:hover {
 
     #info-overlay, #artist-overlay, #event-overlay {
         align-items: flex-start !important;
-        padding-top: 3rem;
+        padding-top: 2.5rem;
     }
 
     #archive-overlay {
@@ -3295,7 +3296,7 @@ nav a:hover {
 
     #info-overlay, #artist-overlay, #event-overlay {
         align-items: flex-start !important;
-        padding-top: 1.25rem;
+        padding-top: 2.0rem;
     }
 
     #archive-overlay {
@@ -3773,11 +3774,21 @@ nav a:hover {
 }
 
 
-/* Schliess-X im Archiv-Popup (mobil): stand mit negativem top am oberen
-   Viewport-Rand und klebte dort fest. Jetzt zentriert im Abstand zwischen
-   Popup-Oberkante (padding-top des Overlays) und oberem Rand. */
+/* Schliess-X in ALLEN Popups (mobil): stand mit negativem top am oberen
+   Viewport-Rand und klebte dort fest. Jetzt im Abstand zwischen
+   Popup-Oberkante (padding-top des Overlays) und oberem Rand.
+   Gap: Archiv 40px (<=480), Infos/Künstler/Event 48px (<=480),
+   darueber 48 bzw. 60px -> top 0.25rem bzw. 0.5rem sitzt mittig. */
 @media screen and (max-width: 768px) {
     #archive-overlay .archive-close-button {
+        top: 0.25rem !important;
+        font-size: 2rem !important;
+        line-height: 1 !important;
+    }
+
+    #artist-overlay .artist-close-button,
+    #event-overlay .artist-close-button,
+    #info-overlay .info-close-button {
         top: 0.25rem !important;
         font-size: 2rem !important;
         line-height: 1 !important;
