@@ -3902,3 +3902,12 @@ nav a:hover {
         margin-bottom: 0.7rem !important;
     }
 }
+
+/* Mobil: Abstand Unterkante letzte Box -> Seitenrand ueberall 1.25rem (20px)
+   wie auf Artistes/Archives/Infos. Current hatte zusaetzlich 0.5rem
+   margin-bottom an #box-bottom (28px). */
+@media screen and (max-width: 768px) {
+    #box-bottom {
+        margin-bottom: 0 !important;
+    }
+}
