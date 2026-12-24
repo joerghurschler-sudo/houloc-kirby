@@ -1666,7 +1666,7 @@ nav a:hover {
 }
 
 .archive-nav-button:hover {
-    transform: scale(1.2);
+    transform: translateY(-50%) scale(1.2);
 }
 
 .archive-prev { left: 1.875rem; transform: translateY(-50%); }
@@ -1703,7 +1703,9 @@ nav a:hover {
 }
 
 .artist-nav-button:hover {
-    transform: scale(1.2);
+    /* translateY(-50%) muss bleiben: vorher fiel der Pfeil bei :hover/:active
+       um die halbe Hoehe nach unten (Springen beim Klick). */
+    transform: translateY(-50%) scale(1.2);
 }
 
 .artist-prev { left: 1.875rem; transform: translateY(-50%); }
@@ -3792,5 +3794,64 @@ nav a:hover {
         top: 0.25rem !important;
         font-size: 2rem !important;
         line-height: 1 !important;
+    }
+
+    /* Navigations-Pfeile (Archiv + Künstler): sassen mobil auf der Popup-Kante.
+       Jetzt im Spalt zwischen Rand und Popup, Glyph mittig darin. Die Spalten
+       sind links/rechts unterschiedlich breit (735-768: 38/53px, <=480: 30/45px
+       im Künstler-Popup; Archiv 62px bzw. 35px) -> Boxbreite = Spaltbreite. */
+    .artist-nav-button,
+    .archive-nav-button {
+        font-size: 2rem !important;
+        line-height: 1 !important;
+        text-align: center;
+    }
+
+    .artist-prev,
+    .archive-prev {
+        left: 0;
+    }
+
+    .artist-next,
+    .archive-next {
+        right: 0;
+    }
+
+    .artist-prev,
+    .artist-next {
+        width: 2.375rem;   /* 38px = sichtbarer Spalt (Scrollbar 15px zaehlt nicht) */
+    }
+
+    .archive-prev {
+        /* Spaltbreite haengt an der Popup-Breite (70% + Padding) */
+        width: calc(15vw - 3.2rem);
+    }
+
+    .archive-next {
+        width: calc(15vw - 4.2rem);   /* minus 15px Scrollbar-Leiste */
+        right: 0.9375rem;
+    }
+
+    .artist-nav-button:hover,
+    .artist-nav-button:active,
+    .archive-nav-button:hover,
+    .archive-nav-button:active {
+        transform: translateY(-50%) scale(1.15) !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .artist-prev,
+    .artist-next {
+        width: 1.875rem;   /* 30px = sichtbarer Spalt */
+    }
+
+    .archive-prev {
+        width: calc(20vw - 2.5rem);
+    }
+
+    .archive-next {
+        width: calc(20vw - 3.5rem);
+        right: 0.9375rem;
     }
 }
