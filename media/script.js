@@ -595,6 +595,35 @@ animate();
 // ---------------------------
 // 5. Overlay Logik (Öffnen/Schließen)
 // ---------------------------
+
+// Mobile (<=768px): Navigationspfeile exakt in die Mitte des Spalts zwischen
+// Viewport-Rand und Popup setzen. Per CSS nicht sauber rechenbar, weil die
+// Spaltbreite von Popup-Breite, Padding und Scrollbar abhaengt.
+function centerNavButtons(overlay, prev, next) {
+    if (!overlay || !prev || !next) return;
+    if (window.innerWidth > 768) {
+        prev.style.left = "";
+        next.style.left = "";
+        return;
+    }
+    const popup = overlay.querySelector(".overlay-content, .archive-popup-wrapper");
+    if (!popup) return;
+    const r = popup.getBoundingClientRect();
+    const vw = document.documentElement.clientWidth;
+    // Mitte des linken Spalts (0 .. popup.left) und des rechten (popup.right .. vw)
+    prev.style.left = ((Math.max(0, r.left)) / 2) + "px";
+    next.style.left = ((r.right + vw) / 2) + "px";
+}
+
+function centerAllNavButtons() {
+    const artistOverlay = document.getElementById("artist-overlay");
+    if (artistOverlay) centerNavButtons(artistOverlay, artistOverlay.querySelector(".artist-prev"), artistOverlay.querySelector(".artist-next"));
+    const archiveOverlay = document.getElementById("archive-overlay");
+    if (archiveOverlay) centerNavButtons(archiveOverlay, archiveOverlay.querySelector(".archive-prev"), archiveOverlay.querySelector(".archive-next"));
+}
+
+window.addEventListener("resize", centerAllNavButtons);
+
 function openArtist(name) {
     const overlay = document.getElementById("artist-overlay");
     const container = document.getElementById("overlay-data");
@@ -755,6 +784,7 @@ ${
         overlay.scrollTop = 0;
         if (container) container.scrollTop = 0;
         if (contentBox) contentBox.scrollTop = 0;
+        centerAllNavButtons();
     }, 10); // 10 Millisekunden Verzögerung reichen oft aus
 }
 
@@ -1186,6 +1216,7 @@ function openArchivePopup(id) {
         if (overlay) overlay.scrollTop = 0;
         if (wrapper) wrapper.scrollTop = 0;
         if (target) target.scrollTop = 0;
+        centerAllNavButtons();
     }, 10);
 }
 
