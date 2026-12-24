@@ -3771,3 +3771,15 @@ nav a:hover {
     margin: 0 auto;
     object-fit: contain;
 }
+
+
+/* Schliess-X im Archiv-Popup (mobil): stand mit negativem top am oberen
+   Viewport-Rand und klebte dort fest. Jetzt zentriert im Abstand zwischen
+   Popup-Oberkante (padding-top des Overlays) und oberem Rand. */
+@media screen and (max-width: 768px) {
+    #archive-overlay .archive-close-button {
+        top: 0.25rem !important;
+        font-size: 2rem !important;
+        line-height: 1 !important;
+    }
+}
