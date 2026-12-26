@@ -3972,20 +3972,46 @@ nav a:hover {
     }
 }
 
-/* Desktop-Lightbox: obere Bildkante nach unten schieben, damit das Schliess-X
-   (2.5rem vom Rand, ~55px hoch) ueber dem Foto steht und nicht darauf liegt. */
+/* Desktop-Lightbox: symmetrisches Padding — Foto bleibt mittig (gleicher
+   Abstand oben/unten), liegt aber unter dem Schliess-X (2.5rem vom Rand). */
 @media screen and (min-width: 769px) {
     #lightbox-overlay {
-        padding: 5.5rem 0 1rem;
+        padding: 5.5rem 0;
         box-sizing: border-box;
     }
 
     #lightbox-img {
         max-height: 100%;
+        box-sizing: border-box;   /* Rahmen zaehlt mit -> gleiche Hoehe wie im Archiv */
     }
 
     .lightbox-archive {
-        padding: 6.5rem 0 3rem;
+        padding: 5.5rem 0;
         box-sizing: border-box;
+    }
+
+    /* Archiv-Fotos genau wie im Künstler-Popup darstellen: gleiche Breite
+       (95% statt 80%/63.25rem) und gleiche Hoehe (Bildbereich ohne Padding). */
+    .lightbox-archive-content {
+        width: 95%;
+        max-width: none;
+    }
+
+    .lightbox-archive-content img {
+        display: block;
+        margin: 0 auto;
+        max-height: calc(100vh - 11rem);
+        box-sizing: border-box;
+        border: 2px solid #333;                          /* wie #lightbox-img */
+        box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    }
+
+    /* Bildunterschrift aus dem Fluss nehmen: sonst schiebt sie das Foto nach
+       oben und der Abstand oben/unten ist ungleich (Bild nicht zentriert). */
+    #lightbox-archive-caption {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
     }
 }
