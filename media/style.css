@@ -4029,3 +4029,17 @@ nav a:hover {
         line-height: 1.35 !important;
     }
 }
+
+/* Mobil: Partner-Logos (Infos > Partenaires) — die sichtbaren Abstaende waren
+   60px (gap 20 + 2x padding 20 der Karte). Karte + Grid enger. */
+@media screen and (max-width: 768px) {
+    .partner-card {
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    #info-content-target [style*="grid-template-columns: repeat(2, 1fr)"] {
+        gap: 12px !important;
+        margin-top: 16px !important;
+    }
+}
