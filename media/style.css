@@ -3911,3 +3911,60 @@ nav a:hover {
         margin-bottom: 0 !important;
     }
 }
+
+/* Mobil: Lightbox (Künstler-Fotos + Archiv-Galerie) — Pfeile sassen IM Bild
+   (Bild 95% breit, Pfeile 1.875rem vom Rand) und das Schliess-X oben rechts.
+   Jetzt: Bild schmaler (Platz fuer die Pfeile), X mittig oben wie bei den
+   Popups, Pfeile mittig im Spalt (Position setzt script.js). */
+@media screen and (max-width: 768px) {
+    #lightbox-img {
+        max-width: calc(100% - 4.5rem);
+        max-height: calc(100% - 6rem);
+    }
+
+    .lightbox-archive-content {
+        width: calc(100% - 4.5rem);
+    }
+
+    .lightbox-archive-content img {
+        max-height: calc(100vh - 7.5rem);
+    }
+
+    .lightbox-close,
+    .lightbox-prev,
+    .lightbox-next,
+    .lightbox-archive-close,
+    .lightbox-archive-prev,
+    .lightbox-archive-next {
+        font-size: 2rem;
+        line-height: 1;
+    }
+
+    .lightbox-close,
+    .lightbox-archive-close {
+        left: 50%;
+        right: auto;
+        top: 0.25rem;
+        transform: translateX(-50%);
+    }
+
+    .lightbox-close:hover,
+    .lightbox-archive-close:hover {
+        transform: translateX(-50%) scale(1.15);
+    }
+
+    .lightbox-prev,
+    .lightbox-next,
+    .lightbox-archive-prev,
+    .lightbox-archive-next {
+        right: auto;
+        transform: translate(-50%, -50%);
+    }
+
+    .lightbox-prev:hover,
+    .lightbox-next:hover,
+    .lightbox-archive-prev:hover,
+    .lightbox-archive-next:hover {
+        transform: translate(-50%, -50%) scale(1.15);
+    }
+}

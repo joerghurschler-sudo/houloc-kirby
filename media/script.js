@@ -599,14 +599,14 @@ animate();
 // Mobile (<=768px): Navigationspfeile exakt in die Mitte des Spalts zwischen
 // Viewport-Rand und Popup setzen. Per CSS nicht sauber rechenbar, weil die
 // Spaltbreite von Popup-Breite, Padding und Scrollbar abhaengt.
-function centerNavButtons(overlay, prev, next) {
+function centerNavButtons(overlay, prev, next, popupSel) {
     if (!overlay || !prev || !next) return;
     if (window.innerWidth > 768) {
         prev.style.left = "";
         next.style.left = "";
         return;
     }
-    const popup = overlay.querySelector(".overlay-content, .archive-popup-wrapper");
+    const popup = overlay.querySelector(popupSel || ".overlay-content, .archive-popup-wrapper");
     if (!popup) return;
     const r = popup.getBoundingClientRect();
     const vw = document.documentElement.clientWidth;
@@ -620,6 +620,16 @@ function centerAllNavButtons() {
     if (artistOverlay) centerNavButtons(artistOverlay, artistOverlay.querySelector(".artist-prev"), artistOverlay.querySelector(".artist-next"));
     const archiveOverlay = document.getElementById("archive-overlay");
     if (archiveOverlay) centerNavButtons(archiveOverlay, archiveOverlay.querySelector(".archive-prev"), archiveOverlay.querySelector(".archive-next"));
+
+    // Lightboxen (Künstler-Fotos, Archiv-Galerie): Pfeile am Bildrand -> Spaltmitte
+    const lbArtist = document.getElementById("lightbox-overlay");
+    if (lbArtist && lbArtist.style.display === "flex") {
+        centerNavButtons(lbArtist, lbArtist.querySelector(".lightbox-prev"), lbArtist.querySelector(".lightbox-next"), "#lightbox-img");
+    }
+    const lbArchive = document.getElementById("lightbox-archive-overlay");
+    if (lbArchive && lbArchive.classList.contains("active")) {
+        centerNavButtons(lbArchive, lbArchive.querySelector(".lightbox-archive-prev"), lbArchive.querySelector(".lightbox-archive-next"), ".lightbox-archive-content img");
+    }
 }
 
 window.addEventListener("resize", centerAllNavButtons);
@@ -1008,6 +1018,7 @@ function showFullImage(src) {
 
     lbImg.src = src;
     lb.style.display = "flex";
+    setTimeout(centerAllNavButtons, 10);
 }
 
 // Artist Lightbox Functions
@@ -1020,6 +1031,7 @@ function prevLightboxImage() {
     currentArtistImgIndex = (currentArtistImgIndex - 1 + currentArtistImages.length) % currentArtistImages.length;
     const imgData = currentArtistImages[currentArtistImgIndex];
     document.getElementById("lightbox-img").src = imgData.src;
+    setTimeout(centerAllNavButtons, 10);
 }
 
 function nextLightboxImage() {
@@ -1027,6 +1039,7 @@ function nextLightboxImage() {
     currentArtistImgIndex = (currentArtistImgIndex + 1) % currentArtistImages.length;
     const imgData = currentArtistImages[currentArtistImgIndex];
     document.getElementById("lightbox-img").src = imgData.src;
+    setTimeout(centerAllNavButtons, 10);
 }
 
 // Keyboard navigation for Artist Lightbox
@@ -1372,6 +1385,7 @@ function openLightboxArchive(index) {
         lbImg.src = imgData.src;
         lbCaption.innerText = imgData.caption || "";
         document.getElementById('lightbox-archive-overlay').classList.add('active');
+        setTimeout(centerAllNavButtons, 10);
     }
 }
 
