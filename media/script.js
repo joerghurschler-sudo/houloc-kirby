@@ -616,6 +616,7 @@ function centerNavButtons(overlay, prev, next, popupSel) {
 }
 
 function centerAllNavButtons() {
+    alignAllCloseButtons();
     const artistOverlay = document.getElementById("artist-overlay");
     if (artistOverlay) centerNavButtons(artistOverlay, artistOverlay.querySelector(".artist-prev"), artistOverlay.querySelector(".artist-next"));
     const archiveOverlay = document.getElementById("archive-overlay");
@@ -630,6 +631,36 @@ function centerAllNavButtons() {
     if (lbArchive && lbArchive.classList.contains("active")) {
         centerNavButtons(lbArchive, lbArchive.querySelector(".lightbox-archive-prev"), lbArchive.querySelector(".lightbox-archive-next"), ".lightbox-archive-content img");
     }
+}
+
+// Desktop: Schliess-X der Popups 2.5rem vom FENSTER-Rand (wie in der Lightbox).
+// Der Scroll-Container der Overlays ist um die Scrollbar-Breite schmaler, dadurch
+// stand das X 15px weiter links -> Scrollbarbreite rechnerisch ausgleichen.
+function alignCloseToWindow(overlay, close) {
+    if (!overlay || !close) return;
+    if (window.innerWidth <= 768) {
+        close.style.removeProperty("right");   // mobil: CSS (right: auto + left: 50%)
+        return;
+    }
+    const sb = overlay.offsetWidth - overlay.clientWidth;
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+    if (sb > 0) {
+        // !important, weil .info-close-button right selbst mit !important setzt
+        close.style.setProperty("right", Math.max(0, rem * 2.5 - sb) + "px", "important");
+    } else {
+        close.style.removeProperty("right");
+    }
+}
+
+function alignAllCloseButtons() {
+    [
+        ["artist-overlay", ".artist-close-button"],
+        ["archive-overlay", ".archive-close-button"],
+        ["info-overlay", ".info-close-button"]
+    ].forEach(([overlayId, selector]) => {
+        const overlay = document.getElementById(overlayId);
+        if (overlay) alignCloseToWindow(overlay, overlay.querySelector(selector));
+    });
 }
 
 window.addEventListener("resize", centerAllNavButtons);
@@ -1598,6 +1629,7 @@ function openInfoPopup(id) {
         <div>${data.content}</div>
     `;
     overlay.classList.add("active"); document.body.style.overflow = "hidden";
+    setTimeout(centerAllNavButtons, 10);
 }
 
 function closeInfoOverlay() {

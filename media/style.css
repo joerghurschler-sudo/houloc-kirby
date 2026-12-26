@@ -1211,6 +1211,7 @@ nav a:hover {
     top: 1.25rem !important;
     right: 2.5rem !important;
     font-size: 3rem !important;
+    font-weight: 400 !important;
     color: white !important;
     cursor: pointer;
     user-select: none;
@@ -1641,7 +1642,7 @@ nav a:hover {
     right: 2.5rem;
     font-size: 3rem;
     color: white;
-    font-weight: bold;
+    font-weight: 400;
     cursor: pointer;
     user-select: none;
     z-index: 5001;
@@ -1674,11 +1675,13 @@ nav a:hover {
 
 .artist-close-button {
     position: fixed;
-    top: 0.4rem !important;
+    top: 1.25rem !important;
     right: 2.5rem;
     font-size: 3rem;
     color: white;
-    font-weight: bold;
+    /* Nicht fett wie .lightbox-close — X in Popup und Lightbox sollen
+       identisch aussehen und an derselben Stelle stehen. */
+    font-weight: 400;
     cursor: pointer;
     user-select: none;
     z-index: 5001;
