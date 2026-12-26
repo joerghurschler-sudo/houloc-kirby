@@ -671,7 +671,7 @@ function openArtist(name) {
     const contentBox = document.querySelector(".overlay-content");
     
 
-    const data = (window.kirbyArtistData || []).find(a => a.title === name) || { text: "Plus d'infos à venir...", images: [] };
+    const data = (window.kirbyArtistData || []).find(a => a.title === name) || { text: "", images: [] };
 
     // Trennung: Erstes Bild und der Rest
     const firstImageData = data.images[0] || null;
@@ -763,19 +763,7 @@ ${
         ${data.text}
     </div>
 `
-        : `
-    <div style="
-        font-size: 1.2rem; 
-        line-height: 1.7; 
-        margin-bottom: 60px; 
-        width: 100%;
-        text-align: center;
-        color: #888;
-        font-style: italic;
-    ">
-        Plus d'infos à venir bientôt
-    </div>
-`
+        : ""
 }
 
 <div class="artist-gallery" style="display: flex; flex-direction: column; gap: 60px;">
