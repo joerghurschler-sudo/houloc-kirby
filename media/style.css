@@ -3971,3 +3971,21 @@ nav a:hover {
         transform: translate(-50%, -50%) scale(1.15);
     }
 }
+
+/* Desktop-Lightbox: obere Bildkante nach unten schieben, damit das Schliess-X
+   (2.5rem vom Rand, ~55px hoch) ueber dem Foto steht und nicht darauf liegt. */
+@media screen and (min-width: 769px) {
+    #lightbox-overlay {
+        padding: 5.5rem 0 1rem;
+        box-sizing: border-box;
+    }
+
+    #lightbox-img {
+        max-height: 100%;
+    }
+
+    .lightbox-archive {
+        padding: 6.5rem 0 3rem;
+        box-sizing: border-box;
+    }
+}
