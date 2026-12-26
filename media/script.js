@@ -625,11 +625,25 @@ function centerAllNavButtons() {
     const lbArtist = document.getElementById("lightbox-overlay");
     if (lbArtist && lbArtist.style.display === "flex") {
         centerNavButtons(lbArtist, lbArtist.querySelector(".lightbox-prev"), lbArtist.querySelector(".lightbox-next"), "#lightbox-img");
+        centerLightboxClose(lbArtist, lbArtist.querySelector(".lightbox-close"), lbArtist.querySelector("#lightbox-img"));
     }
     const lbArchive = document.getElementById("lightbox-archive-overlay");
     if (lbArchive && lbArchive.classList.contains("active")) {
         centerNavButtons(lbArchive, lbArchive.querySelector(".lightbox-archive-prev"), lbArchive.querySelector(".lightbox-archive-next"), ".lightbox-archive-content img");
+        centerLightboxClose(lbArchive, lbArchive.querySelector(".lightbox-archive-close"), lbArchive.querySelector(".lightbox-archive-content img"));
     }
+}
+
+// Mobil: Schliess-X der Lightbox vertikal in die Mitte zwischen Bildoberkante
+// und Bildschirmoberkante setzen (Bild ist je nach Format unterschiedlich hoch).
+function centerLightboxClose(overlay, close, img) {
+    if (!overlay || !close || !img) return;
+    if (window.innerWidth > 768) {
+        close.style.top = "";
+        return;
+    }
+    const r = img.getBoundingClientRect();
+    close.style.top = (Math.max(0, r.top) / 2) + "px";
 }
 
 window.addEventListener("resize", centerAllNavButtons);
