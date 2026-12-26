@@ -4016,10 +4016,14 @@ nav a:hover {
     }
 }
 
-/* Mobil: Zeilenabstand in den Namen-Listen der Archiv-Eintraege (ARTISTES,
-   COMMISSARIAT). .archive-artist-name ist inline -> der Zeilenabstand kommt
-   vom umgebenden div (1.7 = 27px bei 13.6px Schrift), deshalb hier am div. */
+/* Mobil: Zeilenabstand in den Text-Bloecken der Archiv-Eintraege (Untertitel,
+   ARTISTES-/COMMISSARIAT-Listen). Die generische Regel setzt 1.7 (27px bei
+   16px Schrift) -> hier 1.4 wie in den Text-Bloecken, Namen etwas enger. */
 @media screen and (max-width: 768px) {
+    #archive-content-target > .archive-inner-layout > div {
+        line-height: 1.4 !important;
+    }
+
     #archive-content-target > .archive-inner-layout > div:has(.archive-artist-name) {
         font-size: 0.85rem !important;   /* = Groesse der Namen, sonst 16px-Streuzeile */
         line-height: 1.35 !important;
