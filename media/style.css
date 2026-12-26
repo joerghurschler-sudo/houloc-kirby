@@ -4031,16 +4031,15 @@ nav a:hover {
 }
 
 /* Mobil: Partner-Logos (Infos > Partenaires) — sichtbarer Abstand zwischen
-   zwei Logos = Grid-Gap + 2x Karten-Padding. Gewuenscht: 10px total, also
-   Padding 0 und Gap 10px. */
+   zwei Logos = Grid-Gap + 2x Karten-Padding (hier 12 + 10 + 10 = 32px). */
 @media screen and (max-width: 768px) {
     .partner-card {
-        padding: 0;
+        padding: 10px;
         border-radius: 8px;
     }
 
     #info-content-target [style*="grid-template-columns: repeat(2, 1fr)"] {
-        gap: 10px !important;
+        gap: 12px !important;
         margin-top: 16px !important;
     }
 }
