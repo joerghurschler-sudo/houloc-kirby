@@ -3944,13 +3944,13 @@ nav a:hover {
     .lightbox-archive-close {
         left: 50%;
         right: auto;
-        top: 0;
-        transform: translate(-50%, -50%);
+        top: 0.25rem;
+        transform: translateX(-50%);
     }
 
     .lightbox-close:hover,
     .lightbox-archive-close:hover {
-        transform: translate(-50%, -50%) scale(1.15);
+        transform: translateX(-50%) scale(1.15);
     }
 
     .lightbox-prev,
