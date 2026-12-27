@@ -677,6 +677,10 @@ function openArtist(name) {
     const firstImageData = data.images[0] || null;
     const otherImagesData = data.images.slice(1);
 
+    // Künstler ohne jegliche Infos (kein Text, keine Bilder, kein Website-/
+    // Instagram-Link) bekommen den Platzhalter "Plus d'infos à venir bientôt".
+    const hasAnyInfo = (data.images && data.images.length > 0) || !!data.website || !!data.instagram;
+
     // Künstlerliste für Navigation (alphabetisch sortiert)
     const artistNames = (window.kirbyArtistData || []).map(a => a.title).sort((a, b) => a.localeCompare(b, 'fr'));
     const currentIndex = artistNames.indexOf(name);
@@ -763,7 +767,21 @@ ${
         ${data.text}
     </div>
 `
-        : ""
+        : hasAnyInfo
+            ? ""
+            : `
+    <div style="
+        font-size: 1.2rem; 
+        line-height: 1.7; 
+        margin-bottom: 60px; 
+        width: 100%;
+        text-align: center;
+        color: #888;
+        font-style: italic;
+    ">
+        Plus d'infos à venir bientôt
+    </div>
+`
 }
 
 <div class="artist-gallery" style="display: flex; flex-direction: column; gap: 60px;">
