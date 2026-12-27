@@ -1171,6 +1171,33 @@ document.addEventListener("keydown", (e) => {
  
 
 // 2. Kern-Funktion: Popup öffnen (mit deinen neuen IDs)
+// Weiche Trennstriche fuer lange Woerter im Archiv-Titel: auf dem Smartphone
+// ist die Popup-Box nur ~112px breit, "D'AUBERVILLIERS" brach sonst ohne
+// Bindestrich (CSS hyphens:auto greift bei Eigennamen nicht zuverlaessig).
+function hyphenateWord(word) {
+    const V = "AEIOUYÀÂÉÈÊËÎÏÔÖÙÛÜ";
+    const C = "BCDFGHJKLMNPQRSTVWXZ";
+    let out = "";
+    for (let i = 0; i < word.length; i++) {
+        out += word[i];
+        if (!V.includes(word[i])) continue;
+        let j = i + 1, cc = 0;
+        while (j < word.length && C.includes(word[j])) { cc++; j++; }
+        if (cc === 0 || j >= word.length) continue;   // kein Konsonant / Wortende
+        if (cc === 1) {
+            out += "\u00AD";                          // V|CV
+        } else {
+            out += word[i + 1] + "\u00AD";            // V C|CV (erster Konsonant bleibt)
+            i++;
+        }
+    }
+    return out;
+}
+
+function softHyphenateTitle(text) {
+    return String(text || "").replace(/[A-ZÀ-ÖØ-Þ]{11,}/g, hyphenateWord);
+}
+
 function openArchivePopup(id) {
     // Build lookup from window.kirbyArchiveData (Kirby-generierte URLs)
     const allArchiveItems = {};
@@ -1200,7 +1227,7 @@ function openArchivePopup(id) {
     
     target.innerHTML = `
         <div class="archive-inner-layout">
-            <h1 style="font-size: 4rem; text-transform: uppercase; margin-bottom: 30px; line-height:0.9;">${data.title}</h1>
+            <h1 style="font-size: 4rem; text-transform: uppercase; margin-bottom: 30px; line-height:0.9;">${softHyphenateTitle(data.title)}</h1>
             
             <p style="font-size: 1.2rem; font-weight: bold;  margin-bottom: 30px;text-align: justify;    hyphens: auto;             
             word-break: break-word; width: 100%;">${data.description}</p>
