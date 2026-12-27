@@ -800,10 +800,7 @@ ${
         .join("")}
 </div>
 
-        <div style="margin-top: 80px; padding-bottom: 80px; display: flex; flex-direction: column; align-items: center; gap: 20px;">
-            <div style="width: 60px; height: 3px; background: black;"></div>
-          
-        </div>
+        <div style="height: clamp(1.75rem, 4vw, 3.125rem);"></div>
     `;
 
     overlay.classList.add("active"); document.body.style.overflow = "hidden";
@@ -1234,10 +1231,7 @@ function openArchivePopup(id) {
             </div>
         </div>
         
-           <div style="margin-top: 80px; padding-bottom: 80px; display: flex; flex-direction: column; align-items: center; gap: 20px;">
-            <div style="width: 60px; height: 3px; background: black;"></div>
-          
-        </div>
+           <div style="height: clamp(1.75rem, 4vw, 3.125rem);"></div>
     `;
 
     overlay.classList.add("active");

@@ -4070,3 +4070,12 @@ nav a:hover {
         max-height: calc(85vh + 44px) !important;
     }
 }
+
+/* Mobil: Archiv-Popup hatte padding-bottom 0 -> letztes Foto klebte an der
+   Kante. Jetzt wie beim Künstler-Popup 1.75rem (plus 1.75rem Spacer im
+   Template = gleicher Abstand Unterkante Foto -> Popup-Rand). */
+@media screen and (max-width: 768px) {
+    #archive-overlay .archive-popup-wrapper {
+        padding-bottom: 1.75rem !important;
+    }
+}
