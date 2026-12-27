@@ -4044,38 +4044,20 @@ nav a:hover {
     }
 }
 
-/* Mobil: Archiv-Popup (Event) auf dieselbe Hoehe/Unterkante bringen wie das
-   Kuenstler-Popup (Referenz). Artist: max-height 85vh + 2*28px Padding + 6px
-   Border = 85vh + 62px, oben bei 40px -> Unterkante 819px bei 844px Viewport.
-   Das Archiv hatte height: 93% (fest) und lief 16px unten aus dem Bild. */
+/* Mobil: Popup-Hoehen (Artist + Archiv) setzt script.js (syncPopupHeights) —
+   beide Boxen enden 42px ueber dem unteren Bildschirmrand, unabhaengig von
+   Viewport-Hoehe und Padding. Hier nur die Basis: Rahmengroesse zaehlt mit,
+   Archiv darf mitwachsen (height: auto) und behaelt Innenabstand unten. */
 @media screen and (max-width: 768px) {
+    #artist-overlay .overlay-content,
+    #info-overlay .overlay-content,
+    #event-overlay .overlay-content {
+        box-sizing: border-box;
+    }
+
     #archive-overlay .archive-popup-wrapper {
         box-sizing: border-box;
         height: auto !important;
-        /* 85vh + 2x Padding des Artist-Popups (40px) + 6px Border = Artist-Hoehe */
-        max-height: calc(85vh + 86px) !important;
-    }
-}
-
-@media screen and (max-width: 480px) {
-    #archive-overlay .archive-popup-wrapper {
-        /* Artist-Padding ist hier 28px -> 85vh + 56px + 6px */
-        max-height: calc(85vh + 62px) !important;
-    }
-}
-
-@media screen and (max-width: 320px) {
-    #archive-overlay .archive-popup-wrapper {
-        /* Artist: Padding 20px, Border 2px -> 85vh + 40px + 4px */
-        max-height: calc(85vh + 44px) !important;
-    }
-}
-
-/* Mobil: Archiv-Popup hatte padding-bottom 0 -> letztes Foto klebte an der
-   Kante. Jetzt wie beim Künstler-Popup 1.75rem (plus 1.75rem Spacer im
-   Template = gleicher Abstand Unterkante Foto -> Popup-Rand). */
-@media screen and (max-width: 768px) {
-    #archive-overlay .archive-popup-wrapper {
         padding-bottom: 1.75rem !important;
     }
 }
