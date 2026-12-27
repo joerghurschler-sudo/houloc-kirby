@@ -4089,3 +4089,49 @@ nav a:hover {
         hyphens: auto;
     }
 }
+
+/* Mobil: Archiv-Popup (Event) auf dieselbe Breite/Rahmen wie das Künstler-Popup
+   bringen (Referenz). Beide Overlays bekommen seitlich dasselbe Padding und die
+   Box dieselbe Breite/Padding/Border -> identische Aussenbreite und Hoehe. */
+@media screen and (max-width: 768px) {
+    #archive-overlay,
+    .archive-popup-container {
+        box-sizing: border-box !important;
+        padding-left: 1.875rem !important;
+        padding-right: 1.875rem !important;
+    }
+
+    /* Beide Overlays reservieren die Scrollbar-Breite — sonst ist das
+       Künstler-Popup 15px schmaler, sobald sein Inhalt scrollt. */
+    #artist-overlay,
+    #archive-overlay {
+        scrollbar-gutter: stable;
+    }
+
+    #archive-overlay .archive-popup-wrapper {
+        box-sizing: content-box;
+        width: 85% !important;
+        padding: 2.5rem !important;
+        border-width: 3px !important;
+        border-radius: 0.9375rem !important;
+        height: auto !important;
+        max-height: 85vh !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #archive-overlay .archive-popup-wrapper {
+        width: 92% !important;
+        padding: 1.75rem !important;
+        border-radius: 0.75rem !important;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    #archive-overlay .archive-popup-wrapper {
+        width: 95% !important;
+        padding: 1.25rem !important;
+        border-radius: 0.5rem !important;
+        border-width: 2px !important;
+    }
+}
