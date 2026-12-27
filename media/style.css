@@ -4079,3 +4079,13 @@ nav a:hover {
         padding-bottom: 1.75rem !important;
     }
 }
+
+/* Mobil: lange Titel im Archiv-Popup (z.B. "RESIDENCE DES ARTISTES DU HOULOC
+   AU FORT D'AUBERVILLIERS") liefen bei 360px ueber den Popup-Rand, weil das
+   Einzelwort breiter als die Box war. */
+@media screen and (max-width: 768px) {
+    #archive-content-target h1 {
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+}
