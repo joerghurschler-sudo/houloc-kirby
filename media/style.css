@@ -4104,7 +4104,8 @@ nav a:hover {
     /* Beide Overlays reservieren die Scrollbar-Breite — sonst ist das
        Künstler-Popup 15px schmaler, sobald sein Inhalt scrollt. */
     #artist-overlay,
-    #archive-overlay {
+    #archive-overlay,
+    #info-overlay {
         scrollbar-gutter: stable;
     }
 
