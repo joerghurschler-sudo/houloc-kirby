@@ -615,40 +615,8 @@ function centerNavButtons(overlay, prev, next, popupSel) {
     next.style.left = ((r.right + vw) / 2) + "px";
 }
 
-// Mobil: Kuenstler- und Archiv-Popup bekommen dieselbe Hoehe, berechnet aus der
-// tatsaechlichen Viewport-Hoehe (statt 85vh + Padding). Beide enden 42px ueber
-// dem unteren Bildschirmrand — mit der alten 85vh-Formel lief das
-// Kuenstler-Popup auf niedrigen Displays (z.B. 376x667) unten aus dem Bild.
-function syncPopupHeights() {
-    const artist = document.querySelector("#artist-overlay .overlay-content");
-    const archive = document.querySelector("#archive-overlay .archive-popup-wrapper");
-    const info = document.querySelector("#info-overlay .overlay-content");
-    const event = document.querySelector("#event-overlay .overlay-content");
-    const reset = (box) => { if (box) box.style.maxHeight = ""; };
-    if (window.innerWidth > 768) {
-        reset(artist);
-        reset(archive);
-        reset(info);
-        reset(event);
-        return;
-    }
-    const bottomGap = 42;
-    const viewportH = window.innerHeight;   // nicht overlay.clientHeight: das Archiv-Overlay ist hoeher als der Viewport
-    const apply = (box, overlayId) => {
-        const overlay = document.getElementById(overlayId);
-        if (!box || !overlay) return;
-        const padTop = parseFloat(getComputedStyle(overlay).paddingTop) || 0;
-        box.style.maxHeight = Math.max(200, viewportH - padTop - bottomGap) + "px";
-    };
-    apply(artist, "artist-overlay");
-    apply(archive, "archive-overlay");
-    apply(info, "info-overlay");
-    apply(event, "event-overlay");
-}
-
 function centerAllNavButtons() {
     alignAllCloseButtons();
-    syncPopupHeights();
     const artistOverlay = document.getElementById("artist-overlay");
     if (artistOverlay) centerNavButtons(artistOverlay, artistOverlay.querySelector(".artist-prev"), artistOverlay.querySelector(".artist-next"));
     const archiveOverlay = document.getElementById("archive-overlay");
