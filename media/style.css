@@ -4136,3 +4136,38 @@ nav a:hover {
         border-width: 2px !important;
     }
 }
+
+/* Desktop: Archiv- und Info-Popup auf die Optik des Künstler-Popups bringen
+   (Referenz). Vorher: Archiv vertikal zentriert (Oberkante 19 px statt 30),
+   eigenes Padding/width, Info-Overlay mit padding-top 4.5rem (72 px) aus dem
+   1024er Block -> Boxen waren unterschiedlich breit/hoch/positioniert. */
+@media screen and (min-width: 769px) {
+    #archive-overlay,
+    .archive-popup-container {
+        align-items: flex-start !important;
+        box-sizing: border-box !important;
+        padding: 1.875rem !important;
+    }
+
+    #info-overlay {
+        padding: 1.875rem !important;
+    }
+
+    #archive-overlay .archive-popup-wrapper {
+        box-sizing: content-box;
+        width: 70% !important;
+        max-width: 53.125rem !important;
+        padding: 3.125rem !important;
+        border-width: 3px !important;
+        border-radius: 0.9375rem !important;
+        height: auto !important;
+        max-height: 85vh !important;
+        margin: 0 !important;
+    }
+
+    #artist-overlay,
+    #archive-overlay,
+    #info-overlay {
+        scrollbar-gutter: stable;
+    }
+}
